@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- College Board confirms data breach after unauthorized password changes
+- Q-Dir and DesktopOK Windows utilities compromised to push Python RAT
+- [+24h Old] 1Password data breach included some customer info, internal source code
+- [+24h Old] Flaw in Linux NFS file sharing exposes servers to remote takeover
+- [+24h Old] Cybercriminals use AI website builder to host phishing pages on Hugging Face
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Q-Dir and DesktopOK Windows utilities compromised to push Python RAT. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by 1Password data breach included some customer info, internal source code. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by College Board confirms data breach after unauthorized password changes. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---
