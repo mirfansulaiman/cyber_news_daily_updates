@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)
+- Backdoored PHP Obfuscator, (Sun, Nov 29th)
+- Defending against ARTEX with Microsoft Perception
+- New Balance Japan suffers breach exposing 3.7 million customer records
+- Webz.io launches self-service dark web APIs with free monthly credits
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th). with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by Defending against ARTEX with Microsoft Perception. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by New Balance Japan suffers breach exposing 3.7 million customer records. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---

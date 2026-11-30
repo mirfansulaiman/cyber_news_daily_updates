@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Defending against ARTEX with Microsoft Perception",
+    "published_wib": "2026-11-30T01:15:41+07:00",
+    "summary": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
+    "published_wib": "2026-11-29T16:00:10+07:00",
+    "summary": "Here\u2019s an overview of some of last week\u2019s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to exploit that bug again. If the second agent can\u2019t prove th\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+    "published_wib": "2026-11-29T15:30:58+07:00",
+    "summary": "The incident is under investigation with the White House\u2019s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
+    ]
+  },
+  {
+    "title": "[+48h Old] 1Password data breach included some customer info, internal source code",
+    "published_wib": "2026-11-28T10:44:01+07:00",
+    "summary": "1Password is reassuring customers that their password vaults are safe after the theft of both account records for a subset of its users and source code from its private repositories. The company said it began investigating the incident on November 19, after it detected indications that an employee\u2019s corporate GitHub account had been breached. The attacker u\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4254142/1password-data-breach-included-some-customer-info-internal-source-code.html"
+    ]
+  },
+  {
+    "title": "[+48h Old] Flaw in Linux NFS file sharing exposes servers to remote takeover",
+    "published_wib": "2026-11-28T03:43:35+07:00",
+    "summary": "Researchers have found a critical flaw in the Linux kernel\u2019s NFS file-sharing server that lets unauthenticated attackers obtain a root shell on affected systems. The flaw remained undetected in the kernel for 12 years, until two researchers, one using an AI agent, discovered it independently. NFS is typically used inside local networks, including in contain\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4254114/flaw-in-linux-nfs-file-sharing-exposes-servers-to-remote-takeover.html"
+    ]
+  },
+  {
+    "title": "[+48h Old] Unpatched Cacti zero-day with public PoC gives remote code execution",
+    "published_wib": "2026-11-28T00:06:13+07:00",
+    "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
+    ]
+  },
+  {
+    "title": "[+48h Old] US Air Force cloud platform reportedly hacked in latest federal breach",
+    "published_wib": "2026-11-27T22:09:40+07:00",
+    "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
+    ]
+  },
+  {
+    "title": "[+48h Old] Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
+    "published_wib": "2026-11-27T22:00:10+07:00",
+    "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/"
+    ]
+  },
+  {
+    "title": "[+48h Old] Drupal sites are being hijacked, and a follow-up flaw is already under attack",
+    "published_wib": "2026-11-27T21:53:16+07:00",
+    "summary": "Attackers are exploiting a second critical Drupal flaw. Some sites remained vulnerable even after the first patch.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack"
+    ]
+  },
+  {
+    "title": "[+48h Old] FIFA hacked, cybercriminals claim access to sensitive internal records",
+    "published_wib": "2026-11-27T20:21:50+07:00",
+    "summary": "Cybercriminals broke into FIFA\u2019s systems and gained access to \u201ca limited set of personal and business information,\u201d world football\u2019s governing body confirmed on Thursday. \u201cFIFA is working closely with the relevant authorities, including law enforcement,\u201d the Zurich-based football governing body told The Associated Press, without saying when the attack happe\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak/"
+    ]
+  }
+]
