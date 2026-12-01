@@ -1,0 +1,102 @@
+[
+  {
+    "title": "What does a cyber breach actually cost? Here\u2019s what 454 public companies show",
+    "published_wib": "2026-12-01T17:00:00+07:00",
+    "summary": "While it\u2019s critical for organizations to manage cyber risk from a technical perspective, the scale and pervasive nature of cyber-crime have elevated the responsibility for cyber risk to boardroom decision makers. As such, examining the business impacts of cyber breaches is necessary for board members to fully appreciate the potential impact and the need to\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4254567/what-does-a-cyber-breach-actually-cost-heres-what-454-public-companies-show.html"
+    ]
+  },
+  {
+    "title": "DevSecOps and cross-functional security teams: A new model for proactive threat mitigation",
+    "published_wib": "2026-12-01T16:00:00+07:00",
+    "summary": "Conventional security models place security teams at the end of the software development cycle as a last line of defense before the software is released. This strategy sufficed when organizations released software quarterly or monthly. The modern-day digital economy requires deploying 24/7, with the best companies deploying code to production dozens of time\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4254544/devsecops-and-cross-functional-security-teams-a-new-model-for-proactive-threat-mitigation.html"
+    ]
+  },
+  {
+    "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+    "published_wib": "2026-12-01T15:46:04+07:00",
+    "summary": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers \u00e2\u20ac\u201c whether in the form of identification of vulnerabilities in the Linux kernel[1], discovery of new exploitation vectors for vulnerabilities in PHP[2], or \u00e2\u20ac\u201c somewhat outside of the realm of cyber securit\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33562"
+    ]
+  },
+  {
+    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+    "published_wib": "2026-12-01T14:38:25+07:00",
+    "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in th\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+    ]
+  },
+  {
+    "title": "Issuerd: An open-source, OpenID-certified alternative to Keycloak",
+    "published_wib": "2026-12-01T14:00:29+07:00",
+    "summary": "Issuerd, an open-source identity and login server written in Rust and built to replace Keycloak, has passed the OpenID Foundation\u2019s certification tests. Issuerd ships as a single program with no Java underneath, follows the same realm model and admin API your team already knows, and costs nothing under the Apache-2.0 license. What the certificate covers Ope\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/01/issuerd-open-source-keycloak-alternative/"
+    ]
+  },
+  {
+    "title": "AI agents now hunt leaked GitHub secrets faster than teams can revoke them",
+    "published_wib": "2026-12-01T13:30:17+07:00",
+    "summary": "In a case Microsoft disclosed in early November 2026, an AI agent using an open-source AI pentesting framework searched public GitHub, found a leaked application client secret, and signed in to Microsoft Entra ID as a service principal. Five minutes after the search started, the agent began pulling data from Azure Key Vault. That intrusion was published by\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/"
+    ]
+  },
+  {
+    "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+    "published_wib": "2026-12-01T13:20:22+07:00",
+    "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premi\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    ]
+  },
+  {
+    "title": "The attacks that worked in 2026 didn\u2019t break anything",
+    "published_wib": "2026-12-01T13:00:20+07:00",
+    "summary": "For most of the history of application security, attacks were loud. Somebody stuffed a SQL statement into a login form, a buffer overflowed, or a process did something it had no business doing. Something broke, and if you were watching, you saw it. I spent part of my career in observability, and that whole discipline is built on the same principle. When som\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/01/sweet-security-application-security-threats/"
+    ]
+  },
+  {
+    "title": "Raspberry Pi OS images get daily patches in a race against AI-assisted attackers",
+    "published_wib": "2026-12-01T12:58:43+07:00",
+    "summary": "Raspberry Pi rebuilds its Raspberry Pi OS download images every day, and it has taken the Chromium and Firefox web browsers out of them. Simon Long of Raspberry Pi said that an older image left un-updated could expose new users to well-known security holes. \u201cThe majority of vulnerabilities are being found in web browsers like Chromium and Firefox,\u201d he added\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/01/raspberry-pi-os-images-daily-patches/"
+    ]
+  },
+  {
+    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+    "published_wib": "2026-12-01T12:10:24+07:00",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseud\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+    ]
+  }
+]

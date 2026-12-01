@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Major Cyber Attacks in November 2026: 5 Threats That Put US Businesses at Financial and Operational Risk",
+    "published_wib": "2026-12-01T16:39:34+07:00",
+    "summary": "In November 2026, cybercriminals continued to exploit trusted business processes, legitimate software, and familiar online services to gain access to US organizations. From freight verification portals and fake browser updates to phishing kits and concealed malware, these threats expose detection gaps that can lead to financial losses, data theft, and opera\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://any.run/cybersecurity-blog/major-cyber-attacks-november-2026/"
+    ]
+  },
+  {
+    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+    "published_wib": "2026-12-01T16:37:01+07:00",
+    "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing a\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"
+    ]
+  },
+  {
+    "title": "Phishing operator targeting US banks exposed by malware on his own computers",
+    "published_wib": "2026-12-01T12:30:01+07:00",
+    "summary": "A phishing campaign used 818 domains to target customers of more than 170 U.S. banks and credit unions, most of them regional or community institutions, in the weeks before the holiday shopping season, according to KELA. The company linked one of the campaign\u2019s servers to an operator using records collected by malware that had infected the person\u2019s own comp\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/01/kela-u-s-banks-phishing-report/"
+    ]
+  },
+  {
+    "title": "Trojanized AI coding skills steal credentials and propagate malware",
+    "published_wib": "2026-12-01T09:52:02+07:00",
+    "summary": "A security firm is reporting a massive malicious AI coding skills campaign that delivers a Windows trojan to steal sensitive data and credentials and distribute copies of the malware to its victims. Dubbed TrojanPony by the AIR Research team who discovered it, the campaign, ongoing since July, published \u201cimproved\u201d copies of popular coding-agent skills and p\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html"
+    ]
+  },
+  {
+    "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
+    "published_wib": "2026-12-01T09:00:02+07:00",
+    "summary": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33560"
+    ]
+  },
+  {
+    "title": "Roblox cheat searches expose users to malware risks",
+    "published_wib": "2026-12-01T06:50:51+07:00",
+    "summary": "Roblox cheat searches have reached more than 22 million, creating significant security vulnerabilities for players who download unofficial software to gain gaming advantages, based on information published by Tech Radar.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/roblox-cheat-searches-expose-users-to-malware-risks"
+    ]
+  },
+  {
+    "title": "Iran-linked recruitment campaigns on Telegram use deceptive job ads",
+    "published_wib": "2026-12-01T06:42:48+07:00",
+    "summary": "Recruitment campaigns linked to Iran are increasingly utilizing Telegram to blend legitimate-looking job advertisements with requests for surveillance and criminal activities, according to information published by Infosecurity Magazine.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/iran-linked-recruitment-campaigns-on-telegram-use-deceptive-job-ads"
+    ]
+  },
+  {
+    "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+    "published_wib": "2026-12-01T05:00:04+07:00",
+    "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/"
+    ]
+  },
+  {
+    "title": "Malware devs weaponize tool that hinders AI-assisted reverse engineering",
+    "published_wib": "2026-12-01T03:32:07+07:00",
+    "summary": "Suspected banking malware masquerades as a security product, too",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478"
+    ]
+  },
+  {
+    "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+    "published_wib": "2026-12-01T00:53:41+07:00",
+    "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The W\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+    ]
+  }
+]

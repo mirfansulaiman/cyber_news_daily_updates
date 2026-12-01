@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- What does a cyber breach actually cost? Here’s what 454 public companies show
+- Major Cyber Attacks in November 2026: 5 Threats That Put US Businesses at Financial and Operational Risk
+- New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners
+- DevSecOps and cross-functional security teams: A new model for proactive threat mitigation
+- When a "significant" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Major Cyber Attacks in November 2026: 5 Threats That Put US Businesses at Financial and Operational Risk. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by What does a cyber breach actually cost? Here’s what 454 public companies show. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---
