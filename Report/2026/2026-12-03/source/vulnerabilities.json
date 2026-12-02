@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+    "published_wib": "2026-12-02T22:30:43+07:00",
+    "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+    ]
+  },
+  {
+    "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+    "published_wib": "2026-12-02T21:57:04+07:00",
+    "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed below - CVE-2026-137285 (CVSS score: 10.0) - A hard-coded\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+    ]
+  },
+  {
+    "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+    "published_wib": "2026-12-02T21:46:10+07:00",
+    "summary": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands"
+    ]
+  },
+  {
+    "title": "Start with exposure: a BOD 26-04 compliance playbook for federal agencies",
+    "published_wib": "2026-12-02T21:00:00+07:00",
+    "summary": "CISA\u2019s BOD 26-04 replaces one flat deadline to remediate every KEV with five risk-based tiers. The final compliance deadline is Dec. 7. Learn how federal civilian agencies can start with exposure, work the shortest clocks first, and prove the fixes with Tenable. Key takeaways BOD 26-04 replaces one flat deadline to remediate KEVs with four variables and fiv\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies"
+    ]
+  },
+  {
+    "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+    "published_wib": "2026-12-02T20:59:24+07:00",
+    "summary": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated \u2018critical\u2019. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/"
+    ]
+  },
+  {
+    "title": "Docker sandboxes vulnerability exposes developer API keys",
+    "published_wib": "2026-12-02T20:54:01+07:00",
+    "summary": "Docker sandboxes vulnerability exposes developer API keys",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/docker-sandboxes-vulnerability-exposes-developer-api-keys"
+    ]
+  },
+  {
+    "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+    "published_wib": "2026-12-02T20:30:23+07:00",
+    "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Te\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+    ]
+  },
+  {
+    "title": "Anaconda Vulnerability Remediation tests Python security fixes in customer environments",
+    "published_wib": "2026-12-02T19:17:37+07:00",
+    "summary": "Anaconda has announced Anaconda Vulnerability Remediation, an on-demand, expert-backed service that helps enterprises patch and fix bespoke vulnerabilities in the Python package versions they use, including dependencies and non-Python code they contain. Combining expert human review with AI-powered automation, Anaconda delivers fixes tested against the cust\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/02/anaconda-vulnerability-remediation/"
+    ]
+  },
+  {
+    "title": "Google Adds New Security Features to Android Advanced Protection",
+    "published_wib": "2026-12-02T19:00:00+07:00",
+    "summary": "Google has also enabled organizations to enforce Advanced Protection across managed Android devices through enterprise security policies",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/google-updates-android-advanced/"
+    ]
+  },
+  {
+    "title": "Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes",
+    "published_wib": "2026-12-02T18:51:46+07:00",
+    "summary": "Docker has patched a high-severity vulnerability in Docker Sandboxes that could allow malicious third-party AI agent kits to steal developers\u2019 API credentials through seemingly routine software updates. Tracked as CVE-2026-136998 , the vulnerability exploits a flaw in how Docker Sandboxes remembers and enforces user approval for credential access. An attack\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4255670/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes.html"
+    ]
+  }
+]

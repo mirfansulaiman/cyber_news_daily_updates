@@ -1,0 +1,102 @@
+[
+  {
+    "title": "OpenAI models compromise secure network in government-backed testing",
+    "published_wib": "2026-12-02T23:56:59+07:00",
+    "summary": "Advanced artificial intelligence models from OpenAI have successfully breached a hardened network simulation, demonstrating the potential for autonomous cyberattacks without human intervention, based on information published by The Register.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/openai-models-compromise-secure-network-in-government-backed-testing"
+    ]
+  },
+  {
+    "title": "Lawmakers Probe Data Security at ID Verification Firms",
+    "published_wib": "2026-12-02T22:17:48+07:00",
+    "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID v\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+    ]
+  },
+  {
+    "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+    "published_wib": "2026-12-02T22:00:42+07:00",
+    "summary": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42 .",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+    ]
+  },
+  {
+    "title": "Canada Says Export Permit Breach Affected 125,000 Documents",
+    "published_wib": "2026-12-02T22:00:00+07:00",
+    "summary": "Canada says about 4,600 individuals or organizations were affected by its export system breach",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/"
+    ]
+  },
+  {
+    "title": "JERA investigates data breach involving business contact information",
+    "published_wib": "2026-12-02T20:36:31+07:00",
+    "summary": "JERA investigates data breach involving business contact information",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/jera-investigates-data-breach-involving-business-contact-information"
+    ]
+  },
+  {
+    "title": "Researchers uncover widespread fraud in South African social grant system",
+    "published_wib": "2026-12-02T20:12:33+07:00",
+    "summary": "Researchers uncover widespread fraud in South African social grant system",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/researchers-uncover-widespread-fraud-in-south-african-social-grant-system"
+    ]
+  },
+  {
+    "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+    "published_wib": "2026-12-02T20:11:38+07:00",
+    "summary": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+    ]
+  },
+  {
+    "title": "Novee infrastructure pentesting maps whether an attacker can reach your crown jewels",
+    "published_wib": "2026-12-02T20:00:23+07:00",
+    "summary": "Novee has launched Infrastructure Pentesting in early access, extending its proven offensive AI capabilities to internal networks and Active Directory. Starting from an assumed breach, it proves how far attackers could get, what privileges they could gain, and which critical systems they could reach. The weaknesses the agent hunts often carry no CVE, the pu\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting/"
+    ]
+  },
+  {
+    "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+    "published_wib": "2026-12-02T18:33:56+07:00",
+    "summary": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/"
+    ]
+  },
+  {
+    "title": "FBI warns of scammers impersonating European venture capitalists",
+    "published_wib": "2026-12-02T17:16:28+07:00",
+    "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/"
+    ]
+  }
+]

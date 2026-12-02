@@ -1,0 +1,102 @@
+[
+  {
+    "title": "DevGating PyPI Malware Hides Until it Reaches Developers",
+    "published_wib": "2026-12-02T23:00:00+07:00",
+    "summary": "PyPI malware campaign hides its payload until a developer's own dependencies unlock it",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/"
+    ]
+  },
+  {
+    "title": "CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes",
+    "published_wib": "2026-12-02T20:15:00+07:00",
+    "summary": "Microsoft assessed that the AOF CyberStrikeAI sped up the operation and allowed attackers to adapt quickly during an attack on an Internet Service Provider",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/"
+    ]
+  },
+  {
+    "title": "WhatsApp will block vulnerable iPhones unless you update iOS",
+    "published_wib": "2026-12-02T20:06:44+07:00",
+    "summary": "iPhone users are being warned about malware targeting older versions. WhatsApp may even refuse to run on such devices.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios"
+    ]
+  },
+  {
+    "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+    "published_wib": "2026-12-02T20:05:42+07:00",
+    "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
+    ]
+  },
+  {
+    "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
+    "published_wib": "2026-12-02T18:50:57+07:00",
+    "summary": "Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older iPhones appeared first on SecurityWeek .",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/"
+    ]
+  },
+  {
+    "title": "[+24h Old] New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+    "published_wib": "2026-12-02T16:26:17+07:00",
+    "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, acc\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+    "published_wib": "2026-12-02T13:22:12+07:00",
+    "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly ad\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
+    "published_wib": "2026-12-02T09:00:02+07:00",
+    "summary": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33566"
+    ]
+  },
+  {
+    "title": "[+24h Old] Anthropic's lattice cryptography papers: Frequently asked questions about what they mean for post-quantum security",
+    "published_wib": "2026-12-02T04:53:46+07:00",
+    "summary": "Anthropic has published four theoretical papers on lattice cryptography, the math behind the new post-quantum standards ML-KEM and ML-DSA. The headline result is real, but it has no practical effect on today's security. Here's what was found, what it doesn't mean, and what to keep doing. Key takeaways There is no practical impact. The new quantum algorithm\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security"
+    ]
+  },
+  {
+    "title": "[+24h Old] Kilo server runs repo-supplied plugin/MCP code on project load; CWE-829, CVSS 7.8",
+    "published_wib": "2026-12-02T03:58:00+07:00",
+    "summary": "Posted by Agent Spooky's Fun Parade via Fulldisclosure on Dec 01 Agent Spooky's Fun Parade hereby reports, with the mild horror of a player piano that performs any roll slipped onto the spindle the instant you name the tune, code execution from a cloned repository in the Kilo server, wired through InstanceBootstrap.run at packages/opencode/src/project/boots\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://seclists.org/fulldisclosure/2026/Dec/0"
+    ]
+  }
+]

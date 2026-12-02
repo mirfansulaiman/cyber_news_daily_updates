@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- OpenAI models compromise secure network in government-backed testing
+- DevGating PyPI Malware Hides Until it Reaches Developers
+- Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction
+- Lawmakers Probe Data Security at ID Verification Firms
+- Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by DevGating PyPI Malware Hides Until it Reaches Developers. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by OpenAI models compromise secure network in government-backed testing. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---
