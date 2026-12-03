@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+    "published_wib": "2026-12-04T04:04:26+07:00",
+    "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+    ]
+  },
+  {
+    "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+    "published_wib": "2026-12-04T02:21:39+07:00",
+    "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+    ]
+  },
+  {
+    "title": "Android 17 update fixes flaws that require no user interaction",
+    "published_wib": "2026-12-04T00:51:48+07:00",
+    "summary": "Google patches three serious flaws that could let attackers run code on vulnerable phones without you tapping anything.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction"
+    ]
+  },
+  {
+    "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+    "published_wib": "2026-12-03T21:44:24+07:00",
+    "summary": "JetBrains has fixed a critical authentication bypass vulnerability (CVE-2026-136858) in TeamCity On-Premises that allows unauthenticated attackers to impersonate legitimate build agents. Successful exploitation could allow them to intercept builds, access the secrets passed to them, and tamper with build results and artifacts, the company warned on Wednesda\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/"
+    ]
+  },
+  {
+    "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+    "published_wib": "2026-12-03T21:00:00+07:00",
+    "summary": "AI-driven discovery is accelerating vulnerability disclosures, but the level of attention a disclosure garners does not indicate how likely it is that a threat actor may exploit it. That likelihood, not the headline, should drive response and remediation decisions. Key takeaways Headline attention isn\u2019t a measure of exploitability. The recent 2Shell disclos\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality"
+    ]
+  },
+  {
+    "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+    "published_wib": "2026-12-03T19:34:55+07:00",
+    "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale. Even organizat\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html"
+    ]
+  },
+  {
+    "title": "Django Patches \u2018Django4Shell\u2019 Flaw Leading to RCE",
+    "published_wib": "2026-12-03T19:13:50+07:00",
+    "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches \u2018Django4Shell\u2019 Flaw Leading to RCE appeared first on SecurityWeek .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/"
+    ]
+  },
+  {
+    "title": "Patches Take Weeks, Here's What to Do Until Then",
+    "published_wib": "2026-12-03T19:03:32+07:00",
+    "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that\u2019s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
+    ]
+  },
+  {
+    "title": "Django urges immediate upgrades after discovery of high-severity RCE flaw",
+    "published_wib": "2026-12-03T18:42:43+07:00",
+    "summary": "The developers of Django, an open-source Python web framework, released security updates to address seven vulnerabilities, including two rated high severity. The project warned that applications accepting untrusted raster data through an affected model field could remain vulnerable to server-side request forgery even after upgrading. Django urged users in a\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4256252/django-urges-immediate-upgrades-after-discovery-of-high-severity-rce-flaw.html"
+    ]
+  },
+  {
+    "title": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs",
+    "published_wib": "2026-12-03T17:55:49+07:00",
+    "summary": "The US National Security Agency has told owners, operators and vendors of national security systems to \u201cimmediately accelerate\u201d their move to post-quantum cryptography, citing recent discoveries disclosed by frontier AI companies that affect some cryptographic systems in use today. The agency said delaying modernization exposes sensitive information, increa\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html"
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Tireless assistance: How AI helps enterprises boost cybersecurity",
+    "published_wib": "2026-12-04T02:42:30+07:00",
+    "summary": "To match today's attackers, security teams must turn to dynamic, adaptable AI-powered defenses.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/resource/tireless-assistance-how-ai-helps-enterprises-boost-cybersecurity"
+    ]
+  },
+  {
+    "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+    "published_wib": "2026-12-04T00:24:41+07:00",
+    "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker p\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+    ]
+  },
+  {
+    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+    "published_wib": "2026-12-04T00:04:49+07:00",
+    "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+    ]
+  },
+  {
+    "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+    "published_wib": "2026-12-03T23:04:12+07:00",
+    "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek .",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
+    ]
+  },
+  {
+    "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+    "published_wib": "2026-12-03T22:01:11+07:00",
+    "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/"
+    ]
+  },
+  {
+    "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+    "published_wib": "2026-12-03T21:14:17+07:00",
+    "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+    ]
+  },
+  {
+    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+    "published_wib": "2026-12-03T21:13:09+07:00",
+    "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerSh\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
+    ]
+  },
+  {
+    "title": "Attackers hijack SoftwareOK downloads to spread a Python RAT and a native backdoor",
+    "published_wib": "2026-12-03T19:09:42+07:00",
+    "summary": "Attackers have compromised the official distribution and update channels for two Windows utilities developed by SoftwareOK, using trojanized installers to deliver a Python-based remote access trojan (RAT) and, on some compromised systems, a separate native backdoor. Microsoft\u2019s threat intelligence team said in a blog post that it began investigating the sof\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.csoonline.com/article/4256263/attackers-hijack-softwareok-downloads-to-spread-a-python-rat-and-a-native-backdoor.html"
+    ]
+  },
+  {
+    "title": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack",
+    "published_wib": "2026-12-03T17:30:00+07:00",
+    "summary": "The company lost millions of dollars",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101"
+    ]
+  },
+  {
+    "title": "[+24h Old] Upgrading to Wireshark 5.0.0? Check these changes before they break your setup",
+    "published_wib": "2026-12-03T16:52:14+07:00",
+    "summary": "Wireshark 5.0.0, the first release of the 5.0 branch, can tag each captured packet with the process on the capturing host that sent or received it. The Wireshark developers turned the feature on by default in the GUI, which records process IDs and names unless you switch it off. That changes what a capture file gives away. A pcapng you send to a vendor or a\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/03/wireshark-5-0-0-released/"
+    ]
+  }
+]

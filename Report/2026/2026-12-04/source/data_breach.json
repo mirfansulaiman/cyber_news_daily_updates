@@ -1,0 +1,102 @@
+[
+  {
+    "title": "What We Missed: 1Password Breached Via GitHub Account",
+    "published_wib": "2026-12-04T03:50:06+07:00",
+    "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account"
+    ]
+  },
+  {
+    "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+    "published_wib": "2026-12-03T23:51:28+07:00",
+    "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"
+    ]
+  },
+  {
+    "title": "FBI warns of investment fraud targeting technology startups",
+    "published_wib": "2026-12-03T22:23:49+07:00",
+    "summary": "Per Bleeping Computer, the Federal Bureau of Investigation is warning technology startups across the United States about a sophisticated fraud scheme involving criminals posing as European venture capitalists to steal cryptocurrency.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/fbi-warns-of-investment-fraud-targeting-technology-startups"
+    ]
+  },
+  {
+    "title": "UK tells public services to stop paying the ransomware racket",
+    "published_wib": "2026-12-03T21:44:00+07:00",
+    "summary": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266"
+    ]
+  },
+  {
+    "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
+    "published_wib": "2026-12-03T21:01:00+07:00",
+    "summary": "Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238"
+    ]
+  },
+  {
+    "title": "Ransomware Attacks Hit Record Monthly High in November",
+    "published_wib": "2026-12-03T21:00:00+07:00",
+    "summary": "Comparitech recorded 1122 claimed ransomware attacks in November, a 7.4% increase from October, with N0n emerging as the most active group",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/"
+    ]
+  },
+  {
+    "title": "Osaic Wealth reports data breach affecting millions of clients",
+    "published_wib": "2026-12-03T20:38:30+07:00",
+    "summary": "Osaic Wealth reports data breach affecting millions of clients",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/osaic-wealth-reports-data-breach-affecting-millions-of-clients"
+    ]
+  },
+  {
+    "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+    "published_wib": "2026-12-03T20:30:00+07:00",
+    "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
+    ]
+  },
+  {
+    "title": "UK to ban ransomware payments for public sector, critical infrastructure orgs",
+    "published_wib": "2026-12-03T20:15:06+07:00",
+    "summary": "UK hospitals, councils, schools, power stations, transport hubs and other public sector organizations and critical national infrastructure (CNI) providers will be barred from paying ransomware demands, the UK government announced today. The professed goal of this measure is to \u201cundercut the lucrative business model that fuels the crime, making critical sect\u2026",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/"
+    ]
+  },
+  {
+    "title": "pCloud Pass breach reached deeper than first disclosed",
+    "published_wib": "2026-12-03T19:42:58+07:00",
+    "summary": "Encrypted copies of users\u2019 vault data were exposed in last week\u2019s cyberattack on pCloud Pass, the Swiss-based cloud storage service has confirmed. pCloud disclosed the new details in an email to customers, which follows the company\u2019s initial disclosure on November 27. At that time the company claimed a small number of pCloud Pass user email addresses were e\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach-encrypted-vault-data/"
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- Critical vBulletin flaw lets attackers run commands without logging in
+- What We Missed: 1Password Breached Via GitHub Account
+- Tireless assistance: How AI helps enterprises boost cybersecurity
+- Critical 21-year-old Linux flaw lets hackers bypass firewall rules
+- Android 17 update fixes flaws that require no user interaction
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Tireless assistance: How AI helps enterprises boost cybersecurity. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by Critical vBulletin flaw lets attackers run commands without logging in. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by What We Missed: 1Password Breached Via GitHub Account. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---
