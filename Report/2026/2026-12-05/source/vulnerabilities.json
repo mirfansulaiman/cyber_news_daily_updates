@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Attackers exploiting an Acronis backup flaw that allows unauthenticated access",
+    "published_wib": "2026-12-05T08:25:06+07:00",
+    "summary": "A new Acronis flaw signals that the backup system intended to save an organization could also hand attackers a roadmap to its entire infrastructure. The cybersecurity company has disclosed an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extensions. Tracked as CVE-2026-87887 , the 7.5-rated high-severity flaw is the\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4257005/attackers-exploiting-an-acronis-backup-flaw-that-allows-unauthenticated-access.html"
+    ]
+  },
+  {
+    "title": "QR Porn, Microsoft, Releak, Pluto, Claude, Patch Times, Lark's Tongues, Aaran Leyland - SWN #639",
+    "published_wib": "2026-12-05T05:00:00+07:00",
+    "summary": "QR Porn, Microsoft, Releak, Pluto, Claude, Patch Times, Lark's Tongues, Aaran Leyland - SWN #639",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/podcast-segment/15346-qr-porn-microsoft-releak-pluto-claude-patch-times-larks-tongues-aaran-leyland-swn-639"
+    ]
+  },
+  {
+    "title": "Attackers batter open source medical record system a day after bugs disclosed",
+    "published_wib": "2026-12-05T04:50:23+07:00",
+    "summary": "If you use OpenEMR, update to the latest fixed version ASAP",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810"
+    ]
+  },
+  {
+    "title": "JetBrains TeamCity flaw exploited in the wild to steal dev credentials",
+    "published_wib": "2026-12-05T04:38:13+07:00",
+    "summary": "A critical authentication bypass in the popular JetBrains TeamCity CI/CD server is being exploited in the wild, with attackers able to intercept development credentials and access tokens passed to build agents during workflows. The flaw started being exploited within a day of public disclosure, highlighting the shrinking patch windows enterprises face in th\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4256998/jetbrains-teamcity-flaw-exploited-in-the-wild-to-steal-dev-credentials.html"
+    ]
+  },
+  {
+    "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+    "published_wib": "2026-12-05T03:39:25+07:00",
+    "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs"
+    ]
+  },
+  {
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "published_wib": "2026-12-05T02:18:19+07:00",
+    "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+    ]
+  },
+  {
+    "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+    "published_wib": "2026-12-05T00:26:31+07:00",
+    "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically i\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33576"
+    ]
+  },
+  {
+    "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+    "published_wib": "2026-12-04T22:13:53+07:00",
+    "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWeek .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/"
+    ]
+  },
+  {
+    "title": "OpenEMR healthcare software bugs exploited for credential theft",
+    "published_wib": "2026-12-04T20:05:24+07:00",
+    "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+    ]
+  },
+  {
+    "title": "Linux\u2019s nearly 21-year-old Netfilter bug lets IPv6 traffic sneak past firewalls",
+    "published_wib": "2026-12-04T19:01:33+07:00",
+    "summary": "A flaw sitting for over 20 years in the Linux kernel\u2019s Netfilter connection-tracking (Conntrack) subsystem could let remote, unauthenticated attackers bypass firewall rules and reach otherwise inaccessible services. The vulnerability, tracked as CVE-2026-139281 , stems from an integer truncation error in the handling of fragmented IPv6 packets, causing the\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4256844/linuxs-nearly-21-year-old-netfilter-bug-lets-ipv6-traffic-sneak-past-firewalls.html"
+    ]
+  }
+]

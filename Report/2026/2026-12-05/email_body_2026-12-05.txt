@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- Attackers exploiting an Acronis backup flaw that allows unauthenticated access
+- QR Porn, Microsoft, Releak, Pluto, Claude, Patch Times, Lark's Tongues, Aaran Leyland - SWN #639
+- Introducing AWS Credential Daemon
+- G.SKILL website hacked to distribute malware in software downloads
+- Attackers batter open source medical record system a day after bugs disclosed
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Introducing AWS Credential Daemon. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by Attackers exploiting an Acronis backup flaw that allows unauthenticated access. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by Extortion gang emails LifeStance patients a link to leaked data. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---

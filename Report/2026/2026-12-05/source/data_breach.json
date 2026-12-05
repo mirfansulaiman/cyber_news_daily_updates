@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Extortion gang emails LifeStance patients a link to leaked data",
+    "published_wib": "2026-12-04T22:52:15+07:00",
+    "summary": "The mental health provider confirmed a breach at one of its vendors and is urging patients to avoid links in the emails.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data"
+    ]
+  },
+  {
+    "title": "DoorDash Hit by AI Attack, Customer Data Breached",
+    "published_wib": "2026-12-04T22:00:00+07:00",
+    "summary": "Food delivery giant DoorDash said customer contact details and some delivery information was accessed after attackers use AI tools to gain initial access",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/"
+    ]
+  },
+  {
+    "title": "Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot",
+    "published_wib": "2026-12-04T21:10:00+07:00",
+    "summary": "One year after EchoLeak, Cato Networks researchers discovered three new zero-click flaws in M365 Copilot, dubbed \u2018ReLeak\u2019",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/releak-vulnerabilities-microsoft/"
+    ]
+  },
+  {
+    "title": "Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram",
+    "published_wib": "2026-12-04T20:22:43+07:00",
+    "summary": "Millions of scam ads on Facebook and Instagram have racked up billions of impressions in the EU, and Meta has not done enough to understand or limit the danger they pose to users, the European Commission said on Thursday in preliminary findings under the Digital Services Act (DSA). The DSA is the EU law that obliges large online platforms to assess and redu\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/"
+    ]
+  },
+  {
+    "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
+    "published_wib": "2026-12-04T19:29:00+07:00",
+    "summary": "Russia-speaking SEVA service allegedly laundered billions of dollars worth of criminal transactions",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622"
+    ]
+  },
+  {
+    "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+    "published_wib": "2026-12-04T18:34:01+07:00",
+    "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
+    ]
+  },
+  {
+    "title": "Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians",
+    "published_wib": "2026-12-04T18:00:00+07:00",
+    "summary": "Woolworths Group disclosed a cyber incident on December 4, warning customers that personal details and rewards points balances may have been breached",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/woolworths-attack-personal/"
+    ]
+  },
+  {
+    "title": "UK Advances Targeted Ransomware Payment Ban",
+    "published_wib": "2026-12-04T17:42:06+07:00",
+    "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Meta faces massive EU fine over Facebook, Instagram scam ads",
+    "published_wib": "2026-12-04T16:44:22+07:00",
+    "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
+    ]
+  },
+  {
+    "title": "[+24h Old] DoorDash breached by attackers using AI, user data accessed",
+    "published_wib": "2026-12-04T16:35:54+07:00",
+    "summary": "Attackers using automated AI tools broke into DoorDash systems and accessed users\u2019 information, the company disclosed. DoorDash is the largest food delivery service in the United States, with an app that connects customers with local restaurants and stores and uses independent couriers, which it calls Dashers, to bring them their orders. The company also ow\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/"
+    ]
+  }
+]
