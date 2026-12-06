@@ -1,0 +1,102 @@
+[
+  {
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "published_wib": "2026-12-05T22:05:15+07:00",
+    "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+    ]
+  },
+  {
+    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+    "published_wib": "2026-12-05T21:10:19+07:00",
+    "summary": "[...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Extortion gang emails LifeStance patients a link to leaked data",
+    "published_wib": "2026-12-04T22:52:15+07:00",
+    "summary": "The mental health provider confirmed a breach at one of its vendors and is urging patients to avoid links in the emails.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data"
+    ]
+  },
+  {
+    "title": "[+24h Old] DoorDash Hit by AI Attack, Customer Data Breached",
+    "published_wib": "2026-12-04T22:00:00+07:00",
+    "summary": "Food delivery giant DoorDash said customer contact details and some delivery information was accessed after attackers use AI tools to gain initial access",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot",
+    "published_wib": "2026-12-04T21:10:00+07:00",
+    "summary": "One year after EchoLeak, Cato Networks researchers discovered three new zero-click flaws in M365 Copilot, dubbed \u2018ReLeak\u2019",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/releak-vulnerabilities-microsoft/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram",
+    "published_wib": "2026-12-04T20:22:43+07:00",
+    "summary": "Millions of scam ads on Facebook and Instagram have racked up billions of impressions in the EU, and Meta has not done enough to understand or limit the danger they pose to users, the European Commission said on Thursday in preliminary findings under the Digital Services Act (DSA). The DSA is the EU law that obliges large online platforms to assess and redu\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
+    "published_wib": "2026-12-04T19:29:00+07:00",
+    "summary": "Russia-speaking SEVA service allegedly laundered billions of dollars worth of criminal transactions",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622"
+    ]
+  },
+  {
+    "title": "[+24h Old] Acquia Data Breach Puts Customer Credentials at Risk",
+    "published_wib": "2026-12-04T18:34:01+07:00",
+    "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians",
+    "published_wib": "2026-12-04T18:00:00+07:00",
+    "summary": "Woolworths Group disclosed a cyber incident on December 4, warning customers that personal details and rewards points balances may have been breached",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/woolworths-attack-personal/"
+    ]
+  },
+  {
+    "title": "[+24h Old] UK Advances Targeted Ransomware Payment Ban",
+    "published_wib": "2026-12-04T17:42:06+07:00",
+    "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
+    ]
+  }
+]
