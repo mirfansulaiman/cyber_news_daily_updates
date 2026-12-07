@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- Kaspersky identifies HiveMind backdoor in espionage campaign targeting Russia and Belarus
+- Global casino scam campaign uses celebrity impersonation to target users
+- CISA adds Microsoft Azure and Ping Identity flaws to known exploited vulnerabilities catalog
+- G.SKILL website compromised to distribute malware via fake software downloads
+- Bronx man charged in $6 million cryptocurrency phishing scheme
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Kaspersky identifies HiveMind backdoor in espionage campaign targeting Russia and Belarus. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by CISA adds Microsoft Azure and Ping Identity flaws to known exploited vulnerabilities catalog. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by Global casino scam campaign uses celebrity impersonation to target users. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---

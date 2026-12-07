@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Kaspersky identifies HiveMind backdoor in espionage campaign targeting Russia and Belarus",
+    "published_wib": "2026-12-07T10:02:42+07:00",
+    "summary": "Security Affairs reports that researchers at Kaspersky have uncovered a previously unknown plugin named HiveMind, which is linked to a sophisticated cyber espionage campaign targeting various organizations across Russia and Belarus.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/kaspersky-identifies-hivemind-backdoor-in-espionage-campaign-targeting-russia-and-belarus"
+    ]
+  },
+  {
+    "title": "G.SKILL website compromised to distribute malware via fake software downloads",
+    "published_wib": "2026-12-07T09:41:06+07:00",
+    "summary": "The official website of computer accessory manufacturer G.SKILL has been compromised, leading to the distribution of malicious software through modified download links that install a backdoor on Windows devices, based on information published by Bleeping Computer.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/g-skill-website-compromised-to-distribute-malware-via-fake-software-downloads"
+    ]
+  },
+  {
+    "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+    "published_wib": "2026-12-07T09:15:11+07:00",
+    "summary": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33580"
+    ]
+  },
+  {
+    "title": "[+48h Old] Introducing AWS Credential Daemon",
+    "published_wib": "2026-12-05T04:57:05+07:00",
+    "summary": "Developer workstations have quietly become one of the hardest and most overlooked places in the enterprise to secure. Unlike tightly secured production environments, a developer\u2019s laptop is built for speed and broad reach. To get work done, developers and their coding agents hold standing access across code repositories, build pipelines, and cloud accounts.\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/"
+    ]
+  },
+  {
+    "title": "[+48h Old] G.SKILL website hacked to distribute malware in software downloads",
+    "published_wib": "2026-12-05T04:56:42+07:00",
+    "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+    ]
+  },
+  {
+    "title": "[+48h Old] Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "published_wib": "2026-12-04T23:16:11+07:00",
+    "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infecti\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+    ]
+  },
+  {
+    "title": "[+48h Old] Hackers use 820 YouTube videos to spread Roblox-themed malware",
+    "published_wib": "2026-12-04T21:15:23+07:00",
+    "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+    ]
+  },
+  {
+    "title": "[+48h Old] Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
+    "published_wib": "2026-12-04T21:00:48+07:00",
+    "summary": "Research by: Alexey Bukhteyev Key Takeaways Introduction Roblox is one of the world\u2019s largest online gaming platforms, where users can play games and create their own. It has 123 million daily active users. Among users who completed age checks, 35% are under 13. Like many gamers, Roblox players look for ways to gain an advantage [\u2026] The post Hidden Infostea\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/"
+    ]
+  },
+  {
+    "title": "[+48h Old] Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
+    "published_wib": "2026-12-04T19:41:06+07:00",
+    "summary": "A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress. The devices, registered in November, were tied to 326 user identities, and each carried a name made of the \u201cMH-\u201d prefix followed by 16 uppercase hexadecimal characters. Source: Huntress Device code\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/"
+    ]
+  },
+  {
+    "title": "[+48h Old] GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "published_wib": "2026-12-04T19:02:04+07:00",
+    "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    ]
+  }
+]

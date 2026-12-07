@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Global casino scam campaign uses celebrity impersonation to target users",
+    "published_wib": "2026-12-07T09:58:04+07:00",
+    "summary": "A sophisticated global casino scam known as FameBait is currently utilizing AI-generated imagery of celebrities to deceive users into installing malicious web applications, according to a recent report by Bleeping Computer.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/global-casino-scam-campaign-uses-celebrity-impersonation-to-target-users"
+    ]
+  },
+  {
+    "title": "Bronx man charged in $6 million cryptocurrency phishing scheme",
+    "published_wib": "2026-12-07T09:25:13+07:00",
+    "summary": "As reported by HackRead, a 21-year-old Bronx man has been charged for his alleged involvement in a sophisticated social engineering scam that resulted in the theft of more than $6 million in cryptocurrency from over 50 Coinbase customers.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/bronx-man-charged-in-6-million-cryptocurrency-phishing-scheme"
+    ]
+  },
+  {
+    "title": "Liberty Mutual investigates data breach after hackers email customers",
+    "published_wib": "2026-12-07T04:01:30+07:00",
+    "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+    ]
+  },
+  {
+    "title": "Operation Silent Payout targets Latin American financial systems",
+    "published_wib": "2026-12-07T02:38:02+07:00",
+    "summary": "Operation Silent Payout has compromised SMS gateways, phishing kits and payment infrastructure across nine Latin American countries to facilitate large-scale financial fraud, as first reported by Security Affairs.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/operation-silent-payout-targets-latin-american-financial-systems"
+    ]
+  },
+  {
+    "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+    "published_wib": "2026-12-07T01:36:49+07:00",
+    "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+    ]
+  },
+  {
+    "title": "Monash IVF data breach exposes fertility, patient data",
+    "published_wib": "2026-12-06T22:13:25+07:00",
+    "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+    ]
+  },
+  {
+    "title": "[+24h Old] GL.iNet admits using reverse shells on routers during breach response",
+    "published_wib": "2026-12-05T22:05:15+07:00",
+    "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+    ]
+  },
+  {
+    "title": "[+24h Old] CTM360: Fake Google Play and App Store pages push casino scams",
+    "published_wib": "2026-12-05T21:10:19+07:00",
+    "summary": "[...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+    ]
+  },
+  {
+    "title": "[+48h Old] Extortion gang emails LifeStance patients a link to leaked data",
+    "published_wib": "2026-12-04T22:52:15+07:00",
+    "summary": "The mental health provider confirmed a breach at one of its vendors and is urging patients to avoid links in the emails.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data"
+    ]
+  },
+  {
+    "title": "[+48h Old] DoorDash Hit by AI Attack, Customer Data Breached",
+    "published_wib": "2026-12-04T22:00:00+07:00",
+    "summary": "Food delivery giant DoorDash said customer contact details and some delivery information was accessed after attackers use AI tools to gain initial access",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/"
+    ]
+  }
+]
