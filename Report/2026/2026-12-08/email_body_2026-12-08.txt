@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- AI vulnerability discovery runs inside the Windows build pipeline
+- Vast.ai: 276-entry assessment, 17 Critical returned as P4 or Duplicate, no fix confirmed on day 46
+- 0day Rubbish batch 20 - 6 advisories (1 unauthenticated) in closed-source products
+- 24th European Semantic Web Conference (ESWC 2027): Final Call for Papers: Research/Resources/In-Use Tracks
+- Kaspersky Security Bulletin 2026. Statistics
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Kaspersky Security Bulletin 2026. Statistics. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by AI vulnerability discovery runs inside the Windows build pipeline. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by Product showcase: GitGuardian GitHub Security Audit reveals public credential exposure. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---

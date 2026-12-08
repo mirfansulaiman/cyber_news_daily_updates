@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Kaspersky Security Bulletin 2026. Statistics",
+    "published_wib": "2026-12-08T14:05:39+07:00",
+    "summary": "Kaspersky Security Bulletin 2026 contains global and regional statistics on malware and potentially unwanted software for the period from November 2025 to October 2026.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/"
+    ]
+  },
+  {
+    "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+    "published_wib": "2026-12-08T09:00:03+07:00",
+    "summary": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33586"
+    ]
+  },
+  {
+    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+    "published_wib": "2026-12-08T05:32:02+07:00",
+    "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+    ]
+  },
+  {
+    "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+    "published_wib": "2026-12-07T22:00:10+07:00",
+    "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
+    ]
+  },
+  {
+    "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+    "published_wib": "2026-12-07T21:45:00+07:00",
+    "summary": "Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969"
+    ]
+  },
+  {
+    "title": "[+24h Old] How a Multi-Brand Retail Organization Uses Interactive Malware Analysis to Support Cybersecurity Operations",
+    "published_wib": "2026-12-07T16:53:05+07:00",
+    "summary": "For large retail groups operating across multiple brands and markets, the complexity of their digital environment adds an extra layer of difficulty to detecting and mitigating cyber threats. What does it take to protect a complex digital environment while keeping business operations running smoothly? To find out, we spoke with a member of the cybersecurity\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://any.run/cybersecurity-blog/retail-group-success-story/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "published_wib": "2026-12-07T15:28:10+07:00",
+    "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include go\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+    "published_wib": "2026-12-07T13:00:00+07:00",
+    "summary": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/"
+    ]
+  },
+  {
+    "title": "[+24h Old] ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+    "published_wib": "2026-12-07T09:15:11+07:00",
+    "summary": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33580"
+    ]
+  },
+  {
+    "title": "[+24h Old] Kaspersky identifies HiveMind backdoor in espionage campaign targeting Russia and Belarus",
+    "published_wib": "2026-12-07T10:02:42+07:00",
+    "summary": "Security Affairs reports that researchers at Kaspersky have uncovered a previously unknown plugin named HiveMind, which is linked to a sophisticated cyber espionage campaign targeting various organizations across Russia and Belarus.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/kaspersky-identifies-hivemind-backdoor-in-espionage-campaign-targeting-russia-and-belarus"
+    ]
+  }
+]

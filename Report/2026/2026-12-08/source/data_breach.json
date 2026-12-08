@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Product showcase: GitGuardian GitHub Security Audit reveals public credential exposure",
+    "published_wib": "2026-12-08T12:30:52+07:00",
+    "summary": "GitGuardian\u2019s GitHub Security Audit is a free tool that helps security teams assess how exposed they are to valid, exposed credentials on public GitHub. It also identifies high-impact leaks, so remediation can start with the credentials that pose the most risk. The audit extends visibility beyond company-owned repositories by examining public GitHub activit\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/08/product-showcase-gitguardian-github-security-audit/"
+    ]
+  },
+  {
+    "title": "Korea\u2019s national AI datacenter cracked through an insecure Nvidia driver",
+    "published_wib": "2026-12-08T08:44:54+07:00",
+    "summary": "Hypervisor breached, and guest VMs started to do odd things at NHN Cloud",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179"
+    ]
+  },
+  {
+    "title": "HashiCorp GitHub breach exposes keys used to publish software",
+    "published_wib": "2026-12-08T01:25:28+07:00",
+    "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+    ]
+  },
+  {
+    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "published_wib": "2026-12-08T00:50:04+07:00",
+    "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+    ]
+  },
+  {
+    "title": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals",
+    "published_wib": "2026-12-07T23:15:00+07:00",
+    "summary": "Warning concerns forged proofs that could unlock fraudulent payments, ordinary wallets remain unaffected",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941"
+    ]
+  },
+  {
+    "title": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
+    "published_wib": "2026-12-07T23:04:00+07:00",
+    "summary": "HashiCorp bot accounts were abused to pull release signing keys out of its build pipelines",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/"
+    ]
+  },
+  {
+    "title": "30 new rules for GitHub attacks that start with a stolen identity",
+    "published_wib": "2026-12-07T22:30:00+07:00",
+    "summary": "Elastic Security now ships 50 GitHub threat detection rules. They flag disabled MFA, tokens cloning repositories from unfamiliar networks, and deleted Actions runs. Each alert looks minor alone, so an ES|QL query groups them into one investigation.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd"
+    ]
+  },
+  {
+    "title": "7th December\u2013 Threat Intelligence Report",
+    "published_wib": "2026-12-07T22:08:54+07:00",
+    "summary": "For the latest discoveries in cyber research for the week of 7th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Nexcol, Canada\u2019s export permit system for military equipment, has suffered a cyberattack that exposed at least 125,000 files and affected approximately 4,600 individuals and organizations. The attack also disr\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/"
+    ]
+  },
+  {
+    "title": "DoorDash hack allegedly exposed 274 million email addresses",
+    "published_wib": "2026-12-07T21:51:42+07:00",
+    "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+    ]
+  },
+  {
+    "title": "US Power Giant NRG Reveals Customer Data Theft",
+    "published_wib": "2026-12-07T19:49:10+07:00",
+    "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"
+    ]
+  }
+]

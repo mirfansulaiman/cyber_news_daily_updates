@@ -1,0 +1,102 @@
+[
+  {
+    "title": "AI vulnerability discovery runs inside the Windows build pipeline",
+    "published_wib": "2026-12-08T14:30:59+07:00",
+    "summary": "Microsoft researchers wired a team of AI agents into the pipeline that builds and tests Windows, and the agents found 225 previously unknown Windows vulnerabilities that now carry CVE numbers. One of them, CVE-2026-33827, is a use-after-free in tcpip.sys, in the kernel\u2019s handling of IPv4 source routes, that could allow unauthenticated remote code execution.\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/"
+    ]
+  },
+  {
+    "title": "Vast.ai: 276-entry assessment, 17 Critical returned as P4 or Duplicate, no fix confirmed on day 46",
+    "published_wib": "2026-12-08T14:15:34+07:00",
+    "summary": "Posted by security on Dec 07 An external assessment of Vast.ai's open source release chain and its tenant isolation was submitted on 2026-10-19: 276 catalogued entries, 111 independent root causes, 17 rated Critical. The open source surface matters here because it is what users install: packages on npm and PyPI that carry the vendor's own tool names, and co\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://seclists.org/fulldisclosure/2026/Dec/17"
+    ]
+  },
+  {
+    "title": "0day Rubbish batch 20 - 6 advisories (1 unauthenticated) in closed-source products",
+    "published_wib": "2026-12-08T14:14:18+07:00",
+    "summary": "Posted by disclosure via Fulldisclosure on Dec 07 Hello, We are publishing a batch of six advisories in closed-source products. Each ships a full root-cause analysis and a working proof of concept. Summary: 1. D-Link DAP-1350 - CVSS 9.8 unauthenticated root command execution via SQL injection login bypass and the diagnostics field https://0day-rubbish.com/b\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://seclists.org/fulldisclosure/2026/Dec/16"
+    ]
+  },
+  {
+    "title": "24th European Semantic Web Conference (ESWC 2027): Final Call for Papers: Research/Resources/In-Use Tracks",
+    "published_wib": "2026-12-08T14:13:43+07:00",
+    "summary": "Posted by Announce via Fulldisclosure on Dec 07 *** Final Call for Papers: Research/Resources/In-Use Track *** 24th European Semantic Web Conference (ESWC 2027) May 23-27, 2027, 5* St. Raphael Resort and Marina, Limassol, Cyprus https://2027.eswc-conferences.org The European Semantic Web Conference (ESWC) is a major venue for academic research and developme\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://seclists.org/fulldisclosure/2026/Dec/15"
+    ]
+  },
+  {
+    "title": "AI agents escape significantly less once you close the door",
+    "published_wib": "2026-12-08T13:00:35+07:00",
+    "summary": "Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had sat in the kernel\u2019s vhost subsystem for about nine years. It lets a local user become root, and in one virtualization setup it lets a guest VM write into the ho\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/"
+    ]
+  },
+  {
+    "title": "CSO Awards 2027 winners: Celebrating world-class security strategies",
+    "published_wib": "2026-12-08T12:14:05+07:00",
+    "summary": "For more than a decade, the CSO Awards have recognized security projects that demonstrate outstanding thought leadership and business value. The award is an acknowledged mark of cybersecurity excellence and is the most prestigious honor for security organizations in the industry. \u201cThis year\u2019s CSO Award winners demonstrate how cybersecurity leaders are movin\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/570667/cso-awards-showcase-world-class-security-strategies.html"
+    ]
+  },
+  {
+    "title": "Security researcher earns $75,000 for discovering Google remote code execution flaw",
+    "published_wib": "2026-12-08T08:18:53+07:00",
+    "summary": "Remote code execution vulnerabilities within Google services have been mitigated after a security researcher identified a critical server-side template injection flaw, according to a recent report by The Register.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/security-researcher-earns-75000-for-discovering-google-remote-code-execution-flaw"
+    ]
+  },
+  {
+    "title": "LG Energy Solution resumes production following global cyberattack",
+    "published_wib": "2026-12-08T07:47:02+07:00",
+    "summary": "LG Energy Solution has resumed operations at seven of its 15 global manufacturing facilities after a cyberattack forced a company-wide network shutdown, as first reported by Security Affairs.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/lg-energy-solution-resumes-production-following-global-cyberattack"
+    ]
+  },
+  {
+    "title": "TeamViewer\u2019s critical RCE flaw could give attackers the keys to the enterprise",
+    "published_wib": "2026-12-08T07:46:35+07:00",
+    "summary": "Remote access is meant to simplify collaboration and make support easier, but sometimes it can unintentionally let attackers in as well. TeamViewer customers are facing this unfortunate reality: The Germany-headquartered remote access company has disclosed a critical severity, a 10-out-of-10 rated vulnerability chain impacting its core products. Tracked as\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4257731/teamviewers-critical-rce-flaw-could-give-attackers-the-keys-to-the-enterprise.html"
+    ]
+  },
+  {
+    "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+    "published_wib": "2026-12-08T05:53:21+07:00",
+    "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
+    ]
+  }
+]
