@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development
+- OpenWrt shrinks security support window, citing its small and part-time team
+- Cargo thieves are bringing highway hijackings to the inbox
+- December Patch Tuesday report: Year closes with Microsoft having fixed almost 6,500 holes, an annual record
+- ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by OpenWrt shrinks security support window, citing its small and part-time team. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by South Korea, Singapore, Hong Kong Scramble Following Financial Breaches. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---

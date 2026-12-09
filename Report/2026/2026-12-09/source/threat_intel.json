@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development",
+    "published_wib": "2026-12-09T13:30:47+07:00",
+    "summary": "Your organization has rolled out AI coding agents. They act as your employees, with the same permissions, and faster than anyone can review. A security lead who could once take apart any incident by hand now faces a growing backlog and sees a different agent configuration on every laptop. The Adversa AI AIDR platform watches agents such as Claude Code, Copi\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/09/product-showcase-adversa-ai-aidr-platform/"
+    ]
+  },
+  {
+    "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+    "published_wib": "2026-12-09T09:00:02+07:00",
+    "summary": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33590"
+    ]
+  },
+  {
+    "title": "State Department shuts down payment system following cyber intrusion",
+    "published_wib": "2026-12-09T07:02:37+07:00",
+    "summary": "The State Department recently disabled the Secure HTTP Internet File Transfer System after discovering unauthorized access to the unclassified platform, as first reported by Nextgov.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/state-department-shuts-down-payment-system-following-cyber-intrusion"
+    ]
+  },
+  {
+    "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+    "published_wib": "2026-12-09T04:19:05+07:00",
+    "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months"
+    ]
+  },
+  {
+    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+    "published_wib": "2026-12-09T03:55:48+07:00",
+    "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
+    ]
+  },
+  {
+    "title": "ClickFix campaign targets crypto users with AI coding agent",
+    "published_wib": "2026-12-09T02:31:32+07:00",
+    "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog .",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    ]
+  },
+  {
+    "title": "New macOS malware hides remote access behind virtual display",
+    "published_wib": "2026-12-09T01:55:03+07:00",
+    "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/"
+    ]
+  },
+  {
+    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+    "published_wib": "2026-12-08T23:41:03+07:00",
+    "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+    ]
+  },
+  {
+    "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+    "published_wib": "2026-12-08T22:35:21+07:00",
+    "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps"
+    ]
+  },
+  {
+    "title": "LawfulRAT macOS Malware Runs Hidden Browser to Hijack Sessions",
+    "published_wib": "2026-12-08T22:30:00+07:00",
+    "summary": "Jamf found Mac malware posing as TradingView that can secretly drive a victim's logged-in browser",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/lawfulrat-mac-malware-hidden/"
+    ]
+  }
+]
