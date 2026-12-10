@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse
+- Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium
+- Cisco warns of new Secure Email Gateway zero-day exploited in attacks
+- 2026 Cyber Threat Landscape: Global Trends and Insights Across Six Industries
+- CISOs can’t afford to wait for AI to become risk-free
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by 2026 Cyber Threat Landscape: Global Trends and Insights Across Six Industries. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by China-linked cybercrime service offers cheap bot detection bypasses. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---

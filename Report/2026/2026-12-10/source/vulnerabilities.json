@@ -1,0 +1,102 @@
+[
+  {
+    "title": "NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse",
+    "published_wib": "2026-12-10T17:00:00+07:00",
+    "summary": "Critical vulnerability in .NET Framework dubbed \u201cNemesIIS\u201d is being exploited in the wild",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/"
+    ]
+  },
+  {
+    "title": "Cloudflare\u2019s forced withdrawal of 1.1.1.1 from Belgium",
+    "published_wib": "2026-12-10T17:00:00+07:00",
+    "summary": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this announcement now to try to raise awareness of the issue\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+    ]
+  },
+  {
+    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+    "published_wib": "2026-12-10T16:44:22+07:00",
+    "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+    ]
+  },
+  {
+    "title": "CISOs can\u2019t afford to wait for AI to become risk-free",
+    "published_wib": "2026-12-10T16:03:19+07:00",
+    "summary": "For many chief information security officers (CISOs), artificial intelligence presents an uncomfortable dilemma. Move too quickly, and you risk introducing technologies you don\u2019t fully understand into critical business operations. Move too slowly, and you risk falling behind. Both concerns are legitimate, but the bigger mistake is assuming that avoiding AI\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4258573/cisos-cant-afford-to-wait-for-ai-to-become-risk-free.html"
+    ]
+  },
+  {
+    "title": "Netskope Skylight blocks risky AI agent actions on endpoints",
+    "published_wib": "2026-12-10T15:28:44+07:00",
+    "summary": "Netskope has announced a significant expansion of Netskope Skylight Agent Action Control, giving organizations visibility, risk assessment and control over AI agents running on the endpoint (including Claude Desktop, Microsoft Copilot and ChatGPT Desktop). Delivered through Netskope\u2019s existing unified client, the new capabilities enforce policies that stop\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/10/netskope-skylight-agent-action-control/"
+    ]
+  },
+  {
+    "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+    "published_wib": "2026-12-10T15:01:11+07:00",
+    "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+    ]
+  },
+  {
+    "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+    "published_wib": "2026-12-10T14:40:54+07:00",
+    "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
+    ]
+  },
+  {
+    "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+    "published_wib": "2026-12-10T14:35:31+07:00",
+    "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+    ]
+  },
+  {
+    "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+    "published_wib": "2026-12-10T14:27:01+07:00",
+    "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. Th\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+    ]
+  },
+  {
+    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "published_wib": "2026-12-10T13:41:22+07:00",
+    "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request contai\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+    ]
+  }
+]

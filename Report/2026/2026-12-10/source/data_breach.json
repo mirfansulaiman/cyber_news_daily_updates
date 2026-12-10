@@ -1,0 +1,102 @@
+[
+  {
+    "title": "China-linked cybercrime service offers cheap bot detection bypasses",
+    "published_wib": "2026-12-10T07:59:04+07:00",
+    "summary": "HackRead reports that a China-linked cybercrime service is selling bypasses for online bot and fraud detection systems for as little as $1 per 1,000 attempts.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/china-linked-cybercrime-service-offers-cheap-bot-detection-bypasses"
+    ]
+  },
+  {
+    "title": "International Bancshares Corporation reports data breach following social engineering attack",
+    "published_wib": "2026-12-10T07:53:35+07:00",
+    "summary": "Reported by The Record. International Bancshares Corporation recently disclosed a significant cybersecurity incident involving the theft of sensitive customer information, including Social Security numbers and account details.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/international-bancshares-corporation-reports-data-breach-following-social-engineering-attack"
+    ]
+  },
+  {
+    "title": "Nvidia blames ransomware gang's leak on third-party supplier",
+    "published_wib": "2026-12-10T07:08:44+07:00",
+    "summary": "The Gentlemen came calling and the AI chipmaker didn't answer",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739"
+    ]
+  },
+  {
+    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+    "published_wib": "2026-12-10T06:05:10+07:00",
+    "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+    ]
+  },
+  {
+    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+    "published_wib": "2026-12-10T03:57:15+07:00",
+    "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+    ]
+  },
+  {
+    "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
+    "published_wib": "2026-12-10T00:59:00+07:00",
+    "summary": "Investment platform says funds are safe, but won't say how many clients were affected",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649"
+    ]
+  },
+  {
+    "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+    "published_wib": "2026-12-09T22:01:11+07:00",
+    "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/"
+    ]
+  },
+  {
+    "title": "Australia Post Data Breach Impacts 5.3 Million People",
+    "published_wib": "2026-12-09T20:59:31+07:00",
+    "summary": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/"
+    ]
+  },
+  {
+    "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+    "published_wib": "2026-12-09T18:00:00+07:00",
+    "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
+    ]
+  },
+  {
+    "title": "[+24h Old] UK Government Unveils National Cyber Action Plan with Urgent Call to Action",
+    "published_wib": "2026-12-09T16:35:00+07:00",
+    "summary": "The UK's National Cyber Action Plan includes ransomware payment ban and legislative reforms",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/"
+    ]
+  }
+]

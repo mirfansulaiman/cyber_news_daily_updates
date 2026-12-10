@@ -1,0 +1,102 @@
+[
+  {
+    "title": "2026 Cyber Threat Landscape: Global Trends and Insights Across Six Industries",
+    "published_wib": "2026-12-10T16:31:25+07:00",
+    "summary": "Based on 5.9 million sandbox analyses, ANY.RUN\u2018s 2026 Threat Report examines how the cyber threat landscape evolved globally and across six industries: banking, government, manufacturing, technology, telecom, and logistics. While several major threat trends emerged across all six sectors, notable differences in malware composition, credential theft, phishin\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://any.run/cybersecurity-blog/annual-report-2026/"
+    ]
+  },
+  {
+    "title": "Third-party risk doesn\u2019t stand still. Your vendor review process shouldn\u2019t either",
+    "published_wib": "2026-12-10T13:00:05+07:00",
+    "summary": "Most third-party risk management (TPRM) programs begin with a moment in time. A vendor enters procurement, passes a security review, and gets approved with a set of mitigating controls based on its deployment scope and risk assessment. Then everything changes. This article explains why a point-in-time review drifts out of date, a four-step adaptive approach\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/10/nudge-security-adaptive-risk-management/"
+    ]
+  },
+  {
+    "title": "Russian-aligned Caspian Raven group targets energy and defense sectors",
+    "published_wib": "2026-12-10T07:58:33+07:00",
+    "summary": "Based on information from The Hacker News, a sophisticated cyber espionage campaign dubbed Caspian Raven is targeting critical infrastructure across Central Asia, the Caucasus and beyond.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/russian-aligned-caspian-raven-group-targets-energy-and-defense-sectors"
+    ]
+  },
+  {
+    "title": "Security researchers identify vulnerabilities in Lenovo docking stations",
+    "published_wib": "2026-12-10T07:44:05+07:00",
+    "summary": "Per Cyber Insider, security researchers have uncovered critical vulnerabilities in a Lenovo ThinkPad docking station that allow attackers to transform the hardware into a rogue USB keyboard capable of compromising connected laptops.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/security-researchers-identify-vulnerabilities-in-lenovo-docking-stations"
+    ]
+  },
+  {
+    "title": "Turkish banking customers targeted by JANET#LEDGER phishing campaign",
+    "published_wib": "2026-12-10T07:37:43+07:00",
+    "summary": "Phishing emails masquerading as Halkbank account statements are currently distributing the VIP Keylogger malware to unsuspecting users, according to a recent report by HackRead.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.scworld.com/brief/turkish-banking-customers-targeted-by-janetledger-phishing-campaign"
+    ]
+  },
+  {
+    "title": "2026-12-09: SmartApeSG ClickFix to intial malware to follow-up malware",
+    "published_wib": "2026-12-10T04:56:00+07:00",
+    "summary": "2026-12-09: SmartApeSG ClickFix to intial malware to follow-up malware",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.malware-traffic-analysis.net/2026/12/09/index.html"
+    ]
+  },
+  {
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
+    "published_wib": "2026-12-10T03:11:08+07:00",
+    "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+    ]
+  },
+  {
+    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+    "published_wib": "2026-12-10T00:28:54+07:00",
+    "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armen\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
+    ]
+  },
+  {
+    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+    "published_wib": "2026-12-09T21:27:04+07:00",
+    "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the arti\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+    ]
+  },
+  {
+    "title": "StormStealer Infostealer Hides Payload Inside Playable MP4 Video",
+    "published_wib": "2026-12-09T21:00:00+07:00",
+    "summary": "StormStealer pulls its final stage from a video that plays as a short black clip",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/"
+    ]
+  }
+]
