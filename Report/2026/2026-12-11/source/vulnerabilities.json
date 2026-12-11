@@ -1,0 +1,102 @@
+[
+  {
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "published_wib": "2026-12-11T16:34:17+07:00",
+    "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+    ]
+  },
+  {
+    "title": "Microsoft Entra gives admins a way to block unwanted identity changes",
+    "published_wib": "2026-12-11T16:32:40+07:00",
+    "summary": "Microsoft Entra resource policy lets organizations block certain identity configuration changes before they take effect, including the accidental deletion of an active Conditional Access policy. The feature is in preview. Source: Microsoft How Entra evaluates configuration changes Part of Microsoft Entra Tenant Governance, resource policy evaluates matching\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/"
+    ]
+  },
+  {
+    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+    "published_wib": "2026-12-11T16:19:37+07:00",
+    "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-lo\u2026",
+    "why_it_matters": "Publicly discussed 0-days often see rapid weaponization, increasing the risk of opportunistic attacks at scale.",
+    "recommendation": "Apply vendor guidance immediately, reduce attack surface, and monitor for IoCs/exploitation telemetry until patches are fully deployed.",
+    "sources": [
+      "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+    ]
+  },
+  {
+    "title": "Embedding MCP into identity and access management",
+    "published_wib": "2026-12-11T16:02:40+07:00",
+    "summary": "Most enterprises have spent a decade modernizing identity. They moved to cloud identity providers, adopted SSO and MFA, deployed identity governance and put privileged access behind a vault. Yet the daily experience of IAM has barely changed. Users still hunt through catalogs for the right entitlement. Managers still rubber-stamp quarterly certifications th\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4259152/embedding-mcp-into-identity-and-access-management.html"
+    ]
+  },
+  {
+    "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+    "published_wib": "2026-12-11T15:56:38+07:00",
+    "summary": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
+    ]
+  },
+  {
+    "title": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
+    "published_wib": "2026-12-11T14:30:11+07:00",
+    "summary": "Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs. VERIMORPH architecture (Source: Research paper) \u201cA secret that never changes gives the attacker unlimited time; a system that reacts only after an alert gives the attacker a h\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/"
+    ]
+  },
+  {
+    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+    "published_wib": "2026-12-11T14:06:30+07:00",
+    "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactiv\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+    ]
+  },
+  {
+    "title": "AI cyberattacks are getting cheaper, and security spending has to change",
+    "published_wib": "2026-12-11T13:30:39+07:00",
+    "summary": "In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and faster. He says defenders should focus on malicious behavior instead of specific tools, rank vulnerabilities by exploitability and business impact, and cut standing privileges. He a\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/"
+    ]
+  },
+  {
+    "title": "Should organizations be required to maintain a human-controlled kill switch for AI agents?",
+    "published_wib": "2026-12-11T13:00:11+07:00",
+    "summary": "AI agents with access to production systems write code, move data and take actions. A single misstep can expose customer data or disrupt financial systems before anyone notices, according to Harness\u2019 The State of AI Agent Security 2026 report. Agents are overstepping their boundaries Forty-one percent of organizations run more than 1,000 agents in productio\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/"
+    ]
+  },
+  {
+    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+    "published_wib": "2026-12-11T12:03:54+07:00",
+    "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected appl\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+    ]
+  }
+]

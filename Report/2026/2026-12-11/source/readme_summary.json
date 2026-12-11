@@ -1,0 +1,7 @@
+{
+  "highlights_led_by_exploit_ready_vulns": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks and Microsoft Entra gives admins a way to block unwanted identity changes. Treat newly published PoCs and early exploitation signals as immediate patch/mitigation triggers for internet-facing and fleet-wide infrastructure.",
+  "endpoint_posture_under_pressure": "2026-12-10: DowntheDRAIN infostealer infection from Macfinger ClickFix Campaign. Tighten EDR coverage, block known IoCs where available, and validate software supply-chain integrity in build and CI/CD.",
+  "identity_and_edge_access_risks": "Hackers reportedly breach US Cyber Command, target Pentagon. Prioritize MFA enforcement, phishing-resistant authentication, and reduce management-plane exposure for edge services and remote access.",
+  "issue_date": "2026-12-11",
+  "vol": "008"
+}

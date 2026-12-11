@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- F5 warns of BIG-IP APM, AI security zero-days exploited in attacks
+- Microsoft Entra gives admins a way to block unwanted identity changes
+- SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit
+- Embedding MCP into identity and access management
+- Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Fake CNN and CBS News emails are selling miracle cures. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by F5 warns of BIG-IP APM, AI security zero-days exploited in attacks. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by Hackers reportedly breach US Cyber Command, target Pentagon. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---
