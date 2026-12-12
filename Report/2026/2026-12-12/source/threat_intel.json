@@ -1,0 +1,102 @@
+[
+  {
+    "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+    "published_wib": "2026-12-11T22:25:18+07:00",
+    "summary": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban appeared first on SecurityWeek .",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/"
+    ]
+  },
+  {
+    "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
+    "published_wib": "2026-12-11T19:00:14+07:00",
+    "summary": "As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down as Director of the Internet Storm Center on December 31, 2026. It is my turn to be on duty today, and it is a privilege to share my reflections as an ISC Handler. This diary entry is not about vulnerabilities, ph\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33608"
+    ]
+  },
+  {
+    "title": "[+24h Old] ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
+    "published_wib": "2026-12-11T09:00:03+07:00",
+    "summary": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33606"
+    ]
+  },
+  {
+    "title": "[+24h Old] 2026-12-10: DowntheDRAIN infostealer infection from Macfinger ClickFix Campaign",
+    "published_wib": "2026-12-11T08:12:00+07:00",
+    "summary": "2026-12-10: DowntheDRAIN infostealer infection from Macfinger ClickFix Campaign",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.malware-traffic-analysis.net/2026/12/10/index.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] New TurnTag ICS malware changed settings in attacks on water utilities",
+    "published_wib": "2026-12-11T04:38:10+07:00",
+    "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+    "published_wib": "2026-12-11T02:38:50+07:00",
+    "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk"
+    ]
+  },
+  {
+    "title": "[+24h Old] ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+    "published_wib": "2026-12-11T01:07:02+07:00",
+    "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There\u2019s also a strange gap between what attackers are already doing with AI and what researchers are still trying to\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware",
+    "published_wib": "2026-12-10T23:00:00+07:00",
+    "summary": "PureHVNC RAT reached victims through Nvalt, a Python tool spread by fake complaint emails",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Lattice loader uses Deno to deliver RATs to Windows PCs",
+    "published_wib": "2026-12-10T22:27:55+07:00",
+    "summary": "We traced how Lattice uses an executable built with Deno to deliver a remote access Trojan that can let attackers control a Windows PC.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs"
+    ]
+  },
+  {
+    "title": "[+24h Old] Malwarebytes earns PCMag Editors\u2019 Choice, five Readers\u2019 Choice wins, and a perfect AV-TEST score",
+    "published_wib": "2026-12-10T21:00:00+07:00",
+    "summary": "PCMag readers picked Malwarebytes as their favorite PC security suite for the second year running. See what else stood out in the latest reviews and tests.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-pcmag-editors-choice-five-readers-choice-wins-and-a-perfect-av-test-score"
+    ]
+  }
+]

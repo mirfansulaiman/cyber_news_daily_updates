@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "published_wib": "2026-12-12T16:44:28+07:00",
+    "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+    ]
+  },
+  {
+    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+    "published_wib": "2026-12-12T10:20:24+07:00",
+    "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. The post Beyond\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+    ]
+  },
+  {
+    "title": "CISA adds four critical vulnerabilities to known exploited catalog",
+    "published_wib": "2026-12-12T06:15:34+07:00",
+    "summary": "As detailed in Security Affairs, the Cybersecurity and Infrastructure Security Agency has added four significant vulnerabilities to its Known Exploited Vulnerabilities catalog.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/cisa-adds-four-critical-vulnerabilities-to-known-exploited-catalog-7073"
+    ]
+  },
+  {
+    "title": "Critical vulnerabilities discovered in popular orjson Python library",
+    "published_wib": "2026-12-12T06:08:41+07:00",
+    "summary": "According to Bleeping Computer, multiple critical vulnerabilities in the orjson Python library remain unpatched, posing significant risks to applications that rely on the tool for JSON processing.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/critical-vulnerabilities-discovered-in-popular-orjson-python-library"
+    ]
+  },
+  {
+    "title": "National Academies report advises against creating a separate cyber force",
+    "published_wib": "2026-12-12T06:07:16+07:00",
+    "summary": "According to Defensescoop, a committee of subject matter experts organized by the National Academies of Sciences, Engineering, and Medicine has recommended against the creation of a new military service focused on cyber operations.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/national-academies-report-advises-against-creating-a-separate-cyber-force"
+    ]
+  },
+  {
+    "title": "Intel researchers detail Etherscape cloud security vulnerability",
+    "published_wib": "2026-12-12T06:04:47+07:00",
+    "summary": "Etherscape is a newly identified attack method that allows a malicious cloud tenant to compromise a physical server from an unprivileged virtual machine by exploiting network card driver vulnerabilities, according to a recent report by Security Week.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/intel-researchers-detail-etherscape-cloud-security-vulnerability"
+    ]
+  },
+  {
+    "title": "Image-Line releases security update for critical FL Studio code execution flaw",
+    "published_wib": "2026-12-12T06:02:35+07:00",
+    "summary": "Based on information from Bleeping Computer, Image-Line is urging users of its FL Studio digital audio workstation to update their software following the discovery of a code execution vulnerability.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/image-line-releases-security-update-for-critical-fl-studio-code-execution-flaw"
+    ]
+  },
+  {
+    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+    "published_wib": "2026-12-12T04:40:18+07:00",
+    "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+    ]
+  },
+  {
+    "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+    "published_wib": "2026-12-12T01:57:58+07:00",
+    "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" if there are significant new developments.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33616"
+    ]
+  },
+  {
+    "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+    "published_wib": "2026-12-12T01:38:29+07:00",
+    "summary": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11) appeared first on Unit 42 .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+    ]
+  }
+]

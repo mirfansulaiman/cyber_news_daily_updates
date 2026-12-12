@@ -1,0 +1,7 @@
+{
+  "highlights_led_by_exploit_ready_vulns": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory and Beyond patching: Protecting your business against AI-enabled attacks like ARTEX. Treat newly published PoCs and early exploitation signals as immediate patch/mitigation triggers for internet-facing and fleet-wide infrastructure.",
+  "endpoint_posture_under_pressure": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban. Tighten EDR coverage, block known IoCs where available, and validate software supply-chain integrity in build and CI/CD.",
+  "identity_and_edge_access_risks": "GitHub reports increased scope of internal repository breach. Prioritize MFA enforcement, phishing-resistant authentication, and reduce management-plane exposure for edge services and remote access.",
+  "issue_date": "2026-12-12",
+  "vol": "008"
+}

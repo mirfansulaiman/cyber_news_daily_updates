@@ -1,0 +1,102 @@
+[
+  {
+    "title": "GitHub reports increased scope of internal repository breach",
+    "published_wib": "2026-12-12T06:02:47+07:00",
+    "summary": "GitHub disclosed that attackers successfully breached approximately 4,300 internal repositories during a security incident that occurred in May 2026, according to a recent report by Bleeping Computer.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/github-reports-increased-scope-of-internal-repository-breach"
+    ]
+  },
+  {
+    "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+    "published_wib": "2026-12-12T04:13:30+07:00",
+    "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
+    ]
+  },
+  {
+    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+    "published_wib": "2026-12-12T03:16:48+07:00",
+    "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+    ]
+  },
+  {
+    "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+    "published_wib": "2026-12-12T00:09:20+07:00",
+    "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
+    ]
+  },
+  {
+    "title": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
+    "published_wib": "2026-12-11T23:45:00+07:00",
+    "summary": "Elastic Defend now detects encryptors nobody has seen before on your Linux servers, and lets you turn what your team learns from one incident into a memory detection that runs across the fleet.",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning"
+    ]
+  },
+  {
+    "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+    "published_wib": "2026-12-11T20:32:50+07:00",
+    "summary": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
+    ]
+  },
+  {
+    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+    "published_wib": "2026-12-11T20:07:34+07:00",
+    "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like inf\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
+    ]
+  },
+  {
+    "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+    "published_wib": "2026-12-11T19:15:28+07:00",
+    "summary": "Investigators seized the group\u2019s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"
+    ]
+  },
+  {
+    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "published_wib": "2026-12-11T19:00:03+07:00",
+    "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. Th\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+    ]
+  },
+  {
+    "title": "Avant Data Breach Impacts Close to 11 Million People",
+    "published_wib": "2026-12-11T18:54:55+07:00",
+    "summary": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"
+    ]
+  }
+]
