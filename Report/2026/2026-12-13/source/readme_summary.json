@@ -1,0 +1,7 @@
+{
+  "highlights_led_by_exploit_ready_vulns": "Cybersecurity issue disrupts health care marketplace websites in multiple states and AI-powered cyberattacks can be disrupted by Tetris, Breakout. Treat newly published PoCs and early exploitation signals as immediate patch/mitigation triggers for internet-facing and fleet-wide infrastructure.",
+  "endpoint_posture_under_pressure": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200. Tighten EDR coverage, block known IoCs where available, and validate software supply-chain integrity in build and CI/CD.",
+  "identity_and_edge_access_risks": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached. Prioritize MFA enforcement, phishing-resistant authentication, and reduce management-plane exposure for edge services and remote access.",
+  "issue_date": "2026-12-13",
+  "vol": "008"
+}
