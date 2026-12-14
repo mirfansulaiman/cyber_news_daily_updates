@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Why blaming AI as \u2018rogue\u2019 is the wrong fix for AI security failures",
+    "published_wib": "2026-12-14T16:03:19+07:00",
+    "summary": "The headlines around agentic AI incidents have been dramatic. Autonomous agents breaking out of test environments, coordinating attacks and exploiting systems that were never meant to be touched. A phrase like \u201cgoing rogue\u201d brings a certain vividness to the description. But \u201c rogue AI \u201d is the wrong diagnosis for the wave of agent incidents, and a wrong dia\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4259891/why-blaming-ai-as-rogue-is-the-wrong-fix-for-ai-security-failures.html"
+    ]
+  },
+  {
+    "title": "Scores of US Government Sites Compromised by NemesIIS and ARTEX",
+    "published_wib": "2026-12-14T15:57:00+07:00",
+    "summary": "A Chinese threat actor has accessed 80+ US government sites exploiting NemesIIS with ARTEX",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/"
+    ]
+  },
+  {
+    "title": "6 signs you\u2019re not so CISO",
+    "published_wib": "2026-12-14T15:26:59+07:00",
+    "summary": "In these perilous times, CISOs face plenty of serious challenges. While most threats come from external sources, many security leaders also face a growing internal danger \u2014 colleagues who think they can do your job better. Are you allowing enterprise counterparts, frequently well intentioned (although sometimes not), to usurp and potentially threaten your c\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4258865/6-signs-youre-not-so-ciso.html"
+    ]
+  },
+  {
+    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+    "published_wib": "2026-12-14T14:57:25+07:00",
+    "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critica\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+    ]
+  },
+  {
+    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+    "published_wib": "2026-12-14T14:48:35+07:00",
+    "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessibl\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+    ]
+  },
+  {
+    "title": "AiSOC: Open-source AI security operations center",
+    "published_wib": "2026-12-14T14:00:23+07:00",
+    "summary": "AiSOC is an open-source platform for running a security operations center (SOC). It uses AI agents to sort, group and investigate alerts, and it logs each step of their work so an analyst can review it later. AiSOC takes in data from the security products an organization already runs and checks it against detection rules. It groups related alerts into incid\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/"
+    ]
+  },
+  {
+    "title": "ING Bank offers lessons in tailoring AI to security operations",
+    "published_wib": "2026-12-14T13:15:36+07:00",
+    "summary": "A senior security manager at ING Bank took to the stage at Black Hat Europe to offer lessons on the benefits and limitations of implementing AI for security operations in a large, regulated environment. Among ING Bank\u2019s uses include applying AI-driven security analytics to email and web-upload data loss prevention, as well as the detection of credentials in\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4259993/ing-bank-offers-lessons-in-tailoring-ai-to-security-operations.html"
+    ]
+  },
+  {
+    "title": "Healthcare\u2019s median ransom payment hits $1.5 million",
+    "published_wib": "2026-12-14T12:00:12+07:00",
+    "summary": "Compromised credentials were the leading technical cause of ransomware attacks reported by healthcare organizations, accounting for 32% of incidents, according to Sophos\u2019s State of Ransomware in Healthcare 2026. The survey drew on responses from IT and cybersecurity leaders whose organizations had experienced ransomware attacks in the previous year. \u201cIdenti\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/"
+    ]
+  },
+  {
+    "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+    "published_wib": "2026-12-13T22:02:32+07:00",
+    "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33618"
+    ]
+  },
+  {
+    "title": "[+24h Old] Cybersecurity issue disrupts health care marketplace websites in multiple states",
+    "published_wib": "2026-12-13T03:32:32+07:00",
+    "summary": "A cybersecurity issue forced health care insurance marketplace websites across at least nine states to go offline on Friday, according to a recent report by NBC News.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/cybersecurity-issue-disrupts-health-care-marketplace-websites-in-multiple-states"
+    ]
+  }
+]

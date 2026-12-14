@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
+    "published_wib": "2026-12-14T13:30:32+07:00",
+    "summary": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33622"
+    ]
+  },
+  {
+    "title": "Microsoft identifies ShadowWraith backdoor used by Russian espionage group",
+    "published_wib": "2026-12-14T10:47:08+07:00",
+    "summary": "ShadowWraith, a sophisticated Windows backdoor, is being deployed by the Russian espionage group known as Secret Blizzard to execute dynamic C# code in memory on compromised systems, as first reported by The Hacker News.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/microsoft-identifies-shadowwraith-backdoor-used-by-russian-espionage-group"
+    ]
+  },
+  {
+    "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+    "published_wib": "2026-12-14T09:00:02+07:00",
+    "summary": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33620"
+    ]
+  },
+  {
+    "title": "[+24h Old] China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "published_wib": "2026-12-13T13:14:43+07:00",
+    "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters kn\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+    ]
+  },
+  {
+    "title": "[+48h Old] In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+    "published_wib": "2026-12-11T22:25:18+07:00",
+    "summary": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban appeared first on SecurityWeek .",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/"
+    ]
+  },
+  {
+    "title": "[+48h Old] A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
+    "published_wib": "2026-12-11T19:00:14+07:00",
+    "summary": "As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down as Director of the Internet Storm Center on December 31, 2026. It is my turn to be on duty today, and it is a privilege to share my reflections as an ISC Handler. This diary entry is not about vulnerabilities, ph\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33608"
+    ]
+  },
+  {
+    "title": "[+48h Old] ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
+    "published_wib": "2026-12-11T09:00:03+07:00",
+    "summary": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33606"
+    ]
+  },
+  {
+    "title": "[+48h Old] 2026-12-10: DowntheDRAIN infostealer infection from Macfinger ClickFix Campaign",
+    "published_wib": "2026-12-11T08:12:00+07:00",
+    "summary": "2026-12-10: DowntheDRAIN infostealer infection from Macfinger ClickFix Campaign",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.malware-traffic-analysis.net/2026/12/10/index.html"
+    ]
+  },
+  {
+    "title": "[+48h Old] New TurnTag ICS malware changed settings in attacks on water utilities",
+    "published_wib": "2026-12-11T04:38:10+07:00",
+    "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+    ]
+  },
+  {
+    "title": "[+48h Old] Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+    "published_wib": "2026-12-11T02:38:50+07:00",
+    "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk"
+    ]
+  }
+]

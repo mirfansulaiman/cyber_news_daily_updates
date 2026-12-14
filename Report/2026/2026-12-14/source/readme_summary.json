@@ -1,0 +1,7 @@
+{
+  "highlights_led_by_exploit_ready_vulns": "Why blaming AI as \u2018rogue\u2019 is the wrong fix for AI security failures and Scores of US Government Sites Compromised by NemesIIS and ARTEX. Treat newly published PoCs and early exploitation signals as immediate patch/mitigation triggers for internet-facing and fleet-wide infrastructure.",
+  "endpoint_posture_under_pressure": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th). Tighten EDR coverage, block known IoCs where available, and validate software supply-chain integrity in build and CI/CD.",
+  "identity_and_edge_access_risks": "Five European Airlines Disclose Customer Data Breaches. Prioritize MFA enforcement, phishing-resistant authentication, and reduce management-plane exposure for edge services and remote access.",
+  "issue_date": "2026-12-14",
+  "vol": "008"
+}

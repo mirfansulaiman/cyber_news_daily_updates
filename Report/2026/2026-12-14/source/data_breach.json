@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Five European Airlines Disclose Customer Data Breaches",
+    "published_wib": "2026-12-14T16:02:47+07:00",
+    "summary": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/"
+    ]
+  },
+  {
+    "title": "Job seekers hesitate to ask the questions that could protect them from scams",
+    "published_wib": "2026-12-14T13:00:07+07:00",
+    "summary": "Nearly one in three US professionals say they have been taken in by a job scam, with Gen Z reporting the highest rate of any generation, LinkedIn found in its latest Safe Job Search Guide. The FBI\u2019s Internet Crime Complaint Center (IC3), which collects reports of online fraud, received employment scam complaints in 2025 with reported losses in the hundreds\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/14/job-seekers-scams-linkedin-survey/"
+    ]
+  },
+  {
+    "title": "Data breach at NHN PAYCO exposes millions of user records",
+    "published_wib": "2026-12-14T11:15:19+07:00",
+    "summary": "A significant cyberattack targeting NHN Cloud infrastructure resulted in the unauthorized access of sensitive personal information belonging to 5.7 million digital wallet users and 360,000 merchants, according to a recent report by Biometric Update.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/data-breach-at-nhn-payco-exposes-millions-of-user-records"
+    ]
+  },
+  {
+    "title": "Moroccan authorities arrest suspect linked to KAZU ransomware group",
+    "published_wib": "2026-12-14T10:44:47+07:00",
+    "summary": "Following insights from HackRead, Moroccan authorities have arrested a national suspected of operating the KAZU ransomware group, which is responsible for a significant data breach involving the New Zealand health portal ManageMyHealth.",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.scworld.com/brief/moroccan-authorities-arrest-suspect-linked-to-kazu-ransomware-group"
+    ]
+  },
+  {
+    "title": "Wizz Air, Jet2 and other firms report data breaches",
+    "published_wib": "2026-12-14T10:38:59+07:00",
+    "summary": "As noted by Security Affairs, a series of cyberattacks has impacted several major companies, including Wizz Air, Jet2, Premier Inn and Gumtree, following a significant breach at the payment platform Apexx.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/wizz-air-jet2-and-other-firms-report-data-breaches"
+    ]
+  },
+  {
+    "title": "Fenris Creations reports data breach affecting EVE Online players",
+    "published_wib": "2026-12-14T10:38:43+07:00",
+    "summary": "In a report by Bleeping Computer, Icelandic video game developer Fenris Creations confirmed a data breach that exposed personal information belonging to players of the massively multiplayer online role-playing game EVE Online.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/fenris-creations-reports-data-breach-affecting-eve-online-players"
+    ]
+  },
+  {
+    "title": "[+24h Old] Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+    "published_wib": "2026-12-13T16:00:12+07:00",
+    "summary": "Here\u2019s an overview of some of last week\u2019s most interesting news, articles, interviews and videos: Most risky AI agent behavior needs no attacker Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Security\u2019s data shows how common that is and how often the safet\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Data breach at Avant exposes personal information of 11 million people",
+    "published_wib": "2026-12-13T03:32:47+07:00",
+    "summary": "As noted by Biometric Update, a significant data breach at the financial technology firm Avant has compromised the personal information of nearly 11 million individuals.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/data-breach-at-avant-exposes-personal-information-of-11-million-people"
+    ]
+  },
+  {
+    "title": "[+24h Old] EVE Online data breach exposes players' real-world identities",
+    "published_wib": "2026-12-13T00:50:56+07:00",
+    "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "published_wib": "2026-12-12T21:10:19+07:00",
+    "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
+    ]
+  }
+]
