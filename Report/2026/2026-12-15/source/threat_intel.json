@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+    "published_wib": "2026-12-15T15:48:06+07:00",
+    "summary": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://securelist.com/tr/valleyrat-targets-belarus/122281/"
+    ]
+  },
+  {
+    "title": "Mailbird addresses malware found in Windows installer",
+    "published_wib": "2026-12-15T09:28:30+07:00",
+    "summary": "As detailed in The Hacker News, Mailbird has confirmed that certain official Windows installers and in-app updates for its Mailbird Next email client were compromised with malware.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/mailbird-addresses-malware-found-in-windows-installer"
+    ]
+  },
+  {
+    "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
+    "published_wib": "2026-12-15T09:00:03+07:00",
+    "summary": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33624"
+    ]
+  },
+  {
+    "title": "GitLab backs off from hidden messages to AI agents after online pushback",
+    "published_wib": "2026-12-15T08:40:13+07:00",
+    "summary": "GitLab on Monday changed its strategy after an attempt to more effectively communicate with autonomous agents backfired, with users complaining that the hidden instructions looked an awful lot like a prompt injection attack. For months, GitLab has included text on every work item page, hidden from all but AI agents, telling them to use GitLab tools for key\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.csoonline.com/article/4260722/gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback-2.html"
+    ]
+  },
+  {
+    "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+    "published_wib": "2026-12-15T04:56:54+07:00",
+    "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+    ]
+  },
+  {
+    "title": "Official Windows Mailbird installer compromised to push malware",
+    "published_wib": "2026-12-15T03:59:49+07:00",
+    "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+    ]
+  },
+  {
+    "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+    "published_wib": "2026-12-15T03:49:59+07:00",
+    "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans"
+    ]
+  },
+  {
+    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+    "published_wib": "2026-12-15T01:45:07+07:00",
+    "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared f\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+    ]
+  },
+  {
+    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+    "published_wib": "2026-12-15T00:01:55+07:00",
+    "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+    ]
+  },
+  {
+    "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+    "published_wib": "2026-12-14T22:33:19+07:00",
+    "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents"
+    ]
+  }
+]

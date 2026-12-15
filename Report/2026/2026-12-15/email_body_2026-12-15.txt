@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- HP’s plan to defend PCs against rogue AI agents
+- AJ Bell admits intruder accessed customer account information
+- Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers
+- Age assurance and the NY SAFE for Kids Act
+- Hackers automate NemesIIS exploitation with self-spreading malware
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by HP’s plan to defend PCs against rogue AI agents. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by AJ Bell admits intruder accessed customer account information. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---

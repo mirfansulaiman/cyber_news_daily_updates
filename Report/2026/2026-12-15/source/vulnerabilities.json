@@ -1,0 +1,102 @@
+[
+  {
+    "title": "HP\u2019s plan to defend PCs against rogue AI agents",
+    "published_wib": "2026-12-15T17:00:00+07:00",
+    "summary": "HP recently held two events where it showcased emerging technologies and outlined its security strategy for the agentic AI era. These events have reinforced my view that HP remains an industry leader in PC, printer and device security, as it has been for many years. The nature of cyberattacks is rapidly changing with the advent of AI, however, and HP appear\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4260482/hps-plan-to-defend-pcs-against-rogue-ai-agents.html"
+    ]
+  },
+  {
+    "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+    "published_wib": "2026-12-15T16:27:30+07:00",
+    "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, t\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+    ]
+  },
+  {
+    "title": "Age assurance and the NY SAFE for Kids Act",
+    "published_wib": "2026-12-15T16:02:16+07:00",
+    "summary": "On January 25, 2027, New York\u2019s SAFE for Kids Act takes effect, and it does something no US law has done before: it puts hard numbers on age assurance. If you run a platform where personalized feeds are a significant part of the service, you will have to know whether a New York user is a minor before you show them an algorithmically personalized feed or sen\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4260471/age-assurance-and-the-ny-safe-for-kids-act.html"
+    ]
+  },
+  {
+    "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+    "published_wib": "2026-12-15T15:55:30+07:00",
+    "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+    ]
+  },
+  {
+    "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+    "published_wib": "2026-12-15T15:47:51+07:00",
+    "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/"
+    ]
+  },
+  {
+    "title": "Hacker Conversations: Alon Noy \u2013 Growing Generations of Hackers for Israel",
+    "published_wib": "2026-12-15T14:56:38+07:00",
+    "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy \u2013 Growing Generations of Hackers for Israel appeared first on SecurityWeek .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/"
+    ]
+  },
+  {
+    "title": "New iOS zero-day exploit allows sandbox bypass on iPhones and iPads",
+    "published_wib": "2026-12-15T09:11:09+07:00",
+    "summary": "A zero-day exploit identified as hotd0g enables applications on iPhones and iPads to bypass operating system restrictions and access data from other apps, as first reported by Cyber Insider.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/new-ios-zero-day-exploit-allows-sandbox-bypass-on-iphones-and-ipads"
+    ]
+  },
+  {
+    "title": "How AI Complicates Pattern-Based Detection",
+    "published_wib": "2026-12-15T07:00:00+07:00",
+    "summary": "Discover how AI-driven attack tools complicate traditional pattern-based detection. Learn why security teams must prioritize vulnerability management and threat categories",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.recordedfuture.com/blog/ai-attack-tools-pattern-based-detection"
+    ]
+  },
+  {
+    "title": "White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help",
+    "published_wib": "2026-12-15T06:40:00+07:00",
+    "summary": "The White House has given federal civilian agencies until Jan. 10 to inventory internet-facing IT and OT systems. Find out how Tenable One can help federal civilian agencies comply with NSPM-19\u2019s deadlines. Key takeaways NSPM-19 directs federal civilian agencies to use super intelligence (SI), the federal government\u2019s term for AI, to inventory, assess, and\u2026",
+    "why_it_matters": "Publicly discussed 0-days often see rapid weaponization, increasing the risk of opportunistic attacks at scale.",
+    "recommendation": "Apply vendor guidance immediately, reduce attack surface, and monitor for IoCs/exploitation telemetry until patches are fully deployed.",
+    "sources": [
+      "https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management"
+    ]
+  },
+  {
+    "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+    "published_wib": "2026-12-15T05:32:08+07:00",
+    "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
+    ]
+  }
+]

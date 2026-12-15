@@ -1,0 +1,102 @@
+[
+  {
+    "title": "AJ Bell admits intruder accessed customer account information",
+    "published_wib": "2026-12-15T16:28:00+07:00",
+    "summary": "Another British investment platform falls victim to a security breach in less than a week",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432"
+    ]
+  },
+  {
+    "title": "Barnes & Noble discloses data breach exposing customer info",
+    "published_wib": "2026-12-15T14:29:12+07:00",
+    "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+    ]
+  },
+  {
+    "title": "Rising job scams target professionals through artificial intelligence",
+    "published_wib": "2026-12-15T09:29:05+07:00",
+    "summary": "Tech Radar disclosed that 29% of United States professionals have fallen victim to online job scams, with the rate increasing to 39% among Generation Z workers.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/rising-job-scams-target-professionals-through-artificial-intelligence"
+    ]
+  },
+  {
+    "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+    "published_wib": "2026-12-15T06:00:26+07:00",
+    "summary": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://unit42.paloaltonetworks.com/booba-project-extortion/"
+    ]
+  },
+  {
+    "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
+    "published_wib": "2026-12-14T23:52:05+07:00",
+    "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in R\u2026",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+    ]
+  },
+  {
+    "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+    "published_wib": "2026-12-14T23:36:17+07:00",
+    "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than \u20ac3 million in cryptocurrency and fiat currency. [...]",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+    ]
+  },
+  {
+    "title": "Global Law Enforcement Operation Targets Akira Ransomware Gang",
+    "published_wib": "2026-12-14T22:43:00+07:00",
+    "summary": "The operation resulted in the seizure of over 300 servers used for hosting Akira\u2019s operations and the arrest of an individual suspected of providing bulletproof hosting services to the group",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/law-enforcement-operation-akira/"
+    ]
+  },
+  {
+    "title": "Backup is now a security control: Building the 2027 MSP stack",
+    "published_wib": "2026-12-14T22:01:11+07:00",
+    "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/"
+    ]
+  },
+  {
+    "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+    "published_wib": "2026-12-14T21:27:10+07:00",
+    "summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/"
+    ]
+  },
+  {
+    "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
+    "published_wib": "2026-12-14T19:34:00+07:00",
+    "summary": "Britain's national fusion lab says incident is contained, but full extent of breach remains unclear",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366"
+    ]
+  }
+]
