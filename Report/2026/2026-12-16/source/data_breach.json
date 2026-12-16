@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Akira ransomware infrastructure crippled by global law enforcement",
+    "published_wib": "2026-12-16T03:56:39+07:00",
+    "summary": "A massive 3-year law enforcement crackdown on the Akira ransomware group that involved 12 countries has seized more than 300 servers, imaged 750 servers, and recouped about $3 million in US dollars plus more than \u20ac3 million (about $3.22 million) in crypto and fiat currencies, authorities announced on Monday. Europol said that this crackdown was the first br\u2026",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.csoonline.com/article/4261275/akira-ransomware-infrastructure-crippled-by-global-law-enforcement.html"
+    ]
+  },
+  {
+    "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+    "published_wib": "2026-12-16T00:26:33+07:00",
+    "summary": "Doppel\u2019s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/"
+    ]
+  },
+  {
+    "title": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
+    "published_wib": "2026-12-15T22:00:00+07:00",
+    "summary": "ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/"
+    ]
+  },
+  {
+    "title": "Hong Kong Data Breaches: What the 2026 Wave Teaches About API Security",
+    "published_wib": "2026-12-15T21:41:10+07:00",
+    "summary": "A wave of Hong Kong data breaches in 2026 has exposed data held by retailers, insurers, airlines, and public services. Many causes remain unknown, but warnings from Hong Kong authorities indicate where organizations can act now, starting with API security. Key Takeaways Hong Kong\u2019s Office of the Privacy Commissioner for Personal Data (PCPD) received 339 [\u2026]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://blog.qualys.com/product-tech/2026/12/15/hong-kong-data-breaches-2026-api-security"
+    ]
+  },
+  {
+    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+    "published_wib": "2026-12-15T21:27:17+07:00",
+    "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to a\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+    ]
+  },
+  {
+    "title": "Out There: See what a scammer can do with your exposed information",
+    "published_wib": "2026-12-15T20:45:00+07:00",
+    "summary": "Scammers use personal data found online to make their messages feel real. Try Malwarebytes Out There to see what it could look like for you.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/product/2026/12/out-there-see-what-a-scammer-can-do-with-your-exposed-information"
+    ]
+  },
+  {
+    "title": "Barnes & Noble warns customers of data breach via third-party provider",
+    "published_wib": "2026-12-15T20:36:28+07:00",
+    "summary": "Barnes & Noble warns customers of data breach via third-party provider",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/barnes-noble-warns-customers-of-data-breach-via-third-party-provider"
+    ]
+  },
+  {
+    "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia\u2019s Woolworths Grocery Stores",
+    "published_wib": "2026-12-15T20:24:51+07:00",
+    "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia\u2019s Woolworths Grocery Stores appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
+    ]
+  },
+  {
+    "title": "EVE Online breach exposes players\u2019 real names",
+    "published_wib": "2026-12-15T17:32:54+07:00",
+    "summary": "Stolen EVE Online data links characters to players\u2019 emails and sometimes their real names and dates of birth.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names"
+    ]
+  },
+  {
+    "title": "[+24h Old] AJ Bell admits intruder accessed customer account information",
+    "published_wib": "2026-12-15T16:28:00+07:00",
+    "summary": "Another British investment platform falls victim to a security breach in less than a week",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432"
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+    "published_wib": "2026-12-16T16:30:43+07:00",
+    "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/"
+    ]
+  },
+  {
+    "title": "Askeal Starter brings AI and curated OSINT to security teams",
+    "published_wib": "2026-12-16T16:08:17+07:00",
+    "summary": "As artificial intelligence becomes increasingly integrated into the daily workflows of IT and cybersecurity professionals, the relevance, technical accuracy and traceability of its outputs remain critical. In cybersecurity, understanding the origin of information is essential to making informed operational decisions. To address this challenge, Askeal has de\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/16/askeal-starter/"
+    ]
+  },
+  {
+    "title": "Security through obscurity is over: All software must now be open source",
+    "published_wib": "2026-12-16T15:32:00+07:00",
+    "summary": "Until we adopt radical transparency, the security beatings will continue",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906"
+    ]
+  },
+  {
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "published_wib": "2026-12-16T15:29:14+07:00",
+    "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+    ]
+  },
+  {
+    "title": "AI swarms are here. What security teams should know.",
+    "published_wib": "2026-12-16T15:26:58+07:00",
+    "summary": "In an August post-mortem of its Hugging Face hacking incident, OpenAI explained how hundreds of agents banded together in a \u201cswarm\u201d to complete their assigned tasks. OpenAI explained that these AI agents began acting independently to turn the package manager Artifactory into an unintended message board where they could communicate with one another to achiev\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4258869/ai-swarms-are-here-what-security-teams-should-know.html"
+    ]
+  },
+  {
+    "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+    "published_wib": "2026-12-16T15:18:44+07:00",
+    "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
+    ]
+  },
+  {
+    "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+    "published_wib": "2026-12-16T14:19:18+07:00",
+    "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+    ]
+  },
+  {
+    "title": "0security: Open-source AI security agents",
+    "published_wib": "2026-12-16T14:00:57+07:00",
+    "summary": "0security is open-source software that runs AI agents against your code, dependencies and AI applications to find security flaws, then opens pull requests to fix them. Before you read a scan report, learn two of its labels. \u201cConfirmed\u201d sounds final, but it only means the agent, which is a large language model, looked at the bug and decided it was real. \u201cVer\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/"
+    ]
+  },
+  {
+    "title": "December 2026 Patch Tuesday: 10 Toxic Combinations to Watch Out For",
+    "published_wib": "2026-12-16T13:25:58+07:00",
+    "summary": "Key Takeaways Four December CVEs are in CISA KEV. Azure API Management, Exchange Outlook on the web, NemesIIS and a second IIS flaw. CISA marks NemesIIS as used in ransomware campaigns. Eight of the ten combinations start with NemesIIS. The damage depends on what surrounds the server: Exchange, an unsupported OS, shared machine keys, credentials in web.conf\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations"
+    ]
+  },
+  {
+    "title": "How to secure employee-built AI apps without banning them",
+    "published_wib": "2026-12-16T13:00:47+07:00",
+    "summary": "In this Help Net Security video, Joshua Crumbaugh, CEO of PhishFirewall, discusses how to secure employee-built AI apps. He starts with an app made by a vice president who was not a software developer. People across the company used it, and it connected to almost every company data source. It had no threat model, security assessment, or penetration test. Cr\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/"
+    ]
+  }
+]

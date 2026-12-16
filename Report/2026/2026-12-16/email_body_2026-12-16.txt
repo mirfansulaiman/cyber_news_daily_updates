@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day
+- Askeal Starter brings AI and curated OSINT to security teams
+- Security through obscurity is over: All software must now be open source
+- CISA: Ransomware gangs now exploiting VMware auth bypass flaw
+- AI swarms are here. What security teams should know.
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th). with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by Akira ransomware infrastructure crippled by global law enforcement. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---
