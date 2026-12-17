@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+    "published_wib": "2026-12-16T23:56:17+07:00",
+    "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+    ]
+  },
+  {
+    "title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
+    "published_wib": "2026-12-16T22:00:00+07:00",
+    "summary": "A likely hijacked account let an attacker print a deployment platform's secrets into public logs",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/"
+    ]
+  },
+  {
+    "title": "Bex attackers abuse GitHub Actions logs to steal cloud secrets",
+    "published_wib": "2026-12-16T21:14:48+07:00",
+    "summary": "An attacker who gained the ability to push code to the Bex project\u2019s GitHub repository used the access to steal production credentials, including cloud infrastructure tokens and Kubernetes secrets, by modifying scripts executed by the project\u2019s GitHub Actions workflows and abusing its publicly accessible build logs to leak sensitive information. Bex is an o\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.csoonline.com/article/4261730/bex-attackers-abuse-github-actions-logs-to-steal-cloud-secrets.html"
+    ]
+  },
+  {
+    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+    "published_wib": "2026-12-16T21:00:00+07:00",
+    "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://blog.cloudflare.com/oidc-workers-bindings/"
+    ]
+  },
+  {
+    "title": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked",
+    "published_wib": "2026-12-16T19:16:00+07:00",
+    "summary": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/"
+    ]
+  },
+  {
+    "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
+    "published_wib": "2026-12-16T18:45:00+07:00",
+    "summary": "Retail group urges password changes as breach exposes personal, order, and limited card details",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969"
+    ]
+  },
+  {
+    "title": "[+24h Old] Akira ransomware infrastructure crippled by global law enforcement",
+    "published_wib": "2026-12-16T03:56:39+07:00",
+    "summary": "A massive 3-year law enforcement crackdown on the Akira ransomware group that involved 12 countries has seized more than 300 servers, imaged 750 servers, and recouped about $3 million in US dollars plus more than \u20ac3 million (about $3.22 million) in crypto and fiat currencies, authorities announced on Monday. Europol said that this crackdown was the first br\u2026",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.csoonline.com/article/4261275/akira-ransomware-infrastructure-crippled-by-global-law-enforcement.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+    "published_wib": "2026-12-16T00:26:33+07:00",
+    "summary": "Doppel\u2019s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/"
+    ]
+  },
+  {
+    "title": "[+24h Old] NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
+    "published_wib": "2026-12-15T22:00:00+07:00",
+    "summary": "ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Hong Kong Data Breaches: What the 2026 Wave Teaches About API Security",
+    "published_wib": "2026-12-15T21:41:10+07:00",
+    "summary": "A wave of Hong Kong data breaches in 2026 has exposed data held by retailers, insurers, airlines, and public services. Many causes remain unknown, but warnings from Hong Kong authorities indicate where organizations can act now, starting with API security. Key Takeaways Hong Kong\u2019s Office of the Privacy Commissioner for Personal Data (PCPD) received 339 [\u2026]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://blog.qualys.com/product-tech/2026/12/15/hong-kong-data-breaches-2026-api-security"
+    ]
+  }
+]

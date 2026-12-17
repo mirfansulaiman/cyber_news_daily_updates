@@ -1,0 +1,102 @@
+[
+  {
+    "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+    "published_wib": "2026-12-17T03:38:20+07:00",
+    "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem"
+    ]
+  },
+  {
+    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+    "published_wib": "2026-12-17T00:00:55+07:00",
+    "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+    ]
+  },
+  {
+    "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+    "published_wib": "2026-12-16T22:48:55+07:00",
+    "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover"
+    ]
+  },
+  {
+    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+    "published_wib": "2026-12-16T22:16:11+07:00",
+    "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+    "published_wib": "2026-12-16T11:25:11+07:00",
+    "summary": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33630"
+    ]
+  },
+  {
+    "title": "[+24h Old] AI-assisted attack poisons German engine software to hit hundreds of orgs",
+    "published_wib": "2026-12-16T07:39:46+07:00",
+    "summary": "Diagnostic software for DEUTZ AG industrial engines had its update mechanism hijacked earlier this month to deliver credential-stealing malware to more than 1,000 devices across hundreds of organizations. The attackers likely used an agentic offensive framework (AOF) derived from ARTEX to rapidly adapt their malicious scripts and target a variety of credent\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.csoonline.com/article/4261426/ai-assisted-attack-poisons-german-engine-software-to-hit-hundreds-of-orgs.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] HashWhisker: A New Windows RAT with 22 Commands",
+    "published_wib": "2026-12-16T07:00:00+07:00",
+    "summary": "Executive Summary Insikt Group identified a new Windows remote-access implant in an open directory that also held agents for the \u201cLigolo-mp\u201d tunneling framework. The implant, which Insikt Group has named HashWhisker, enables threat actors to remotely control compromised systems, monitor user activity, and exfiltrate files. The command-and-control (C2) serve\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis"
+    ]
+  },
+  {
+    "title": "[+24h Old] Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+    "published_wib": "2026-12-16T05:06:45+07:00",
+    "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+    ]
+  },
+  {
+    "title": "[+24h Old] APPLE-SA-12-14-2026-10 Xcode 27.3",
+    "published_wib": "2026-12-16T03:27:58+07:00",
+    "summary": "Posted by Apple Product Security via Fulldisclosure on Dec 15 APPLE-SA-12-14-2026-10 Xcode 27.3 Xcode 27.3 addresses the following issues. Information about the security content is also available at https://support.apple.com/150150\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://seclists.org/fulldisclosure/2026/Dec/33"
+    ]
+  },
+  {
+    "title": "[+24h Old] APPLE-SA-12-14-2026-9 Safari 27.3",
+    "published_wib": "2026-12-16T03:27:56+07:00",
+    "summary": "Posted by Apple Product Security via Fulldisclosure on Dec 15 APPLE-SA-12-14-2026-9 Safari 27.3 Safari 27.3 addresses the following issues. Information about the security content is also available at https://support.apple.com/150149\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://seclists.org/fulldisclosure/2026/Dec/32"
+    ]
+  }
+]

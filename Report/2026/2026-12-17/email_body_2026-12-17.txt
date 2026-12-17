@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- US Justice Department confirms cyberattack amid AI hacking wave
+- Luxury watchmaker OMEGA discloses data breach impacting customers
+- Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks
+- Hostelworld data breach exposes guest bookings, contact details
+- Oracle patches a 9.8 severity authentication hole in Oracle Database Server
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by RandReaper UEFI Wiper Targets Israeli Security Ecosystem. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by US Justice Department confirms cyberattack amid AI hacking wave. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---

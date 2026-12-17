@@ -1,0 +1,7 @@
+{
+  "highlights_led_by_exploit_ready_vulns": "US Justice Department confirms cyberattack amid AI hacking wave and Luxury watchmaker OMEGA discloses data breach impacting customers. Treat newly published PoCs and early exploitation signals as immediate patch/mitigation triggers for internet-facing and fleet-wide infrastructure.",
+  "endpoint_posture_under_pressure": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem. Tighten EDR coverage, block known IoCs where available, and validate software supply-chain integrity in build and CI/CD.",
+  "identity_and_edge_access_risks": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens. Prioritize MFA enforcement, phishing-resistant authentication, and reduce management-plane exposure for edge services and remote access.",
+  "issue_date": "2026-12-17",
+  "vol": "008"
+}
