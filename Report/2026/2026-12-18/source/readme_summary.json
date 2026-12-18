@@ -1,0 +1,7 @@
+{
+  "highlights_led_by_exploit_ready_vulns": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th) and How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'. Treat newly published PoCs and early exploitation signals as immediate patch/mitigation triggers for internet-facing and fleet-wide infrastructure.",
+  "endpoint_posture_under_pressure": "Threat actor TA393 targets organizations in the Persian Gulf. Tighten EDR coverage, block known IoCs where available, and validate software supply-chain integrity in build and CI/CD.",
+  "identity_and_edge_access_risks": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall. Prioritize MFA enforcement, phishing-resistant authentication, and reduce management-plane exposure for edge services and remote access.",
+  "issue_date": "2026-12-18",
+  "vol": "008"
+}

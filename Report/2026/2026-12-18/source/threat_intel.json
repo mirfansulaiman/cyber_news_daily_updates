@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Threat actor TA393 targets organizations in the Persian Gulf",
+    "published_wib": "2026-12-18T00:38:23+07:00",
+    "summary": "A persistent threat actor known as TA393 is conducting sophisticated phishing campaigns against high-profile organizations in Saudi Arabia and the United Arab Emirates, based on information published by Dark Reading.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.scworld.com/brief/threat-actor-ta393-targets-organizations-in-the-persian-gulf"
+    ]
+  },
+  {
+    "title": "Germany sends Android device alerts to Keenadu malware victims",
+    "published_wib": "2026-12-18T00:32:37+07:00",
+    "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
+    ]
+  },
+  {
+    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    "published_wib": "2026-12-17T21:49:19+07:00",
+    "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the hea\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+    ]
+  },
+  {
+    "title": "Redis breach exposes customer backups and CI/CD secrets across GitHub repos",
+    "published_wib": "2026-12-17T21:42:10+07:00",
+    "summary": "Redis has disclosed a breach of its development systems in which an attacker took backup data from 26 customer databases and ran secret-stealing workflows in its GitHub repositories. The intrusion began in a service the company uses to manage software test results. \u201cTo date, we have no confirmed tampering of Redis packages or container images in the distrib\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html"
+    ]
+  },
+  {
+    "title": "Threat landscape for industrial automation systems. Q3 2026",
+    "published_wib": "2026-12-17T21:28:47+07:00",
+    "summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://securelist.com/industrial-threat-report-q3-2026/122383/"
+    ]
+  },
+  {
+    "title": "Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties",
+    "published_wib": "2026-12-17T21:14:07+07:00",
+    "summary": "A suspected Iran-aligned threat actor tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper, according to ESET. The malware, dubbed RandReaper, goes after UEFI, the firmware that boots a computer and hands control to the operating system. The group behind it, tracked as Rusty Boots, first came on\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/"
+    ]
+  },
+  {
+    "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "published_wib": "2026-12-17T19:57:41+07:00",
+    "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 4000\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
+    ]
+  },
+  {
+    "title": "Your private conversation could end up on someone else\u2019s Apple Watch",
+    "published_wib": "2026-12-17T18:21:02+07:00",
+    "summary": "Two AI-powered listening features are on pause after beta tests showed they could capture and summarize strangers\u2019 private conversations.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch"
+    ]
+  },
+  {
+    "title": "[+24h Old] Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources",
+    "published_wib": "2026-12-17T15:46:46+07:00",
+    "summary": "Growing malware and phishing workloads present security leaders with a difficult question: How can their SOC handle more threats without continually expanding resources? Analysts spend considerable time validating threats, enriching indicators, and correlating evidence across disconnected tools. Growing alert queues, unnecessary escalations, and longer resp\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Redis recovering after attackers creamed creds, boosted backups",
+    "published_wib": "2026-12-17T10:56:04+07:00",
+    "summary": "Database outfit confident this didn\u2019t escalate to a supply chain attack",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186"
+    ]
+  }
+]

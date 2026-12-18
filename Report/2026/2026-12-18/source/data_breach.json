@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+    "published_wib": "2026-12-18T05:35:32+07:00",
+    "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"
+    ]
+  },
+  {
+    "title": "Inception joins the ARTEX hacking party",
+    "published_wib": "2026-12-18T05:28:50+07:00",
+    "summary": "Unit 42 spotted the extortionists using the AI framework to target orgs",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534"
+    ]
+  },
+  {
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "published_wib": "2026-12-18T03:19:23+07:00",
+    "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+    ]
+  },
+  {
+    "title": "Redis suffers security breach exposing customer database backups",
+    "published_wib": "2026-12-18T02:24:00+07:00",
+    "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+    ]
+  },
+  {
+    "title": "Redis reports security breach involving GitHub repositories and backup data",
+    "published_wib": "2026-12-18T00:40:51+07:00",
+    "summary": "Based on information from The Register, database developer and host Redis recently disclosed a security incident where attackers gained unauthorized access to its internal systems and GitHub repositories.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/redis-reports-security-breach-involving-github-repositories-and-backup-data"
+    ]
+  },
+  {
+    "title": "DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes",
+    "published_wib": "2026-12-17T22:00:00+07:00",
+    "summary": "Captured code showed the kit pulling payment threads from hijacked mailboxes for an AI email writer",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/"
+    ]
+  },
+  {
+    "title": "Holiday shopping? Don\u2019t let scammers spoil the fun",
+    "published_wib": "2026-12-17T20:45:00+07:00",
+    "summary": "Malwarebytes Browser Guard blocks malicious ads and protects your card details at checkout.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun"
+    ]
+  },
+  {
+    "title": "TikTok fined $2 bilion in Europe over addictive design",
+    "published_wib": "2026-12-17T20:24:48+07:00",
+    "summary": "The European Commission has fined TikTok a record \u20ac1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+    ]
+  },
+  {
+    "title": "Warning: Scammers plan a wave of fake bank calls this Christmas",
+    "published_wib": "2026-12-17T19:40:14+07:00",
+    "summary": "Even if caller ID shows your bank\u2019s name and real phone number, it could be a scam. Experts are warning of a wave of fake bank calls this Christmas.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas"
+    ]
+  },
+  {
+    "title": "WhatsApp scammers exploit stolen Hostelworld booking details",
+    "published_wib": "2026-12-17T18:51:00+07:00",
+    "summary": "Following a data breach at Hostelworld, affected customers report receiving scam WhatsApp messages containing their booking details.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details"
+    ]
+  }
+]
