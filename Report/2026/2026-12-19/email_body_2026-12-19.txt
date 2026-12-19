@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- APCOA UK data breach exposes personal information of Blue Badge holders
+- Barracuda email gateways are under attack again; this time, attackers can erase the logs
+- SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities
+- Quest Diagnostics breach exposes health data of 2.45 million patients
+- Critical VMware vulnerabilities allow code execution on the host
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by Barracuda email gateways are under attack again; this time, attackers can erase the logs. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by APCOA UK data breach exposes personal information of Blue Badge holders. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---

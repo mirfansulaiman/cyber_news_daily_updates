@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Barracuda email gateways are under attack again; this time, attackers can erase the logs",
+    "published_wib": "2026-12-19T06:49:24+07:00",
+    "summary": "The very gateways meant to protect enterprise email continue to be active targets for threat actors in their own right. Case in point: Cybersecurity company Barracuda has disclosed yet another critical flaw affecting its Email Security Gateway (ESG) appliance. If exploited, it could allow a remote, unauthenticated attacker to execute commands on the applian\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4263329/barracuda-email-gateways-are-under-attack-again-this-time-attackers-can-erase-the-logs.html"
+    ]
+  },
+  {
+    "title": "Critical VMware vulnerabilities allow code execution on the host",
+    "published_wib": "2026-12-19T02:55:35+07:00",
+    "summary": "Broadcom on Thursday published advisories about four critical vulnerabilities in VMware, but the good news is that there are no reports, yet, of active exploitation, and Broadcom has issued patches for three of the four. The first advisory featured 13 fixes, including those for three critical issues: CVE-2026-149556 , severity 9.3: VMware ESX, Workstation,\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4263252/broadcom-issues-advisories-about-four-critical-vmware-vulnerabilities.html"
+    ]
+  },
+  {
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "published_wib": "2026-12-19T02:54:51+07:00",
+    "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+    ]
+  },
+  {
+    "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+    "published_wib": "2026-12-19T01:38:26+07:00",
+    "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
+    ]
+  },
+  {
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "published_wib": "2026-12-19T00:44:35+07:00",
+    "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulne\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    ]
+  },
+  {
+    "title": "CISA adds three critical vulnerabilities to its known exploited vulnerabilities catalog",
+    "published_wib": "2026-12-19T00:13:03+07:00",
+    "summary": "The Cybersecurity and Infrastructure Security Agency has added three significant security flaws affecting Ping Identity, Barracuda and Drupal to its Known Exploited Vulnerabilities catalog, based on information published by Security Affairs.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/cisa-adds-three-critical-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog"
+    ]
+  },
+  {
+    "title": "Liverpool FC and Wimbledon among entities impacted by Yotpo data breach",
+    "published_wib": "2026-12-19T00:08:20+07:00",
+    "summary": "Liverpool FC fans and Wimbledon shoppers are among the thousands of customers affected by a significant data breach involving the e-commerce platform Yotpo, as first reported by The Register.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/liverpool-fc-and-wimbledon-among-entities-impacted-by-yotpo-data-breach"
+    ]
+  },
+  {
+    "title": "MDASH helps teams strengthen cryptography in source code",
+    "published_wib": "2026-12-19T00:00:00+07:00",
+    "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"
+    ]
+  },
+  {
+    "title": "Attackers exploit maximum-severity SAP NetWeaver authentication bypass",
+    "published_wib": "2026-12-18T23:53:27+07:00",
+    "summary": "As detailed in Bleeping Computer, attackers are actively exploiting a maximum-severity vulnerability in SAP NetWeaver that allows for authentication bypass and user impersonation.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/attackers-exploit-maximum-severity-sap-netweaver-authentication-bypass"
+    ]
+  },
+  {
+    "title": "Black Kite launches post-quantum susceptibility index for vendor risk",
+    "published_wib": "2026-12-18T23:52:36+07:00",
+    "summary": "Black Kite has introduced the Post-Quantum Susceptibility Index to help organizations evaluate the vulnerability of their third-party vendors to future quantum computing threats, based on information published by Silicon Angle.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/black-kite-launches-post-quantum-susceptibility-index-for-vendor-risk"
+    ]
+  }
+]

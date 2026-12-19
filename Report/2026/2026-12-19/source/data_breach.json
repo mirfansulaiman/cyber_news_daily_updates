@@ -1,0 +1,102 @@
+[
+  {
+    "title": "APCOA UK data breach exposes personal information of Blue Badge holders",
+    "published_wib": "2026-12-19T07:44:55+07:00",
+    "summary": "Parking operator APCOA UK has notified customers that personal data belonging to Blue Badge holders was compromised following a cyberattack on a third-party technology supplier, as first reported by The Register.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/apcoa-uk-data-breach-exposes-personal-information-of-blue-badge-holders"
+    ]
+  },
+  {
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "published_wib": "2026-12-19T05:41:27+07:00",
+    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+    ]
+  },
+  {
+    "title": "Help, I've been hacked! When to call a ransomware negotiator",
+    "published_wib": "2026-12-19T01:29:38+07:00",
+    "summary": "A ransomware negotiator can help your organization make the right decisions in tough circumstances.",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.scworld.com/resource/help-ive-been-hacked-when-to-call-a-ransomware-negotiator"
+    ]
+  },
+  {
+    "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 51 (2026)",
+    "published_wib": "2026-12-19T01:06:17+07:00",
+    "summary": "Police disrupt Akira's infrastructure, TA393 builds rapport with Gulf targets before phishing, and AI-assisted attackers breach the DoJ via NemesIIS.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-51-8/"
+    ]
+  },
+  {
+    "title": "NemesIIS: From One HTTP Request to Stolen Machine Keys",
+    "published_wib": "2026-12-18T23:08:45+07:00",
+    "summary": "A technical breakdown on how NemesIIS turns one unauthenticated HTTP request into ASP.NET code injection, stolen machine keys, web shells, and SYSTEM access.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys/"
+    ]
+  },
+  {
+    "title": "Booking.com data breach puts customers\u2019 passports and IDs at risk",
+    "published_wib": "2026-12-18T22:02:26+07:00",
+    "summary": "A breach at an identity verification provider used by Booking.com may have exposed customers\u2019 identity documents and photos.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk"
+    ]
+  },
+  {
+    "title": "The Com\u2019s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+    "published_wib": "2026-12-18T22:00:21+07:00",
+    "summary": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com\u2019s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
+    ]
+  },
+  {
+    "title": "In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft",
+    "published_wib": "2026-12-18T21:36:17+07:00",
+    "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/"
+    ]
+  },
+  {
+    "title": "Fake Job Interview Led to 1Password Data Breach",
+    "published_wib": "2026-12-18T21:31:09+07:00",
+    "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
+    ]
+  },
+  {
+    "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
+    "published_wib": "2026-12-18T18:05:52+07:00",
+    "summary": "Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection. In a short video selfie, users read randomized digits aloud and say what they\u2019re authorizing, such as opening an account or approving a transfer. This helps businesses confirm that the person they verified is present and e\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/"
+    ]
+  }
+]
