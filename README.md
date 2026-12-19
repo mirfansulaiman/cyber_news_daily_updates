@@ -6,31 +6,31 @@ This repository stores **daily cybersecurity newsletters**.
 ![Ko-fi](https://storage.ko-fi.com/cdn/logomarkLogo.png) https://ko-fi.com/mirfansulaiman
 
 <!-- DAILY_UPDATES_START -->
-## Today Updates: [Vol. 008 | 2026-12-18 09:00 WIB]
+## Today Updates: [Vol. 008 | 2026-12-19 09:00 WIB]
 
-Today's highlights are led by exploit-ready vulnerabilities: Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th) and How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'. Treat newly published PoCs and early exploitation signals as immediate patch/mitigation triggers for internet-facing and fleet-wide infrastructure.
+Today's highlights are led by exploit-ready vulnerabilities: Barracuda email gateways are under attack again; this time, attackers can erase the logs and Critical VMware vulnerabilities allow code execution on the host. Treat newly published PoCs and early exploitation signals as immediate patch/mitigation triggers for internet-facing and fleet-wide infrastructure.
 
-Endpoint posture is also under pressure: Threat actor TA393 targets organizations in the Persian Gulf. Tighten EDR coverage, block known IoCs where available, and validate software supply-chain integrity in build and CI/CD.
+Endpoint posture is also under pressure: SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities. Tighten EDR coverage, block known IoCs where available, and validate software supply-chain integrity in build and CI/CD.
 
-Identity and edge access risks remain elevated: Abbott Suffers 14M+ Data Breach & Class 1 Device Recall. Prioritize MFA enforcement, phishing-resistant authentication, and reduce management-plane exposure for edge services and remote access.
+Identity and edge access risks remain elevated: APCOA UK data breach exposes personal information of Blue Badge holders. Prioritize MFA enforcement, phishing-resistant authentication, and reduce management-plane exposure for edge services and remote access.
 
-![Cover Poster](https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-18/poster_2026-12-18_issue-008.jpg)
+![Cover Poster](https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-19/poster_2026-12-19_issue-008.jpg)
 
 ### TOP 10 - VULNERABILITIES
 
-![Top 10 Vulnerabilities](https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-18/poster_vulnerabilities_2026-12-18_issue-008.jpg)
+![Top 10 Vulnerabilities](https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-19/poster_vulnerabilities_2026-12-19_issue-008.jpg)
 
 ### TOP 10 - THREAT INTEL
 
-![Top 10 Threat Intel](https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-18/poster_threat-intel_2026-12-18_issue-008.jpg)
+![Top 10 Threat Intel](https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-19/poster_threat-intel_2026-12-19_issue-008.jpg)
 
 ### TOP 10 - DATA BREACH & CYBERCRIME
 
-![Top 10 Data Breach & Cybercrime](https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-18/poster_data-breach_2026-12-18_issue-008.jpg)
+![Top 10 Data Breach & Cybercrime](https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-19/poster_data-breach_2026-12-19_issue-008.jpg)
 
 ### PDF Report
 
-Download: https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-18/cyber_newsletter_2026-12-18.pdf
+Download: https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-19/cyber_newsletter_2026-12-19.pdf
 
 <!-- DAILY_UPDATES_END -->
 
