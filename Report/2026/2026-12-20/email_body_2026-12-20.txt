@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
+- Konami breach impacts up to 2.24 million accounts dating back to 2003
+- Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks
+- Never-before-seen cyberweapon used in US water system attacks
+- [+24h Old] Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by Konami breach impacts up to 2.24 million accounts dating back to 2003. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---

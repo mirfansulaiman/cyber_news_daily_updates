@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+    "published_wib": "2026-12-19T19:58:06+07:00",
+    "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "published_wib": "2026-12-19T13:49:06+07:00",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plu\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] Citizen Lab identifies Candiru zero-click exploit and warns of AI impact on spyware",
+    "published_wib": "2026-12-19T08:55:38+07:00",
+    "summary": "Researchers at Citizen Lab have uncovered a zero-click exploit named BADFRIEND developed by the commercial spyware vendor Candiru to target the Android version of WeChat, with further coverage provided by Security Affairs.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/citizen-lab-identifies-candiru-zero-click-exploit-and-warns-of-ai-impact-on-spyware"
+    ]
+  },
+  {
+    "title": "[+24h Old] Barracuda releases patches for actively exploited email security gateway vulnerability",
+    "published_wib": "2026-12-19T08:46:53+07:00",
+    "summary": "Barracuda Networks has issued security updates to address a critical command injection vulnerability in its Email Security Gateway, which is currently being leveraged by threat actors in targeted attacks, with further coverage provided by Bleeping Computer.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/barracuda-releases-patches-for-actively-exploited-email-security-gateway-vulnerability"
+    ]
+  },
+  {
+    "title": "[+24h Old] Barracuda email gateways are under attack again; this time, attackers can erase the logs",
+    "published_wib": "2026-12-19T06:49:24+07:00",
+    "summary": "The very gateways meant to protect enterprise email continue to be active targets for threat actors in their own right. Case in point: Cybersecurity company Barracuda has disclosed yet another critical flaw affecting its Email Security Gateway (ESG) appliance. If exploited, it could allow a remote, unauthenticated attacker to execute commands on the applian\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4263329/barracuda-email-gateways-are-under-attack-again-this-time-attackers-can-erase-the-logs.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] Critical VMware vulnerabilities allow code execution on the host",
+    "published_wib": "2026-12-19T02:55:35+07:00",
+    "summary": "Broadcom on Thursday published advisories about four critical vulnerabilities in VMware, but the good news is that there are no reports, yet, of active exploitation, and Broadcom has issued patches for three of the four. The first advisory featured 13 fixes, including those for three critical issues: CVE-2026-149556 , severity 9.3: VMware ESX, Workstation,\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4263252/broadcom-issues-advisories-about-four-critical-vmware-vulnerabilities.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] Side-channel attack could leak 1Password vault data to any site",
+    "published_wib": "2026-12-19T02:54:51+07:00",
+    "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+    "published_wib": "2026-12-19T01:38:26+07:00",
+    "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
+    ]
+  },
+  {
+    "title": "[+24h Old] Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "published_wib": "2026-12-19T00:44:35+07:00",
+    "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulne\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] MDASH helps teams strengthen cryptography in source code",
+    "published_wib": "2026-12-19T00:00:00+07:00",
+    "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"
+    ]
+  }
+]
