@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "published_wib": "2026-12-20T22:26:44+07:00",
+    "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+    "published_wib": "2026-12-20T16:00:32+07:00",
+    "summary": "Here\u2019s an overview of some of last week\u2019s most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes. Researchers built four working attacks to demon\u2026",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "published_wib": "2026-12-19T22:17:34+07:00",
+    "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+    ]
+  },
+  {
+    "title": "[+48h Old] AT&T settles for $90 million following massive data breach",
+    "published_wib": "2026-12-19T08:56:08+07:00",
+    "summary": "Per SDx Central, AT&T has agreed to a $90 million settlement with the Federal Communications Commission following a 2024 cybersecurity incident involving the exposure of customer proprietary network information.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/att-settles-for-90-million-following-massive-data-breach"
+    ]
+  },
+  {
+    "title": "[+48h Old] Deloitte discloses data breach impacting employee payroll records",
+    "published_wib": "2026-12-19T08:49:25+07:00",
+    "summary": "Bleeping Computer reports that Deloitte, a major accounting and consulting firm, recently confirmed a data breach involving the payroll information of nearly 390,000 employees.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/deloitte-discloses-data-breach-impacting-employee-payroll-records"
+    ]
+  },
+  {
+    "title": "[+48h Old] Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "published_wib": "2026-12-19T05:41:27+07:00",
+    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+    ]
+  },
+  {
+    "title": "[+48h Old] The Good, the Bad and the Ugly in Cybersecurity - Week 51 (2026)",
+    "published_wib": "2026-12-19T01:06:17+07:00",
+    "summary": "Police disrupt Akira's infrastructure, TA393 builds rapport with Gulf targets before phishing, and AI-assisted attackers breach the DoJ via NemesIIS.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-51-8/"
+    ]
+  },
+  {
+    "title": "[+48h Old] NemesIIS: From One HTTP Request to Stolen Machine Keys",
+    "published_wib": "2026-12-18T23:08:45+07:00",
+    "summary": "A technical breakdown on how NemesIIS turns one unauthenticated HTTP request into ASP.NET code injection, stolen machine keys, web shells, and SYSTEM access.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys/"
+    ]
+  },
+  {
+    "title": "[+48h Old] Booking.com data breach puts customers\u2019 passports and IDs at risk",
+    "published_wib": "2026-12-18T22:02:26+07:00",
+    "summary": "A breach at an identity verification provider used by Booking.com may have exposed customers\u2019 identity documents and photos.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk"
+    ]
+  },
+  {
+    "title": "[+48h Old] The Com\u2019s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+    "published_wib": "2026-12-18T22:00:21+07:00",
+    "summary": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com\u2019s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
+    ]
+  }
+]

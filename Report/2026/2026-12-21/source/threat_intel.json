@@ -1,0 +1,102 @@
+[
+  {
+    "title": "[+24h Old] Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "published_wib": "2026-12-19T22:26:32+07:00",
+    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Never-before-seen cyberweapon used in US water system attacks",
+    "published_wib": "2026-12-19T17:39:00+07:00",
+    "summary": "Turntag is the tenth known strain of ICS malware",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"
+    ]
+  },
+  {
+    "title": "[+48h Old] New SUOMIRAT backdoor spreads via ClickFix social engineering campaigns",
+    "published_wib": "2026-12-19T08:56:33+07:00",
+    "summary": "Security researchers have identified a sophisticated new Rust-based backdoor known as SUOMIRAT, which is being distributed through ClickFix social engineering lures and the KongTuke traffic distribution system, with further coverage provided by The Hacker News.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/new-suomirat-backdoor-spreads-via-clickfix-social-engineering-campaigns"
+    ]
+  },
+  {
+    "title": "[+48h Old] Suspected Iranian cyber espionage campaign targets experts with fake news and think-tank portals",
+    "published_wib": "2026-12-19T08:55:54+07:00",
+    "summary": "A suspected Iranian cyber espionage campaign is targeting think-tank fellows, former officials and outside experts by leveraging fraudulent Atlantic Council and CBS News websites to distribute malware, with further coverage provided by The Hacker News.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/suspected-iranian-cyber-espionage-campaign-targets-experts-with-fake-news-and-think-tank-portals"
+    ]
+  },
+  {
+    "title": "[+48h Old] SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
+    "published_wib": "2026-12-19T06:42:23+07:00",
+    "summary": "Elastic Security Labs Threat Command tracks SUOMIRAT, a new Rust-based backdoor delivered via ClickFix lures using the traffic distribution system, KongTuke, in REF1732.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+    ]
+  },
+  {
+    "title": "[+48h Old] New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "published_wib": "2026-12-19T00:45:31+07:00",
+    "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+    ]
+  },
+  {
+    "title": "[+48h Old] Amid Increasing Attacks, Small Businesses Need More Government Support",
+    "published_wib": "2026-12-18T21:00:00+07:00",
+    "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support"
+    ]
+  },
+  {
+    "title": "[+48h Old] North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI",
+    "published_wib": "2026-12-18T19:05:00+07:00",
+    "summary": "The FBI said the North Korean actor TraderTraitor lured crypto company developers into installing malware after advertising jobs under a fake company",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/"
+    ]
+  },
+  {
+    "title": "[+48h Old] Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+    "published_wib": "2026-12-18T18:37:38+07:00",
+    "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+    ]
+  },
+  {
+    "title": "[+48h Old] Cloaked phishing kit built for live vishing calls targets customers of some 40 banks",
+    "published_wib": "2026-12-18T17:12:36+07:00",
+    "summary": "Customers of some 40 US and UK banks are being targeted by a phishing kit that serves its pages only when a human operator approves the visitor. The kit has been spotted impersonating Chase, Wells Fargo, Bank of America, USAA, Navy Federal Credit Union, Charles Schwab, TD Bank, Barclays, Santander and others, the urlscan Threat Research Team has found. The\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/"
+    ]
+  }
+]

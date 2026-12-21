@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- Hacker sentenced for Russian-backed attacks on U.S. energy sector
+- Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm
+- [+24h Old] Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware
+- [+24h Old] Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
+- [+24h Old] Konami breach impacts up to 2.24 million accounts dating back to 2003
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by Hacker sentenced for Russian-backed attacks on U.S. energy sector. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---
