@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "published_wib": "2026-12-22T09:39:40+07:00",
+    "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issu\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+    ]
+  },
+  {
+    "title": "Another ServiceNow sandbox escape raises questions about platform security",
+    "published_wib": "2026-12-22T09:04:53+07:00",
+    "summary": "ServiceNow\u2019s sandbox has broken again, and this time attackers pounced before the company could remediate. The company has disclosed CVE-2026-138442 , a critical sandbox escape that it said had \u201climited exploitation\u201d before a fix was deployed. Affected customers were notified directly. Along with this, it disclosed a high-severity cross-site scripting (XSS)\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4264176/another-servicenow-sandbox-escape-raises-questions-about-platform-security.html"
+    ]
+  },
+  {
+    "title": "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
+    "published_wib": "2026-12-22T07:33:35+07:00",
+    "summary": "OpenAI released GPT\u20116.2 Cyber, \u201cour strongest model for finding exploits, patching associated bugs, and red-teaming the robustness of its own patches,\u201d the company said. The AI giant is also expanding access to three of its most capable general-purpose models with \u201cfewer refusals for cybersecurity tasks like discovering, validating, and patching zero-day vu\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html"
+    ]
+  },
+  {
+    "title": "National Academies report on military cyber force structure faces criticism",
+    "published_wib": "2026-12-22T05:52:25+07:00",
+    "summary": "The National Academies of Sciences, Engineering, and Medicine recently released a report examining organizational approaches to address readiness gaps within U.S. military cyber forces, with further coverage provided by Defensescoop.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/national-academies-report-on-military-cyber-force-structure-faces-criticism"
+    ]
+  },
+  {
+    "title": "Security researchers uncover critical vulnerabilities in Daytona AI agent cloud",
+    "published_wib": "2026-12-22T05:52:13+07:00",
+    "summary": "Security researchers have identified a critical exploit chain that allowed unauthorized root access to production servers at the AI agent cloud provider Daytona Platforms Inc., according to a recent report by Silicon Angle.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/security-researchers-uncover-critical-vulnerabilities-in-daytona-ai-agent-cloud"
+    ]
+  },
+  {
+    "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+    "published_wib": "2026-12-22T04:18:51+07:00",
+    "summary": "The model is the problem and the solution",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
+    ]
+  },
+  {
+    "title": "Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic's Claude Opus 5.6",
+    "published_wib": "2026-12-22T03:07:00+07:00",
+    "summary": "In Tenable Research\u2019s testing with Red Team Access in Anthropic\u2019s Cyber Verification Program, Claude Opus 5.6 outperformed four previous Anthropic models at ranking critical attack paths and validating exploits. However, Tenable Research also identified blind spots, missed findings, and new crypto safeguards that still require human oversight. Key takeaways\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.tenable.com/blog/tenable-tests-anthropic-claude-opus-5-6-attack-path-analysis-benchmarks"
+    ]
+  },
+  {
+    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+    "published_wib": "2026-12-22T01:53:31+07:00",
+    "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partn\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+    ]
+  },
+  {
+    "title": "China-linked attackers used AI agents to target nearly 300 organizations",
+    "published_wib": "2026-12-21T21:34:12+07:00",
+    "summary": "A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike\u2019s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we f\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/"
+    ]
+  },
+  {
+    "title": "2026: The Year Cybersecurity Changed Speed",
+    "published_wib": "2026-12-21T21:00:00+07:00",
+    "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/"
+    ]
+  }
+]

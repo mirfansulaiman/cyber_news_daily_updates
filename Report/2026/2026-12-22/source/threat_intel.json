@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "published_wib": "2026-12-22T09:28:11+07:00",
+    "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of appli\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+    ]
+  },
+  {
+    "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+    "published_wib": "2026-12-22T09:00:02+07:00",
+    "summary": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33646"
+    ]
+  },
+  {
+    "title": "Reflectiz identifies supply chain attack on ArrowPOS",
+    "published_wib": "2026-12-22T06:02:10+07:00",
+    "summary": "HackRead disclosed that an active supply chain attack has compromised ArrowPOS, an online ordering vendor for restaurant brands.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.scworld.com/brief/reflectiz-identifies-supply-chain-attack-on-arrowpos"
+    ]
+  },
+  {
+    "title": "Cybercriminals use Kylin phishing kit to impersonate DHL",
+    "published_wib": "2026-12-22T05:45:04+07:00",
+    "summary": "As reported by Tech Radar, cybercriminals are actively impersonating DHL to target European customers through a sophisticated phishing campaign.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.scworld.com/brief/cybercriminals-use-kylin-phishing-kit-to-impersonate-dhl"
+    ]
+  },
+  {
+    "title": "Supply chain attack targets DEUTZ AG software to distribute infostealers",
+    "published_wib": "2026-12-22T05:33:43+07:00",
+    "summary": "Following insights from Bleeping Computer, a supply chain attack in early December compromised the update channel for SerDia, an engine-diagnostic software developed by DEUTZ AG, to deploy credential-stealing malware onto customer systems.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.scworld.com/brief/supply-chain-attack-targets-deutz-ag-software-to-distribute-infostealers"
+    ]
+  },
+  {
+    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+    "published_wib": "2026-12-22T00:56:57+07:00",
+    "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader informa\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+    ]
+  },
+  {
+    "title": "LastPass warns of new phishing attacks targeting master passwords",
+    "published_wib": "2026-12-21T23:01:21+07:00",
+    "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
+    ]
+  },
+  {
+    "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "published_wib": "2026-12-21T19:29:54+07:00",
+    "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+    ]
+  },
+  {
+    "title": "Fake AI tool installers outrank official sites on Bing, putting developers at risk",
+    "published_wib": "2026-12-21T18:25:33+07:00",
+    "summary": "Attackers have pushed fraudulent websites above software vendors\u2019 official pages in Microsoft\u2019s Bing search results to trick users of AI and developer tools into running malicious commands, according to Push Security. The attackers created fake installation pages for at least 12 software tools, including OpenAI\u2019s Codex CLI and Anthropic\u2019s Claude Code, Push\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.csoonline.com/article/4263784/fake-ai-tool-installers-outrank-official-sites-on-bing-putting-developers-at-risk.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] A week in security (December 14 \u2013 December 20)",
+    "published_wib": "2026-12-21T15:01:00+07:00",
+    "summary": "Last week on Malwarebytes Labs: Stay safe!",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2"
+    ]
+  }
+]

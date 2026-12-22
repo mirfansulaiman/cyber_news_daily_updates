@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks
+- Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign
+- Another ServiceNow sandbox escape raises questions about platform security
+- ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)
+- OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---
