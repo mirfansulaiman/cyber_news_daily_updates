@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Ivanti takes ITSM cloud service offline, urges customers to rotate credentials",
+    "published_wib": "2026-12-23T07:56:03+07:00",
+    "summary": "Ivanti has disabled its IT Service Management (ITSM) cloud service and is asking customers to rotate any credentials they shared with the platform, after the company\u2019s investigation into an ARTEX-driven cyberattack revealed that hackers had accessed a database used by the platform to store customer integration credentials. Ivanti ITSM allows organizations t\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html"
+    ]
+  },
+  {
+    "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+    "published_wib": "2026-12-23T02:22:06+07:00",
+    "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages"
+    ]
+  },
+  {
+    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+    "published_wib": "2026-12-22T23:32:08+07:00",
+    "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
+    ]
+  },
+  {
+    "title": "AI-adaptive exploits challenge how we test cyber defenses",
+    "published_wib": "2026-12-22T22:27:18+07:00",
+    "summary": "Here\u2019s how to move forward in an environment where teams may only have a few hours to respond.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/perspective/ai-adaptive-exploits-challenge-how-we-test-cyber-defenses"
+    ]
+  },
+  {
+    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+    "published_wib": "2026-12-22T21:53:38+07:00",
+    "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the proje\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+    ]
+  },
+  {
+    "title": "Game Over: Continue?",
+    "published_wib": "2026-12-22T21:30:00+07:00",
+    "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.securityweek.com/game-over-continue/"
+    ]
+  },
+  {
+    "title": "OpenAI\u2019s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+    "published_wib": "2026-12-22T20:47:29+07:00",
+    "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI\u2019s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/"
+    ]
+  },
+  {
+    "title": "Microsoft CEO warns AI could drive up the price of staying safe",
+    "published_wib": "2026-12-22T19:27:55+07:00",
+    "summary": "AI is giving attackers an edge over defenders, and companies that once had a week to test an important patch may have only minutes to install it, Microsoft\u2019s CEO warned in a LinkedIn post. \u201cAs AI advances, are we breaking more things than we\u2019re building?\u201d Satya Nadella asked, calling it one of his biggest concerns. He compared the situation to fire. It took\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/"
+    ]
+  },
+  {
+    "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+    "published_wib": "2026-12-22T19:18:08+07:00",
+    "summary": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
+    ]
+  },
+  {
+    "title": "Malicious GitHub pull requests expose secrets without a single code merge",
+    "published_wib": "2026-12-22T19:13:17+07:00",
+    "summary": "Opening a pull request is a necessary first step towards contributing code to an open-source project. But security researchers are warning of an attack that abuses this process to run malicious code inside a project\u2019s automated build environment, potentially exposing credentials and other sensitive information without getting a single line of code merged. S\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4264380/malicious-github-pull-requests-expose-secrets-without-a-single-code-merge.html"
+    ]
+  }
+]

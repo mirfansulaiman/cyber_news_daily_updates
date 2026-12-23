@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+    "published_wib": "2026-12-23T05:32:06+07:00",
+    "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+    ]
+  },
+  {
+    "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+    "published_wib": "2026-12-23T05:27:55+07:00",
+    "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"
+    ]
+  },
+  {
+    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+    "published_wib": "2026-12-23T04:25:12+07:00",
+    "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+    ]
+  },
+  {
+    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+    "published_wib": "2026-12-23T00:42:41+07:00",
+    "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    ]
+  },
+  {
+    "title": "Guitar Center discloses data breach affecting over 4 million customers",
+    "published_wib": "2026-12-23T00:28:51+07:00",
+    "summary": "Guitar Center has disclosed a significant data breach impacting 4,372,397 individuals, resulting in the exposure of sensitive payment card and financial account information, with further coverage provided by HackRead.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/guitar-center-discloses-data-breach-affecting-over-4-million-customers"
+    ]
+  },
+  {
+    "title": "US prosecutors indict alleged members of shinyhunters hacking group",
+    "published_wib": "2026-12-23T00:27:34+07:00",
+    "summary": "Coverage from The Register indicates that two French nationals have been indicted by a U.S. grand jury for their alleged roles in the ShinyHunters cybercrime syndicate.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/us-prosecutors-indict-alleged-members-of-shinyhunters-hacking-group"
+    ]
+  },
+  {
+    "title": "Yazio data breach exposes information of 26 million users",
+    "published_wib": "2026-12-23T00:25:57+07:00",
+    "summary": "Yazio, a popular calorie-tracking application, recently confirmed a data breach within its internal analytics environment that exposed the personal information of more than 26 million users, as first reported by Bleeping Computer.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/yazio-data-breach-exposes-information-of-26-million-users"
+    ]
+  },
+  {
+    "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+    "published_wib": "2026-12-23T00:10:18+07:00",
+    "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    ]
+  },
+  {
+    "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+    "published_wib": "2026-12-22T23:33:51+07:00",
+    "summary": "Hackers breached the company\u2019s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/"
+    ]
+  },
+  {
+    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+    "published_wib": "2026-12-22T22:36:47+07:00",
+    "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+    ]
+  }
+]

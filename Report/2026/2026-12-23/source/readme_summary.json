@@ -1,0 +1,7 @@
+{
+  "highlights_led_by_exploit_ready_vulns": "Ivanti takes ITSM cloud service offline, urges customers to rotate credentials and Zero-Click RCE Chain Opens Devices to Takeover via Google Messages. Treat newly published PoCs and early exploitation signals as immediate patch/mitigation triggers for internet-facing and fleet-wide infrastructure.",
+  "endpoint_posture_under_pressure": "Your AI coding agent\u2019s next skill could be a malware delivery system. Tighten EDR coverage, block known IoCs where available, and validate software supply-chain integrity in build and CI/CD.",
+  "identity_and_edge_access_risks": "Insurance giant Sompo warns of breach exposing 27.6 million records. Prioritize MFA enforcement, phishing-resistant authentication, and reduce management-plane exposure for edge services and remote access.",
+  "issue_date": "2026-12-23",
+  "vol": "008"
+}

@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- Your AI coding agent’s next skill could be a malware delivery system
+- ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)
+- Ivanti takes ITSM cloud service offline, urges customers to rotate credentials
+- Insurance giant Sompo warns of breach exposing 27.6 million records
+- Alleged ShinyHunters Members, BreachForums Founders Indicted
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Your AI coding agent’s next skill could be a malware delivery system. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by Ivanti takes ITSM cloud service offline, urges customers to rotate credentials. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by Insurance giant Sompo warns of breach exposing 27.6 million records. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---

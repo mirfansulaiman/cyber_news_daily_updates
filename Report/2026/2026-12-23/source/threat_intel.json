@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Your AI coding agent\u2019s next skill could be a malware delivery system",
+    "published_wib": "2026-12-23T09:11:00+07:00",
+    "summary": "Developers want to put AI coding agents to work, and they\u2019re turning to reusable, easy-to-install, peer-trusted skills to do so. But those skills are quickly becoming malware delivery systems. Researchers have discovered a \u201cmassive\u201d campaign that dresses malicious skills up as legitimate ones to deliver Windows infostealers and pilfer passwords, cookies, an\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.csoonline.com/article/4264682/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system.html"
+    ]
+  },
+  {
+    "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+    "published_wib": "2026-12-23T09:00:02+07:00",
+    "summary": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33652"
+    ]
+  },
+  {
+    "title": "Introducing Autonomous WAF: The attack is in the pattern",
+    "published_wib": "2026-12-23T03:50:57+07:00",
+    "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It\u2019s available in closed beta and will be an optional feature of Cloudflare WAF.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://blog.cloudflare.com/autonomous-waf/"
+    ]
+  },
+  {
+    "title": "Ivanti takes ITSM cloud offline following AI-assisted cyberattack",
+    "published_wib": "2026-12-23T02:13:36+07:00",
+    "summary": "Ivanti takes its ITSM cloud offline to contain an AI-assisted credential abuse campaign.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/news/ivanti-suspends-itsm-help-desk-cloud-service-after-suspicious-activity"
+    ]
+  },
+  {
+    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+    "published_wib": "2026-12-23T00:31:20+07:00",
+    "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguis\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+    ]
+  },
+  {
+    "title": "Shai-Hulud-like worm targeting AI agents via GitHub",
+    "published_wib": "2026-12-23T00:01:17+07:00",
+    "summary": "Security researchers have discovered a Shai-Hulud-like worm that is targeting AI agents. More than 400 repositories across about 50 hijacked GitHub accounts now carry the AI Hulud kit, up from the 385 first reported by researchers from AIR Security. All but three of the planted repositories still carried the loader, so the campaign is live and still spreadi\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html"
+    ]
+  },
+  {
+    "title": "Generative AI complicates phishing defense strategies",
+    "published_wib": "2026-12-22T21:53:27+07:00",
+    "summary": "Generative AI complicates phishing defense strategies",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.scworld.com/brief/generative-ai-complicates-phishing-defense-strategies"
+    ]
+  },
+  {
+    "title": "Thousands of Fake AI Agent Skills Push Windows Infostealer",
+    "published_wib": "2026-12-22T21:00:00+07:00",
+    "summary": "Fake skills topped the skills.sh Hot list and told AI coding agents to install a Windows stealer",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/"
+    ]
+  },
+  {
+    "title": "5 Cybersecurity Challenges That Could Hold Your SOC Back in 2027",
+    "published_wib": "2026-12-22T17:48:31+07:00",
+    "summary": "Your SOC may enter 2027 with broader detection capabilities, more advanced security tools, and greater access to threat intelligence. But will your team actually be able to handle more threats? As AI accelerates malicious operations and malware and phishing campaigns grow more complex, existing operational limitations could become increasingly costly. Slow\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://any.run/cybersecurity-blog/5-cybersecurity-challenges-2027/"
+    ]
+  },
+  {
+    "title": "[+24h Old] APPLE-SA-12-21-2026-14 HomeView Software Version 27.3.1",
+    "published_wib": "2026-12-22T14:00:31+07:00",
+    "summary": "Posted by Apple Product Security via Fulldisclosure on Dec 21 APPLE-SA-12-21-2026-14 HomeView Software Version 27.3.1 HomeView Software Version 27.3.1 addresses the following issues. Information about the security content is also available at https://support.apple.com/150294\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://seclists.org/fulldisclosure/2026/Dec/77"
+    ]
+  }
+]
