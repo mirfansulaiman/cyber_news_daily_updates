@@ -1,0 +1,102 @@
+[
+  {
+    "title": "QuickFetch supply chain attacks compromise major retailers and service providers",
+    "published_wib": "2026-12-24T06:51:58+07:00",
+    "summary": "Bleeping Computer reports that a threat actor known as QuickFetch has launched a series of supply chain attacks, compromising third-party scripts to steal payment card data from major organizations.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.scworld.com/brief/quickfetch-supply-chain-attacks-compromise-major-retailers-and-service-providers"
+    ]
+  },
+  {
+    "title": "Holiday-themed phishing attacks surge 665% in december",
+    "published_wib": "2026-12-24T06:43:24+07:00",
+    "summary": "As detailed in Tech Radar, security researchers at KnowBe4 have identified a significant increase in holiday-themed phishing emails targeting employees during the end-of-year season.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.scworld.com/brief/holiday-themed-phishing-attacks-surge-665-in-december"
+    ]
+  },
+  {
+    "title": "Botnet targets Android devices via open debugging features",
+    "published_wib": "2026-12-24T06:43:10+07:00",
+    "summary": "As reported by Infosecurity Magazine, a botnet identified as MOTT.ADB is actively targeting Android phones and TV boxes that have open debugging features enabled.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/botnet-targets-android-devices-via-open-debugging-features"
+    ]
+  },
+  {
+    "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+    "published_wib": "2026-12-24T03:00:16+07:00",
+    "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks"
+    ]
+  },
+  {
+    "title": "How to fight AI with AI",
+    "published_wib": "2026-12-24T01:23:27+07:00",
+    "summary": "Threats have an unfair advantage. Today\u2019s security operations center (SOC) was designed for a different era, where the adversary was human, moved at human speed, and made human mistakes. Today, AI-powered adversaries operate by different rules, unhindered by time, fatigue, or cognitive bandwidth. Modern SOC teams, however, remain bound by those limitations.\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.csoonline.com/article/4265016/how-to-fight-ai-with-ai.html"
+    ]
+  },
+  {
+    "title": "Village Roadshow fortifies entertainment empire with AI-powered cybersecurity",
+    "published_wib": "2026-12-24T01:14:26+07:00",
+    "summary": "Melbourne-based Village Roadshow Limited, a premier entertainment conglomerate, is no stranger to complex IT infrastructure and security challenges. Its subsidiary, Village Roadshow Theme Parks, operates major Gold Coast attractions like Warner Bros. Movie World and Sea World and manages Village Roadshow Studios, Village Cinemas, and Intencity. With 5,000 e\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.csoonline.com/article/4265011/village-roadshow-fortifies-entertainment-empire-with-ai-powered-cybersecurity.html"
+    ]
+  },
+  {
+    "title": "Transform your traditional SOC into a proactive agentic security force",
+    "published_wib": "2026-12-24T01:05:22+07:00",
+    "summary": "Every morning, the analysts in your security operations center (SOC) arrive, ready to handle the cyber thieves. It\u2019s valiant work, critical to your organization\u2019s success. So why does it increasingly feel like riding horseback onto the battlefield holding old-fashioned rifles while the enemy fires laser-guided missiles? With the advent of AI, cyberattacks a\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.csoonline.com/article/4265006/transform-your-traditional-soc-into-a-proactive-agentic-security-force.html"
+    ]
+  },
+  {
+    "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+    "published_wib": "2026-12-24T00:05:31+07:00",
+    "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza"
+    ]
+  },
+  {
+    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+    "published_wib": "2026-12-23T23:50:51+07:00",
+    "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing fur\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+    ]
+  },
+  {
+    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+    "published_wib": "2026-12-23T22:29:06+07:00",
+    "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+    ]
+  }
+]
