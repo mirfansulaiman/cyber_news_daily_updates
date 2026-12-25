@@ -1,0 +1,102 @@
+[
+  {
+    "title": "MongoDB addresses critical authentication bypass vulnerability in Ops Manager",
+    "published_wib": "2026-12-25T05:35:06+07:00",
+    "summary": "As noted by Bleeping Computer, MongoDB has issued a warning regarding a critical vulnerability in its Ops Manager platform that could allow unauthorized users to reset passwords for administrative accounts.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/mongodb-addresses-critical-authentication-bypass-vulnerability-in-ops-manager"
+    ]
+  },
+  {
+    "title": "PaperCut warns of AI-driven attacks on print management servers",
+    "published_wib": "2026-12-25T05:28:44+07:00",
+    "summary": "Per Bleeping Computer, printing software company PaperCut is warning that threat actors are utilizing artificial intelligence to exploit complex vulnerability chains within its internet-facing NG and MF servers.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/papercut-warns-of-ai-driven-attacks-on-print-management-servers"
+    ]
+  },
+  {
+    "title": "Singapore health provider reports data breach affecting 1.1 million people",
+    "published_wib": "2026-12-25T05:28:34+07:00",
+    "summary": "National Healthcare Group Health in Singapore has disclosed a significant data breach impacting approximately 1.1 million individuals, with officials suggesting that threat actors may have utilized artificial intelligence tools to exploit system vulnerabilities, as first reported by Bleeping Computer.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/singapore-health-provider-reports-data-breach-affecting-1-1-million-people"
+    ]
+  },
+  {
+    "title": "MongoDB\u2019s Christmas gift: Two Critical account takeover flaws amidst a herd of CVEs",
+    "published_wib": "2026-12-25T04:11:15+07:00",
+    "summary": "One look-alike letter in a username is all it could take for an attacker to hijack MongoDB Ops Manager. The database company has disclosed a flaw that could allow an attacker without a login to register a username that differs from a legitimate user\u2019s by a single Unicode character, receive a reset token, and change the target\u2019s password , even that of the G\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4265188/mongodbs-christmas-gift-two-critical-account-takeover-flaws-amidst-a-herd-of-cves.html"
+    ]
+  },
+  {
+    "title": "CISA adds Quantum CatDV and Movable Type flaws to known exploited vulnerabilities catalog",
+    "published_wib": "2026-12-25T03:18:38+07:00",
+    "summary": "As outlined in Security Affairs, the Cybersecurity and Infrastructure Security Agency has added four critical vulnerabilities to its Known Exploited Vulnerabilities catalog.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/cisa-adds-quantum-catdv-and-movable-type-flaws-to-known-exploited-vulnerabilities-catalog"
+    ]
+  },
+  {
+    "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+    "published_wib": "2026-12-25T02:24:22+07:00",
+    "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
+    ]
+  },
+  {
+    "title": "Apply mitigations now for this unpatched Windows SMB bug",
+    "published_wib": "2026-12-24T23:48:25+07:00",
+    "summary": "Publicly disclosed, but no known exploitation - yet",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
+    ]
+  },
+  {
+    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "published_wib": "2026-12-24T23:02:30+07:00",
+    "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and An\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    ]
+  },
+  {
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "published_wib": "2026-12-24T20:02:50+07:00",
+    "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    ]
+  },
+  {
+    "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+    "published_wib": "2026-12-24T19:25:47+07:00",
+    "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+    ]
+  }
+]

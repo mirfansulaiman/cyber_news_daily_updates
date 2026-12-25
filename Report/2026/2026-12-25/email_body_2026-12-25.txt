@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- Coordinated campaign targets artificial intelligence infrastructure via Hugging Face
+- MongoDB addresses critical authentication bypass vulnerability in Ops Manager
+- PaperCut warns of AI-driven attacks on print management servers
+- Singapore health provider reports data breach affecting 1.1 million people
+- Researchers uncover fake gift card balance checkers
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Coordinated campaign targets artificial intelligence infrastructure via Hugging Face. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by MongoDB addresses critical authentication bypass vulnerability in Ops Manager. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by IKEA and other major brands confirm data breach via third-party provider Yotpo. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---
