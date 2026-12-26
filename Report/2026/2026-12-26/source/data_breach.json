@@ -1,0 +1,102 @@
+[
+  {
+    "title": "[+24h Old] Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "published_wib": "2026-12-25T13:09:38+07:00",
+    "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found,\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] Singapore healthcare data breach impacts 1.1 million people",
+    "published_wib": "2026-12-25T03:35:45+07:00",
+    "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+    ]
+  },
+  {
+    "title": "[+24h Old] KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "published_wib": "2026-12-24T21:00:43+07:00",
+    "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+    ]
+  },
+  {
+    "title": "[+24h Old] As AI Finds More Flaws, Insurers Debate the Breach Risk",
+    "published_wib": "2026-12-24T21:00:33+07:00",
+    "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk"
+    ]
+  },
+  {
+    "title": "[+24h Old] IKEA and other major brands confirm data breach via third-party provider Yotpo",
+    "published_wib": "2026-12-25T05:20:42+07:00",
+    "summary": "Per Tech Radar, IKEA has confirmed a data security incident involving its customer review provider, Yotpo, which resulted in the exposure of personal information.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/ikea-and-other-major-brands-confirm-data-breach-via-third-party-provider-yotpo"
+    ]
+  },
+  {
+    "title": "[+48h Old] Mobile phishing on employee devices is up 380%",
+    "published_wib": "2026-12-24T12:00:27+07:00",
+    "summary": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company\u2019s 2026 Global Mobile Threat Report puts the rise in phishing events detected on employee devices at 380% since January 2025, and the numb\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/"
+    ]
+  },
+  {
+    "title": "[+48h Old] Casio says Yotpo breach exposed 1.35 million customer records",
+    "published_wib": "2026-12-24T03:56:29+07:00",
+    "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    ]
+  },
+  {
+    "title": "[+48h Old] n0n Ransomware",
+    "published_wib": "2026-12-24T00:15:42+07:00",
+    "summary": "n0n Ransomware is a financially motivated ransomware and data extortion operation that first emerged in September 2026. It primarily relies on compromised credentials, cloud infrastructure abuse, and third-party supply chain compromises to facilitate data theft and extortion.",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.intel471.com/blog/emerging-threat-n0n-ransomware"
+    ]
+  },
+  {
+    "title": "[+48h Old] Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+    "published_wib": "2026-12-23T19:09:21+07:00",
+    "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, an\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+    ]
+  },
+  {
+    "title": "[+48h Old] Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+    "published_wib": "2026-12-23T18:49:58+07:00",
+    "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
+    ]
+  }
+]

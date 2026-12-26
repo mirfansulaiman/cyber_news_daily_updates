@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects
+- Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites
+- Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds
+- Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version
+- Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---

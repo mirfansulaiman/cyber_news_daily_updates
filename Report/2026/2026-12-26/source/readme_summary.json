@@ -1,0 +1,7 @@
+{
+  "highlights_led_by_exploit_ready_vulns": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects and Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds. Treat newly published PoCs and early exploitation signals as immediate patch/mitigation triggers for internet-facing and fleet-wide infrastructure.",
+  "endpoint_posture_under_pressure": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites. Tighten EDR coverage, block known IoCs where available, and validate software supply-chain integrity in build and CI/CD.",
+  "identity_and_edge_access_risks": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL. Prioritize MFA enforcement, phishing-resistant authentication, and reduce management-plane exposure for edge services and remote access.",
+  "issue_date": "2026-12-26",
+  "vol": "008"
+}
