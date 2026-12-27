@@ -1,0 +1,7 @@
+{
+  "highlights_led_by_exploit_ready_vulns": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack and Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals. Treat newly published PoCs and early exploitation signals as immediate patch/mitigation triggers for internet-facing and fleet-wide infrastructure.",
+  "endpoint_posture_under_pressure": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites. Tighten EDR coverage, block known IoCs where available, and validate software supply-chain integrity in build and CI/CD.",
+  "identity_and_edge_access_risks": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs. Prioritize MFA enforcement, phishing-resistant authentication, and reduce management-plane exposure for edge services and remote access.",
+  "issue_date": "2026-12-27",
+  "vol": "008"
+}

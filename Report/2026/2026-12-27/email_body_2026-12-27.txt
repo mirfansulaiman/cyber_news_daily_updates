@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack
+- Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals
+- [+24h Old] Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs
+- [+24h Old] WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data
+- [+24h Old] INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---
