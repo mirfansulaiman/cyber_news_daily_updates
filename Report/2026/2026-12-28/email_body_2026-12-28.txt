@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- Linux Kernel All Supported Versions -- Intel Wireless (iwlwifi) Firmware-Debug Internal-Buffer Region Size Computation Integer Overflow Causes Heap Buffer Overflow
+- SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration
+- Rogers Communications reports data breach affecting customer information
+- Vodafone confirms data breach affecting thousands of UK customers
+- Vodafone data breach exposes banking details of some UK customers
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by North Korea-linked Lazarus Group updates BLINDINGCAN backdoor. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by Linux Kernel All Supported Versions -- Intel Wireless (iwlwifi) Firmware-Debug Internal-Buffer Region Size Computation Integer Overflow Causes Heap Buffer Overflow. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by Rogers Communications reports data breach affecting customer information. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---

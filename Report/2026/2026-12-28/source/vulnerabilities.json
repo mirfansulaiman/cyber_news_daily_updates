@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Linux Kernel All Supported Versions -- Intel Wireless (iwlwifi) Firmware-Debug Internal-Buffer Region Size Computation Integer Overflow Causes Heap Buffer Overflow",
+    "published_wib": "2026-12-28T08:05:12+07:00",
+    "summary": "Posted by Daniel Owens via Fulldisclosure on Dec 27 The Linux kernel -- versions 6.1.0 7.4.0 -- Intel Wireless (iwlwifi) driver's firmware-debug dump machinery computes the allocation size for an `IWL_FW_INI_REGION_INTERNAL_BUFFER` region's dump entry with an unchecked thirty-two-bit addition, allowing an integer overflow that then results in a buffer overf\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://seclists.org/fulldisclosure/2026/Dec/83"
+    ]
+  },
+  {
+    "title": "SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration",
+    "published_wib": "2026-12-28T08:04:59+07:00",
+    "summary": "Posted by Jan H\u00fcber via Fulldisclosure on Dec 27 Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration =================================================================================== Novalys Visual Guard before 2024.9 grants the database role 'vg_BasicAccess', which is intended to provide basic access for application users,\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://seclists.org/fulldisclosure/2026/Dec/79"
+    ]
+  },
+  {
+    "title": "[+24h Old] Coinbase addresses deposit-processing bug following multimillion-dollar theft",
+    "published_wib": "2026-12-27T09:00:26+07:00",
+    "summary": "Coinbase recently confirmed that attackers exploited a software vulnerability to misappropriate corporate funds, though the exchange maintains that customer accounts remained secure throughout the incident, according to a recent report by Security Affairs.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/coinbase-addresses-deposit-processing-bug-following-multimillion-dollar-theft"
+    ]
+  },
+  {
+    "title": "[+24h Old] Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "published_wib": "2026-12-26T23:49:38+07:00",
+    "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "published_wib": "2026-12-26T22:32:34+07:00",
+    "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+    ]
+  },
+  {
+    "title": "[+48h Old] INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "published_wib": "2026-12-26T05:10:54+07:00",
+    "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud,\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+    ]
+  },
+  {
+    "title": "[+48h Old] Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "published_wib": "2026-12-26T00:19:21+07:00",
+    "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a depos\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    ]
+  },
+  {
+    "title": "[+48h Old] Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "published_wib": "2026-12-25T22:53:47+07:00",
+    "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is aff\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+    ]
+  },
+  {
+    "title": "[+48h Old] ServiceNow patches critical zero-day vulnerability in AI platform",
+    "published_wib": "2026-12-25T20:49:16+07:00",
+    "summary": "ServiceNow patches critical zero-day vulnerability in AI platform",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/servicenow-patches-critical-zero-day-vulnerability-in-ai-platform"
+    ]
+  },
+  {
+    "title": "[+48h Old] In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+    "published_wib": "2026-12-25T19:33:46+07:00",
+    "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+    ]
+  }
+]

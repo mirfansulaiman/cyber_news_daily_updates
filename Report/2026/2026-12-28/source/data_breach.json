@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Rogers Communications reports data breach affecting customer information",
+    "published_wib": "2026-12-28T06:50:55+07:00",
+    "summary": "Rogers Communications has alerted customers to a data breach involving unauthorized access to an internal system used for managing residential and business accounts, based on information published by Bleeping Computer.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/rogers-communications-reports-data-breach-affecting-customer-information"
+    ]
+  },
+  {
+    "title": "Vodafone confirms data breach affecting thousands of UK customers",
+    "published_wib": "2026-12-28T06:44:34+07:00",
+    "summary": "Following insights from Bleeping Computer, Vodafone has confirmed a security incident involving unauthorized access to its systems that impacted fewer than 25,000 customers in the United Kingdom.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/vodafone-confirms-data-breach-affecting-thousands-of-uk-customers"
+    ]
+  },
+  {
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "published_wib": "2026-12-27T23:40:59+07:00",
+    "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+    ]
+  },
+  {
+    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "published_wib": "2026-12-27T22:37:46+07:00",
+    "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+    ]
+  },
+  {
+    "title": "[+48h Old] Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "published_wib": "2026-12-26T15:47:44+07:00",
+    "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+    ]
+  },
+  {
+    "title": "[+48h Old] WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
+    "published_wib": "2026-12-26T13:46:11+07:00",
+    "summary": "Australian fashion retailer Supr\u00e9 has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Austra\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    ]
+  },
+  {
+    "title": "[+48h Old] Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "published_wib": "2026-12-25T13:09:38+07:00",
+    "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found,\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+    ]
+  },
+  {
+    "title": "[+48h Old] Singapore healthcare data breach impacts 1.1 million people",
+    "published_wib": "2026-12-25T03:35:45+07:00",
+    "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+    ]
+  },
+  {
+    "title": "[+48h Old] KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "published_wib": "2026-12-24T21:00:43+07:00",
+    "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+    ]
+  },
+  {
+    "title": "[+48h Old] As AI Finds More Flaws, Insurers Debate the Breach Risk",
+    "published_wib": "2026-12-24T21:00:33+07:00",
+    "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk"
+    ]
+  }
+]
