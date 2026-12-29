@@ -1,0 +1,7 @@
+{
+  "highlights_led_by_exploit_ready_vulns": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server and NukeRAT command-and-control framework exploited in cyberattacks. Treat newly published PoCs and early exploitation signals as immediate patch/mitigation triggers for internet-facing and fleet-wide infrastructure.",
+  "endpoint_posture_under_pressure": "Popular torrent site EZTV compromised to distribute malware. Tighten EDR coverage, block known IoCs where available, and validate software supply-chain integrity in build and CI/CD.",
+  "identity_and_edge_access_risks": "Japan suspends some online services after My Number Portal breach. Prioritize MFA enforcement, phishing-resistant authentication, and reduce management-plane exposure for edge services and remote access.",
+  "issue_date": "2026-12-29",
+  "vol": "008"
+}

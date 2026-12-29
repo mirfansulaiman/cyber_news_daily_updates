@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server
+- Popular torrent site EZTV compromised to distribute malware
+- NukeRAT command-and-control framework exploited in cyberattacks
+- CryRaster malware campaign exploits npm packages to distribute remote access trojan
+- Japan suspends some online services after My Number Portal breach
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by Popular torrent site EZTV compromised to distribute malware. with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by Japan suspends some online services after My Number Portal breach. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---

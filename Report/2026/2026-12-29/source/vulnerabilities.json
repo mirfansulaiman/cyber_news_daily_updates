@@ -1,0 +1,102 @@
+[
+  {
+    "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+    "published_wib": "2026-12-29T10:01:25+07:00",
+    "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+    ]
+  },
+  {
+    "title": "NukeRAT command-and-control framework exploited in cyberattacks",
+    "published_wib": "2026-12-29T05:55:11+07:00",
+    "summary": "NukeRAT, an open-source command-and-control framework, is being actively utilized by threat actors to compromise Microsoft Internet Information Services servers, according to a recent report by HackRead.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/nukerat-command-and-control-framework-exploited-in-cyberattacks"
+    ]
+  },
+  {
+    "title": "AI-powered cyberattacks threaten global banking security",
+    "published_wib": "2026-12-29T05:41:39+07:00",
+    "summary": "Per Security Affairs, the financial sector is facing an escalating wave of cyberattacks that exploit digital vulnerabilities, disrupt payment services and compromise sensitive customer data.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/ai-powered-cyberattacks-threaten-global-banking-security"
+    ]
+  },
+  {
+    "title": "Dataflow Security faces scrutiny over ties to Israeli intelligence",
+    "published_wib": "2026-12-29T05:34:30+07:00",
+    "summary": "Dataflow Security, an Italian cyberweapons firm, has developed deep operational links to the Israeli intelligence community, sparking concerns regarding the oversight of its offensive exploit sales, as first reported by Security Affairs.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/dataflow-security-faces-scrutiny-over-ties-to-israeli-intelligence"
+    ]
+  },
+  {
+    "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+    "published_wib": "2026-12-29T03:40:38+07:00",
+    "summary": "Researchers gained full control of the device without needing physical access",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
+    ]
+  },
+  {
+    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+    "published_wib": "2026-12-29T02:59:35+07:00",
+    "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    ]
+  },
+  {
+    "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+    "published_wib": "2026-12-29T00:00:39+07:00",
+    "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds\u2026",
+    "why_it_matters": "Publicly discussed 0-days often see rapid weaponization, increasing the risk of opportunistic attacks at scale.",
+    "recommendation": "Apply vendor guidance immediately, reduce attack surface, and monitor for IoCs/exploitation telemetry until patches are fully deployed.",
+    "sources": [
+      "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
+    ]
+  },
+  {
+    "title": "Abuse With RMMs: The Needle in a Haystack",
+    "published_wib": "2026-12-28T22:00:14+07:00",
+    "summary": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse With RMMs: The Needle in a Haystack appeared first on Unit 42 .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/"
+    ]
+  },
+  {
+    "title": "28th December\u2013 Threat Intelligence Report",
+    "published_wib": "2026-12-28T21:50:18+07:00",
+    "summary": "For the latest discoveries in cyber research for the week of 28th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Cryptocurrency exchange Coinbase confirmed that attackers exploited a platform bug to steal corporate funds. The theft was estimated at $85.6 million across 40 wallets. Coinbase did not confirm that figure bu\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/"
+    ]
+  },
+  {
+    "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
+    "published_wib": "2026-12-28T21:01:20+07:00",
+    "summary": "AI is helping security researchers uncover vulnerabilities that might otherwise have remained hidden for years. But finding flaws faster doesn\u2019t necessarily mean fixing them before attackers strike. In 2026, several AI-assisted discoveries were followed by real-world exploitation, sometimes within days of disclosure. Here are 12 cases that show how quickly\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4265401/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026.html"
+    ]
+  }
+]

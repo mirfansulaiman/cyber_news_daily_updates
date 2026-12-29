@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Japan suspends some online services after My Number Portal breach",
+    "published_wib": "2026-12-29T05:51:08+07:00",
+    "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+    ]
+  },
+  {
+    "title": "Blackboard confirms security breach behind global LMS outage",
+    "published_wib": "2026-12-29T04:37:41+07:00",
+    "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+    ]
+  },
+  {
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "published_wib": "2026-12-28T22:45:22+07:00",
+    "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Blackboard Breach Triggers Global Learning Platform Outage",
+    "published_wib": "2026-12-28T16:04:53+07:00",
+    "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company\u2019s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+    "published_wib": "2026-12-28T14:50:08+07:00",
+    "summary": "The court said the use of the smart glasses with built-in cameras can lead to \u201clarge-scale and structural\u201d privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+    "published_wib": "2026-12-28T12:41:08+07:00",
+    "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Vodafone data breach exposes banking details of some UK customers",
+    "published_wib": "2026-12-27T23:40:59+07:00",
+    "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Rogers warns of data breach impacting internet and TV customers",
+    "published_wib": "2026-12-27T22:37:46+07:00",
+    "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Rogers Communications reports data breach affecting customer information",
+    "published_wib": "2026-12-28T06:50:55+07:00",
+    "summary": "Rogers Communications has alerted customers to a data breach involving unauthorized access to an internal system used for managing residential and business accounts, based on information published by Bleeping Computer.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/rogers-communications-reports-data-breach-affecting-customer-information"
+    ]
+  },
+  {
+    "title": "[+24h Old] Vodafone confirms data breach affecting thousands of UK customers",
+    "published_wib": "2026-12-28T06:44:34+07:00",
+    "summary": "Following insights from Bleeping Computer, Vodafone has confirmed a security incident involving unauthorized access to its systems that impacted fewer than 25,000 customers in the United Kingdom.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/vodafone-confirms-data-breach-affecting-thousands-of-uk-customers"
+    ]
+  }
+]
