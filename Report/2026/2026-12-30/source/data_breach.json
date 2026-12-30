@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+    "published_wib": "2026-12-29T23:11:45+07:00",
+    "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+    ]
+  },
+  {
+    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "published_wib": "2026-12-29T22:00:16+07:00",
+    "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    ]
+  },
+  {
+    "title": "Blackboard takes learning management system offline following security breach",
+    "published_wib": "2026-12-29T21:47:48+07:00",
+    "summary": "Blackboard takes learning management system offline following security breach",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/blackboard-takes-learning-management-system-offline-following-security-breach"
+    ]
+  },
+  {
+    "title": "Ansible Galaxy platform breached by hackers",
+    "published_wib": "2026-12-29T20:31:43+07:00",
+    "summary": "Ansible Galaxy platform breached by hackers",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/ansible-galaxy-platform-breached-by-hackers"
+    ]
+  },
+  {
+    "title": "Citrix reports data breach in endpoint management cloud service",
+    "published_wib": "2026-12-29T20:12:55+07:00",
+    "summary": "Citrix reports data breach in endpoint management cloud service",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/citrix-reports-data-breach-in-endpoint-management-cloud-service"
+    ]
+  },
+  {
+    "title": "Red Hat takes Ansible Galaxy offline following security breach",
+    "published_wib": "2026-12-29T19:28:42+07:00",
+    "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+    ]
+  },
+  {
+    "title": "If your phone is lost or stolen, do these 5 things first",
+    "published_wib": "2026-12-29T18:53:00+07:00",
+    "summary": "If your phone is lost or stolen, acting quickly can help protect your money, online accounts, and personal information. Here's what to do first.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/mobile/2026/12/if-your-phone-is-lost-or-stolen-do-these-5-things-first"
+    ]
+  },
+  {
+    "title": "[+24h Old] Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+    "published_wib": "2026-12-29T15:22:46+07:00",
+    "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Citrix discloses breach, urges customers to rotate credentials",
+    "published_wib": "2026-12-29T15:14:58+07:00",
+    "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Product showcase: Straja checks suspicious messages and links for signs of fraud",
+    "published_wib": "2026-12-29T13:00:41+07:00",
+    "summary": "Straja is a security app designed to detect phishing attempts and online fraud. It is available for iOS, iPadOS, and Android. The company also offers a Chrome extension and web-based scanning tools. I tested the iPhone app. Getting started The Home screen presents a checklist for running a first security check, enabling notifications, and checking an email\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/"
+    ]
+  }
+]

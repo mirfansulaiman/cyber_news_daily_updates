@@ -1,0 +1,7 @@
+{
+  "highlights_led_by_exploit_ready_vulns": "Apple Inc - Heap-Buffer Overflow in Mach-O Chained Fixups Validation and WinBtrfs \u2014 Stack-Based Buffer Overflow in mkbtrfs.exe. Treat newly published PoCs and early exploitation signals as immediate patch/mitigation triggers for internet-facing and fleet-wide infrastructure.",
+  "endpoint_posture_under_pressure": "Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports. Tighten EDR coverage, block known IoCs where available, and validate software supply-chain integrity in build and CI/CD.",
+  "identity_and_edge_access_risks": "Google confirms hackers stole Gemini 4 AI model code in breach. Prioritize MFA enforcement, phishing-resistant authentication, and reduce management-plane exposure for edge services and remote access.",
+  "issue_date": "2026-12-30",
+  "vol": "008"
+}

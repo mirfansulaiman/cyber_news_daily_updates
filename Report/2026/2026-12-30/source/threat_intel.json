@@ -1,0 +1,102 @@
+[
+  {
+    "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
+    "published_wib": "2026-12-29T22:39:31+07:00",
+    "summary": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33660"
+    ]
+  },
+  {
+    "title": "[+24h Old] Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports",
+    "published_wib": "2026-12-29T16:17:42+07:00",
+    "summary": "December expanded ANY.RUN\u2018s threat detection coverage with 767 new Suricata rules, 47 behavioral signatures, and one YARA signature. The updates cover emerging phishing kits, C2 activity, malware families, and RMM tools. The new signatures help SOC and MSSP teams identify suspicious activity, validate alerts, and investigate threats using evidence gathered\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://any.run/cybersecurity-blog/december-threat-coverage-2026/"
+    ]
+  },
+  {
+    "title": "[+24h Old] React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "published_wib": "2026-12-28T23:27:40+07:00",
+    "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "published_wib": "2026-12-28T23:09:24+07:00",
+    "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI)\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "published_wib": "2026-12-28T23:04:50+07:00",
+    "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] What happens after infection? A look at common C2 communication methods",
+    "published_wib": "2026-12-28T18:00:16+07:00",
+    "summary": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Popular torrent site EZTV compromised to distribute malware",
+    "published_wib": "2026-12-29T05:56:29+07:00",
+    "summary": "The torrent website EZTV has been compromised by attackers who are using the platform to distribute malicious software to unsuspecting users, as first reported by Tech Radar.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/popular-torrent-site-eztv-compromised-to-distribute-malware"
+    ]
+  },
+  {
+    "title": "[+24h Old] CryRaster malware campaign exploits npm packages to distribute remote access trojan",
+    "published_wib": "2026-12-29T05:54:11+07:00",
+    "summary": "A sophisticated malware campaign known as CryRaster is utilizing three seemingly benign npm packages to distribute a Windows remote access trojan, according to a recent report by The Hacker News.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/cryraster-malware-campaign-exploits-npm-packages-to-distribute-remote-access-trojan"
+    ]
+  },
+  {
+    "title": "[+24h Old] Supply chain attack targets adalflow Python library",
+    "published_wib": "2026-12-29T05:49:56+07:00",
+    "summary": "A supply chain attack involving the Python library adalflow resulted in the distribution of nine malicious versions designed to steal sensitive developer credentials, based on information published by The Hacker News.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Audit build pipelines, rotate CI/CD secrets, enforce package integrity controls, and review developer workstation hardening.",
+    "sources": [
+      "https://www.scworld.com/brief/supply-chain-attack-targets-adalflow-python-library"
+    ]
+  },
+  {
+    "title": "[+48h Old] A week in security (December 21 \u2013 December 27)",
+    "published_wib": "2026-12-28T15:01:00+07:00",
+    "summary": "Last week on Malwarebytes Labs: Stay safe!",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2"
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Apple Inc - Heap-Buffer Overflow in Mach-O Chained Fixups Validation",
+    "published_wib": "2026-12-30T03:55:30+07:00",
+    "summary": "Posted by Ron E on Dec 29 Description A heap-buffer overflow was identified in the Mach-O chained fixups validation implementation. The mach_o::ChainedFixups::validLinkedit() function encountered an access outside the bounds of a heap allocation while validating chained fixups metadata. AddressSanitizer detected the memory-safety violation and terminated th\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://seclists.org/fulldisclosure/2026/Dec/93"
+    ]
+  },
+  {
+    "title": "WinBtrfs \u2014 Stack-Based Buffer Overflow in mkbtrfs.exe",
+    "published_wib": "2026-12-30T03:55:28+07:00",
+    "summary": "Posted by Ron E on Dec 29 *Description* A stack-based buffer overflow vulnerability was discovered in the WinBtrfs filesystem formatting utility, mkbtrfs.exe, due to insufficient bounds checking during command-line argument processing. The application copies user-controlled input into a fixed-size stack-allocated buffer without validating the length of the\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://seclists.org/fulldisclosure/2026/Dec/91"
+    ]
+  },
+  {
+    "title": "Telegram for iOS 13.5/13.5.1: MP4 reachability and stock-client impact of FFmpeg CVE-2026-131060",
+    "published_wib": "2026-12-30T03:53:30+07:00",
+    "summary": "Posted by Diaxid on Dec 29 Researcher: Diaxid, independent security researcher Publication date: 29 December 2026 Upstream CVE: CVE-2026-131060 SUMMARY I independently investigated whether the already-public upstream FFmpeg issue CVE-2026-131060 was reachable in Telegram for iOS through a normally received MP4 video. I confirmed the affected code path and r\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://seclists.org/fulldisclosure/2026/Dec/90"
+    ]
+  },
+  {
+    "title": "0day Rubbish batch 22 - 6 advisories (2 unauthenticated) in closed-source products",
+    "published_wib": "2026-12-30T03:51:38+07:00",
+    "summary": "Posted by disclosure via Fulldisclosure on Dec 29 Hello, We are publishing a batch of six advisories in closed-source products. Each ships a full root-cause analysis and a working proof of concept. Summary: 1. Oracle Enterprise Manager Ops Center - CVSS 9.8 unauthenticated JSP write into the runtime webroot through the OCDoctor ECUpload handler, root comman\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://seclists.org/fulldisclosure/2026/Dec/88"
+    ]
+  },
+  {
+    "title": "Unauthenticated launch chains in diagnostic imaging media handed to patients: four packaging kits (GCVE-128-2026-0002, -0003, -0004)",
+    "published_wib": "2026-12-30T03:51:31+07:00",
+    "summary": "Posted by Alessandro Bertoldi BCS via Fulldisclosure on Dec 29 Unauthenticated launch chains in diagnostic imaging media handed to patients: four packaging kits =================================================================== Identifiers: - GCVE-128-2026-0002: EBIT SUITESTENSA MPS - GCVE-128-2026-0003: Exprivia MedStation Express - GCVE-128-2026-0004: Pe\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://seclists.org/fulldisclosure/2026/Dec/87"
+    ]
+  },
+  {
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "published_wib": "2026-12-30T03:36:45+07:00",
+    "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+    ]
+  },
+  {
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "published_wib": "2026-12-30T02:17:32+07:00",
+    "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+    ]
+  },
+  {
+    "title": "CISA adds critical SonicWall flaw to list of exploited vulnerabilities",
+    "published_wib": "2026-12-30T02:11:27+07:00",
+    "summary": "CISA urges rapid patching of exploited SonicWall SMA1000 vulnerability.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/news/cisa-adds-critical-sonicwall-flaw-to-list-of-exploited-vulnerabilities"
+    ]
+  },
+  {
+    "title": "Researchers demonstrate remote exploit for Starlink user terminals",
+    "published_wib": "2026-12-30T00:54:10+07:00",
+    "summary": "According to The Register, researchers have identified and disclosed a remote full-chain exploit that previously allowed unauthorized access to Starlink user terminals.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/researchers-demonstrate-remote-exploit-for-starlink-user-terminals"
+    ]
+  },
+  {
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "published_wib": "2026-12-29T23:11:48+07:00",
+    "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulne\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    ]
+  }
+]

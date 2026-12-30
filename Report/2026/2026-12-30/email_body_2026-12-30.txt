@@ -1,0 +1,19 @@
+Hi there,
+
+Here is your Cybersecurity Daily Update for the last 24 hours (with a limited 48-hour fallback where needed).
+
+Quick Highlights (max 5):
+- Apple Inc - Heap-Buffer Overflow in Mach-O Chained Fixups Validation
+- WinBtrfs — Stack-Based Buffer Overflow in mkbtrfs.exe
+- Telegram for iOS 13.5/13.5.1: MP4 reachability and stock-client impact of FFmpeg CVE-2026-131060
+- 0day Rubbish batch 22 - 6 advisories (2 unauthenticated) in closed-source products
+- Unauthenticated launch chains in diagnostic imaging media handed to patients: four packaging kits (GCVE-128-2026-0002, -0003, -0004)
+
+Section Summaries:
+- Threat Intelligence: 10 items, led by ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th). with ongoing campaign and malware activity signals.
+- Latest Vulnerabilities: 10 items, led by Apple Inc - Heap-Buffer Overflow in Mach-O Chained Fixups Validation. prioritizing patching and exposure reduction for high-impact issues.
+- Data Breach & Cybercrime: 10 items, led by Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code. highlighting extortion, leakage, and law-enforcement actions where reported.
+
+CTA: Full report and infographics attached below.
+
+---
