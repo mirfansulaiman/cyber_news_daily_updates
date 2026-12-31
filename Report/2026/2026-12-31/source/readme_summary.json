@@ -1,0 +1,7 @@
+{
+  "highlights_led_by_exploit_ready_vulns": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails and Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks. Treat newly published PoCs and early exploitation signals as immediate patch/mitigation triggers for internet-facing and fleet-wide infrastructure.",
+  "endpoint_posture_under_pressure": "Princess Cruises phishing emails use real customer booking data. Tighten EDR coverage, block known IoCs where available, and validate software supply-chain integrity in build and CI/CD.",
+  "identity_and_edge_access_risks": "Fronius addresses limited ransomware attack. Prioritize MFA enforcement, phishing-resistant authentication, and reduce management-plane exposure for edge services and remote access.",
+  "issue_date": "2026-12-31",
+  "vol": "008"
+}

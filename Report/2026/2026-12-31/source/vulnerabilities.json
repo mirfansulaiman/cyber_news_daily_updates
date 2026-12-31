@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+    "published_wib": "2026-12-31T04:00:43+07:00",
+    "summary": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits. The post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appeared first on Unit 42 .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/"
+    ]
+  },
+  {
+    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+    "published_wib": "2026-12-31T04:00:00+07:00",
+    "summary": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week. The post Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks appeared f\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/"
+    ]
+  },
+  {
+    "title": "Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways",
+    "published_wib": "2026-12-31T03:27:38+07:00",
+    "summary": "Wireless networking vendor Ubiquiti is celebrating the end of the year by releasing patches for ten bugs in its UniFi OS, ranging in severity from 5.4 (Medium) to 9.6 (Critical). The company said in its advisory that the only fix for any of the flaws is an update to a patched version; it did not offer workarounds. Three Critical issues CVE-2026-162355 , rat\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4265761/ubiquiti-patches-critical-flaws-in-its-unifi-routers-firewalls-and-gateways.html"
+    ]
+  },
+  {
+    "title": "Researchers identify 26-year-old vulnerability in GNU C Library",
+    "published_wib": "2026-12-31T02:39:09+07:00",
+    "summary": "According to Silicon Angle, researchers at the startup Wakefield have disclosed a 26-year-old security flaw in the GNU C Library that allows local users to gain root access on most major Linux distributions.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/researchers-identify-26-year-old-vulnerability-in-gnu-c-library"
+    ]
+  },
+  {
+    "title": "Linux kernel vulnerability allows IPv6 firewall bypass",
+    "published_wib": "2026-12-31T02:26:57+07:00",
+    "summary": "Following insights from Bleeping Computer, a 12-year-old security flaw in the Linux kernel has been identified that allows remote attackers to bypass host-based IPv6 firewall rules.",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.scworld.com/brief/linux-kernel-vulnerability-allows-ipv6-firewall-bypass"
+    ]
+  },
+  {
+    "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+    "published_wib": "2026-12-31T00:34:33+07:00",
+    "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+    ]
+  },
+  {
+    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "published_wib": "2026-12-30T22:18:58+07:00",
+    "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypas\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+    ]
+  },
+  {
+    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+    "published_wib": "2026-12-30T22:07:26+07:00",
+    "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+    ]
+  },
+  {
+    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "published_wib": "2026-12-30T19:51:52+07:00",
+    "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+    ]
+  },
+  {
+    "title": "[+24h Old] 2026: The year AI stacked the deck against cyber defenders",
+    "published_wib": "2026-12-30T15:26:42+07:00",
+    "summary": "\u201cDefenders must be right every time, but attackers need only be right once.\u201d This old cybersecurity saying captures why defending complex systems is much harder than breaching them: All it often takes is one unpatched security bug, one missed misconfiguration, or a single weak password. This year, when increasingly cyber-capable AI models and the offensive\u2026",
+    "why_it_matters": "Exploit-ready vulnerabilities can rapidly translate into compromise\u2014especially for internet-facing services and widely deployed products.",
+    "recommendation": "Prioritize patching/mitigations, review exposure, and add detection for exploitation attempts (e.g., WAF/EDR signatures and logs).",
+    "sources": [
+      "https://www.csoonline.com/article/4264208/2026-the-year-ai-stacked-the-deck-against-cyber-defenders.html"
+    ]
+  }
+]
