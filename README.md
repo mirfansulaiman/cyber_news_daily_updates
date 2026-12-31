@@ -6,31 +6,31 @@ This repository stores **daily cybersecurity newsletters**.
 ![Ko-fi](https://storage.ko-fi.com/cdn/logomarkLogo.png) https://ko-fi.com/mirfansulaiman
 
 <!-- DAILY_UPDATES_START -->
-## Today Updates: [Vol. 008 | 2026-12-30 09:00 WIB]
+## Today Updates: [Vol. 008 | 2026-12-31 09:00 WIB]
 
-Today's highlights are led by exploit-ready vulnerabilities: Apple Inc - Heap-Buffer Overflow in Mach-O Chained Fixups Validation and WinBtrfs — Stack-Based Buffer Overflow in mkbtrfs.exe. Treat newly published PoCs and early exploitation signals as immediate patch/mitigation triggers for internet-facing and fleet-wide infrastructure.
+Today's highlights are led by exploit-ready vulnerabilities: Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails and Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks. Treat newly published PoCs and early exploitation signals as immediate patch/mitigation triggers for internet-facing and fleet-wide infrastructure.
 
-Endpoint posture is also under pressure: Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports. Tighten EDR coverage, block known IoCs where available, and validate software supply-chain integrity in build and CI/CD.
+Endpoint posture is also under pressure: Princess Cruises phishing emails use real customer booking data. Tighten EDR coverage, block known IoCs where available, and validate software supply-chain integrity in build and CI/CD.
 
-Identity and edge access risks remain elevated: Google confirms hackers stole Gemini 4 AI model code in breach. Prioritize MFA enforcement, phishing-resistant authentication, and reduce management-plane exposure for edge services and remote access.
+Identity and edge access risks remain elevated: Fronius addresses limited ransomware attack. Prioritize MFA enforcement, phishing-resistant authentication, and reduce management-plane exposure for edge services and remote access.
 
-![Cover Poster](https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-30/poster_2026-12-30_issue-008.jpg)
+![Cover Poster](https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-31/poster_2026-12-31_issue-008.jpg)
 
 ### TOP 10 - VULNERABILITIES
 
-![Top 10 Vulnerabilities](https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-30/poster_vulnerabilities_2026-12-30_issue-008.jpg)
+![Top 10 Vulnerabilities](https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-31/poster_vulnerabilities_2026-12-31_issue-008.jpg)
 
 ### TOP 10 - THREAT INTEL
 
-![Top 10 Threat Intel](https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-30/poster_threat-intel_2026-12-30_issue-008.jpg)
+![Top 10 Threat Intel](https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-31/poster_threat-intel_2026-12-31_issue-008.jpg)
 
 ### TOP 10 - DATA BREACH & CYBERCRIME
 
-![Top 10 Data Breach & Cybercrime](https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-30/poster_data-breach_2026-12-30_issue-008.jpg)
+![Top 10 Data Breach & Cybercrime](https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-31/poster_data-breach_2026-12-31_issue-008.jpg)
 
 ### PDF Report
 
-Download: https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-30/cyber_newsletter_2026-12-30.pdf
+Download: https://raw.githubusercontent.com/mirfansulaiman/cyber_news_daily_updates/main/Report/2026/2026-12-31/cyber_newsletter_2026-12-31.pdf
 
 <!-- DAILY_UPDATES_END -->
 
