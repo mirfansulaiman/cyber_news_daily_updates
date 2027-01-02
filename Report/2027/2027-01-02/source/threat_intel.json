@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+    "published_wib": "2027-01-01T20:20:57+07:00",
+    "summary": "Introduction",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://isc.sans.edu/diary/rss/33666"
+    ]
+  },
+  {
+    "title": "[+24h Old] SynkLoader malware used in fake IT support campaigns to exfiltrate data",
+    "published_wib": "2026-12-31T23:49:15+07:00",
+    "summary": "Bleeping Computer reports that attackers are utilizing variants of the SynkLoader malware to conduct social engineering campaigns, successfully exfiltrating 43.8 GB of data from a targeted organization in approximately 80 minutes.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/synkloader-malware-used-in-fake-it-support-campaigns-to-exfiltrate-data"
+    ]
+  },
+  {
+    "title": "[+24h Old] New macOS malware RPG Stealer targets browser data and developer credentials",
+    "published_wib": "2026-12-31T23:47:11+07:00",
+    "summary": "Cybersecurity researchers have identified a sophisticated macOS information stealer known as RPG Stealer that disguises itself as a legitimate Google Chrome update to harvest sensitive user data, according to a recent report by The Hacker News.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.scworld.com/brief/new-macos-malware-rpg-stealer-targets-browser-data-and-developer-credentials"
+    ]
+  },
+  {
+    "title": "[+24h Old] Princess Cruises customers targeted in sophisticated phishing campaign",
+    "published_wib": "2026-12-31T23:41:51+07:00",
+    "summary": "As reported by Bleeping Computer, Princess Cruises customers are currently being targeted by a sophisticated phishing campaign that leverages legitimate reservation data to steal credit card information.",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.scworld.com/brief/princess-cruises-customers-targeted-in-sophisticated-phishing-campaign"
+    ]
+  },
+  {
+    "title": "[+24h Old] Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+    "published_wib": "2026-12-31T22:00:31+07:00",
+    "summary": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale. The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42 .",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/"
+    ]
+  },
+  {
+    "title": "[+24h Old] In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+    "published_wib": "2026-12-31T17:47:21+07:00",
+    "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/"
+    ]
+  },
+  {
+    "title": "[+48h Old] Princess Cruises phishing emails use real customer booking data",
+    "published_wib": "2026-12-30T23:31:42+07:00",
+    "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Tighten email authentication and filtering, run targeted user awareness, and monitor for lookalike domains and suspicious inbox rules.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+    ]
+  },
+  {
+    "title": "[+48h Old] Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+    "published_wib": "2026-12-30T22:26:18+07:00",
+    "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+    ]
+  },
+  {
+    "title": "[+48h Old] Your SOC Closed the Alert. Did It Close the Risk?",
+    "published_wib": "2026-12-30T21:09:52+07:00",
+    "summary": "Your SOC meets its SLAs. Analysts investigate suspicious activity, confirm malicious behavior, and pass indicators to the relevant teams for blocking. Alerts are closed, and operational KPIs look healthy. But is the organization actually better protected? Blocking one malicious domain or file doesn\u2019t necessarily reveal related infrastructure, other campaign\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://any.run/cybersecurity-blog/beyond-alert-closure-soc-risk-reduction/"
+    ]
+  },
+  {
+    "title": "[+48h Old] New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "published_wib": "2026-12-30T18:42:48+07:00",
+    "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, i\u2026",
+    "why_it_matters": "Threat-actor tradecraft and active campaigns help defenders anticipate techniques likely to be used against their environment.",
+    "recommendation": "Update detections and threat hunts using reported TTPs/IOCs, review email/web controls, and harden high-risk internet-facing services.",
+    "sources": [
+      "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+    ]
+  }
+]

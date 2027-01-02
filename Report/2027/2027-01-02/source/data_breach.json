@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "published_wib": "2027-01-01T17:32:44+07:00",
+    "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accou\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "published_wib": "2027-01-01T13:54:38+07:00",
+    "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "published_wib": "2027-01-01T09:03:26+07:00",
+    "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers ar\u2026",
+    "why_it_matters": "Ransomware operations combine disruption with extortion, making recovery speed and data-resilience core business risks.",
+    "recommendation": "Verify offline backups, test restores, harden remote access, and review segmentation to limit lateral movement.",
+    "sources": [
+      "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+    ]
+  },
+  {
+    "title": "[+24h Old] Leaked.cx shuts down after massive data breach",
+    "published_wib": "2026-12-31T23:46:47+07:00",
+    "summary": "Leaked.cx, a forum and marketplace for unreleased music, has permanently closed following a significant security breach that compromised the personal data of 325,000 accounts, as first reported by Security Affairs.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/leaked-cx-shuts-down-after-massive-data-breach"
+    ]
+  },
+  {
+    "title": "[+24h Old] Global cybercrime reaches record levels in 2026",
+    "published_wib": "2026-12-31T23:24:51+07:00",
+    "summary": "Based on information from Security Affairs, cybercrime has evolved into a highly organized and profitable global industry throughout 2026.",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.scworld.com/brief/global-cybercrime-reaches-record-levels-in-2026"
+    ]
+  },
+  {
+    "title": "[+24h Old] Anthropic confirms failed cyberattacks amid Google AI breach",
+    "published_wib": "2026-12-31T23:14:11+07:00",
+    "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "published_wib": "2026-12-31T22:49:47+07:00",
+    "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+    ]
+  },
+  {
+    "title": "[+24h Old] Zoho confirms data breach after hackers compromise employee accounts",
+    "published_wib": "2026-12-31T21:45:30+07:00",
+    "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+    ]
+  },
+  {
+    "title": "[+48h Old] The identity security blind spots attackers are counting on",
+    "published_wib": "2026-12-31T12:30:46+07:00",
+    "summary": "What happens when a fraudulent job candidate gets access to company systems, an AI agent has more permissions than it needs, or stolen credentials go unnoticed for months? Over the past year, we\u2019ve covered numerous reports looking at how identity-related threats are changing, where security teams are struggling, and what attackers are taking advantage of. H\u2026",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/"
+    ]
+  },
+  {
+    "title": "[+48h Old] Apache Software Foundation discloses breach, resets credentials",
+    "published_wib": "2026-12-30T20:58:29+07:00",
+    "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+    "why_it_matters": "Breaches and cybercrime activity signal where attackers are focusing and what data types are actively monetized.",
+    "recommendation": "Validate incident-response readiness, monitor for exposed credentials, and reinforce MFA, phishing resistance, and data-loss controls.",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+    ]
+  }
+]
